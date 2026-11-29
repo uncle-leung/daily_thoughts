@@ -1,0 +1,67 @@
+每日想法 · 2026-11-29 12:14（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-11-29 12:14 上海时间
+
+1. [世间 · World] 台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長
+EN: Taiwan's "Nine-in-One" Elections Conclude: Shen Bo-yang Concedes Defeat, Chiang Wan-an Re-elected as Taipei Mayor
+BBC中文报道，台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: According to a BBC Chinese report, Taiwan's "nine-in-one" local elections concluded smoothly. Voters across Taiwan cast their ballots to elect 11,051 local public officials and simultaneously voted on National Referendum No. 22, "Abolish the Nuclear-Free Homeland.". This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 前沿 AI 实验室可能找到了 RSA 的弱点
+EN: Frontier AI Lab may have found a weakness in RSA
+Solidot报道，多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that several computer scientists claim that cutting-edge AI labs such as OpenAI and Anthropic may have discovered algorithms that could compromise the security of internet communications. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: algorithm 算法 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] IBM 停止签证担保，让 H-1B 持有者选择离职或离开美国
+EN: IBM stops visa sponsorship, giving H-1B holders the choice to resign or leave the United States
+Solidot报道，蓝色巨人决定停止为其咨询部门员工提供美国工作签证及绿卡担保，该公司咨询部门有逾 15 万员工，受影响员工可选择到其他国家工作，或在 2026 年 12 月 31 日前离职。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Solidot reports that the blue giant has decided to stop sponsoring U.S. work visas and green cards for employees in its consulting division, which has over 150,000 employees. Affected employees can choose to work in other countries or leave the company by December 31, 2026. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: visa 签证 · job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 消费券变了：养老、家政、宠物都能用，服务消费更划算了｜2026经济刻度
+EN: Changes to consumer vouchers: Now usable for elderly care, housekeeping, and pet services, making service consumption more cost-effective | 2026 Economic Outlook
+经济观察网报道，消费券变了：养老、家政、宠物都能用，服务消费更划算了｜2026经济刻度。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: Economic Observer Online reports: Consumer vouchers have changed—they can now be used for elderly care, housekeeping, and pet services, making service consumption more cost-effective | 2026 Economic Outlook. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: elder care 养老 · aging population 老龄化 · job 岗位
+
+5. [财富 · Wealth] 【好评中国】中安时评 | 服务贸易乘风起，擦亮中国新名片
+EN: 【Positive Reviews of China】China Security Commentary | Service Trade Takes Off, Showcasing China's New Image
+荆楚网报道，【好评中国】中安时评 | 服务贸易乘风起，擦亮中国新名片。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: Jingchu News reports: [Praise China] Zhong'an Commentary | Service trade is gaining momentum, enhancing China's new image. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: trade 贸易 · funding 融资 · valuation 估值 · cash flow 现金流
+
+6. [健康 · Health] 艾滋病疫苗终于触手可及
+EN: An AIDS vaccine is finally within reach
+Solidot报道，本世纪初，南非 KwaZulu-Natal 省的一名年轻女性感染了 HIV。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Solidot reported that at the beginning of this century, a young woman in South Africa's KwaZulu-Natal province was infected with HIV. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: vaccine 疫苗 · public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+7. [世间 · World] 台灣「九合一」選舉與核電公投：開票結果實時更新
+EN: Taiwan's "Nine-in-One" Elections and Nuclear Power Referendum: Real-Time Updates on Vote Counting Results
+BBC中文报道，台灣「九合一」選舉與核能政策公投投票結束，全台1.8萬餘處投票所隨即即場點票。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: The BBC Chinese Service reported that Taiwan's "nine-in-one" elections and nuclear energy policy referendums had concluded, with over 18,000 polling stations across Taiwan immediately beginning the vote count on-site. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: election 选举 · conflict 冲突 · sanctions 制裁
+
+8. [知识 · Knowledge] Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上
+EN: Take-Two cannot prevent users from porting GTA 6 to PC using AI
+Solidot报道，GTA 6 开发商 Rockstar 的母公司 Take-Two 与微软和索尼签署了独占协议，这款备受瞩目的大作目前只有主机版本，PC 版本发布时间未知。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Solidot reports that Take-Two, the parent company of GTA 6 developer Rockstar, has signed exclusivity agreements with Microsoft and Sony. This highly anticipated blockbuster currently only has console versions, and the release date for the PC version is unknown. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: agreement 协议 · model 模型
+
+9. [世间 · World] 最新财新周刊｜专访中国气候变化事务特使刘振民：气候大会不必年年出新协议，而应聚焦落实进度
+EN: Latest Issue of Caixin Weekly｜Exclusive Interview with Liu Zhenmin, China's Special Envoy for Climate Change: There is no need for a new agreement at the climate conference every year; instead, the focus should be on implementation progress.
+最新财新周刊｜专访中国气候变化事务特使刘振民：气候大会不必年年出新协议，而应聚焦落实进度。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: Latest Issue of Caixin Weekly | Exclusive Interview with Liu Zhenmin, China's Special Envoy for Climate Change: The climate conference doesn't need to produce a new agreement every year; instead, it should focus on implementation progress. Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: climate 气候 · agreement 协议 · heat wave 热浪
+
+10. [知识 · Knowledge] 押注英偉達發展AI，亞洲在黃仁勳復職後前景如何？
+EN: Betting on NVIDIA's AI development, what are the prospects for Asia after Jensen Huang's return?
+BBC中文报道，黃仁勳戲劇性地重返英偉達執行長職位，引發亞洲股市劇烈波動，也暴露出區內經濟體高度依賴AI產業及英偉達所帶來的風險。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that Jensen Huang's dramatic return to the position of CEO of NVIDIA triggered significant fluctuations in Asian stock markets, also exposing the risks associated with the region's economies' heavy reliance on the AI industry and NVIDIA. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
