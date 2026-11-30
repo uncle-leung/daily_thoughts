@@ -1,0 +1,67 @@
+每日想法 · 2026-11-30 08:51（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-11-30 08:51 上海时间
+
+1. [世间 · World] 「他们只是不停地杀戮」：菲前总统杜特尔特庭审重揭其暴力禁毒战争记忆
+EN: 'They just kept killing': Former Philippine President Duterte's trial reopens memories of his violent drug war
+BBC中文报道，它为罗德里戈·杜特蒂禁毒运动的数千名受害者提供了自杀戮开始以来一直被剥夺的问责。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: It provides thousands of victims of Rodrigo Duterte's anti-drug campaign with the accountability they have been denied since the killings began, BBC Chinese reported. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: president 总统 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 前沿 AI 实验室可能找到了 RSA 的弱点
+EN: Frontier AI Lab may have found a weakness in RSA
+Solidot报道，多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that several computer scientists claim that cutting-edge AI labs such as OpenAI and Anthropic may have discovered algorithms that could compromise the security of internet communications. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: algorithm 算法 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] IBM 停止签证担保，让 H-1B 持有者选择离职或离开美国
+EN: IBM stops visa sponsorship, giving H-1B holders the choice to resign or leave the United States
+Solidot报道，蓝色巨人决定停止为其咨询部门员工提供美国工作签证及绿卡担保，该公司咨询部门有逾 15 万员工，受影响员工可选择到其他国家工作，或在 2026 年 12 月 31 日前离职。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Solidot reports that the blue giant has decided to stop sponsoring U.S. work visas and green cards for employees in its consulting division, which has over 150,000 employees. Affected employees can choose to work in other countries or leave the company by December 31, 2026. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: visa 签证 · job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 江西一老人陷入保健品消费陷阱，快递小哥果断报警，保住15200元养老钱
+EN: An old man in Jiangxi fell into a health product consumption trap. The courier boy decisively called the police and saved 15,200 yuan in pension money.
+凤凰网江西报道，江西一老人陷入保健品消费陷阱，快递小哥果断报警，保住15200元养老钱。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: Ifeng.com Jiangxi reported that an elderly man in Jiangxi fell into a health product consumption trap. The courier boy decisively called the police and saved 15,200 yuan in pension money. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: elder care 养老 · aging population 老龄化 · job 岗位
+
+5. [财富 · Wealth] 金价大幅回调引银行密集预警，黄金资产如何科学配置？
+EN: The sharp correction in gold prices has triggered intensive warnings from banks. How to allocate gold assets scientifically?
+同花顺报道，金价大幅回调引银行密集预警，黄金资产如何科学配置。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: Flush reported that the sharp correction in gold prices has triggered intensive warnings from banks on how to scientifically allocate gold assets. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: gold 黄金 · funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+6. [健康 · Health] 儿童非先天性心血管疾病日益凸显的负担与健康不平等：1990—2021年全球疾病负担研究及对中国的启示
+EN: The growing burden and health inequalities of non-congenital cardiovascular diseases in children: a study on the global burden of disease from 1990 to 2021 and its implications for China
+生物通报道，儿童非先天性心血管疾病日益凸显的负担与健康不平等：1990—2021年全球疾病负担研究及对中国的启示。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Biology News reported that the increasingly prominent burden and health inequality of non-congenital cardiovascular diseases in children: a study on the global burden of disease from 1990 to 2021 and its implications for China. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+7. [世间 · World] 台湾「九合一」选举结果分析：蒋万安连任、绿营翻转六县市、各党备战2028
+EN: Analysis of Taiwan's "nine-in-one" election results: Chiang Wanan was re-elected, the green camp flipped six counties and cities, and all parties prepared for 2028
+BBC中文报道，最受瞩目的台北市长选战中，争取连任的国民党候选人蒋万安胜出，但民进党候选人沈伯洋创下民进党近两届在台北最佳成绩。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: BBC Chinese reported that in the most high-profile Taipei mayoral election, Kuomintang candidate Chiang Wanan, who was seeking re-election, won, but Democratic Progressive Party candidate Shen Boyang achieved the best results of the Democratic Progressive Party in Taipei in the past two terms. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: election 选举 · conflict 冲突 · sanctions 制裁
+
+8. [知识 · Knowledge] Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上
+EN: Take-Two cannot prevent users from porting GTA 6 to PC using AI
+Solidot报道，GTA 6 开发商 Rockstar 的母公司 Take-Two 与微软和索尼签署了独占协议，这款备受瞩目的大作目前只有主机版本，PC 版本发布时间未知。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Solidot reports that Take-Two, the parent company of GTA 6 developer Rockstar, has signed exclusivity agreements with Microsoft and Sony. This highly anticipated blockbuster currently only has console versions, and the release date for the PC version is unknown. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: agreement 协议 · model 模型
+
+9. [世间 · World] 冬日北京演艺经济掀起消费热浪
+EN: Beijing’s performing arts economy sets off a consumer boom in winter
+中国新闻网报道，冬日北京演艺经济掀起消费热浪。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: China News Network reported that Beijing’s performing arts economy has set off a consumer boom in winter. Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: heat wave 热浪
+
+10. [知识 · Knowledge] 押注英伟达发展AI，亚洲在黄仁勋复职后前景如何？
+EN: Betting on NVIDIA's development of AI, what is Asia's future after Jensen Huang's reinstatement?
+BBC中文报道，黄仁勋戏剧性地重返英伟达执行长职位，引发亚洲股市剧烈波动，也暴露出区内经济体高度依赖AI产业及英伟达所带来的风险。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that Jensen Huang's dramatic return as CEO of Nvidia triggered violent fluctuations in Asian stock markets and exposed the risks posed by economies in the region being highly dependent on the AI ​​industry and Nvidia. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
