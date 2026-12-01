@@ -56,7 +56,11 @@ class ClassicsDigestTest(unittest.TestCase):
             classics_digest.edition_day(evening, "18:45"),
         )
         after_midnight = datetime(2026, 12, 2, 0, 40, tzinfo=SHANGHAI)
-        self.assertEqual(classics_digest.edition_day(after_midnight, "18:45"), date(2026, 12, 1))
+        self.assertEqual(classics_digest.edition_day(after_midnight, "18:45"), date(2026, 12, 2))
+        from mail_schedule import letter_clock
+
+        late_runner = datetime(2026, 12, 1, 15, 40, tzinfo=SHANGHAI)
+        self.assertEqual(letter_clock(late_runner, "08:45").strftime("%Y-%m-%d %H:%M"), "2026-12-01 08:45")
 
     def test_drawings_are_stable_and_not_copies_of_each_other(self) -> None:
         one = ink_svg(PIECES[0]["id"], PIECES[0]["motif"], PIECES[0]["seal"], "甲")

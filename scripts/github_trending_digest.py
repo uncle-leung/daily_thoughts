@@ -31,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from mail_schedule import (  # noqa: E402
     begin_send,
+    letter_clock,
     mark_sent,
     pending_recipients,
     recipient_list,
@@ -1042,6 +1043,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if require_recipient() is None:
             return 3
+        now = letter_clock(now, slot)
     try:
         sections = collect(limit=args.limit, include_chinese_daily=not args.skip_chinese)
     except RuntimeError as exc:

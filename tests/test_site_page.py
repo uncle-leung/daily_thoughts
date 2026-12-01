@@ -261,6 +261,24 @@ class SitePageTest(unittest.TestCase):
         self.assertIsNone(picked["classics"])
         self.assertNotIn("nba", picked)
 
+    def test_a_letter_sent_today_is_shown_as_today_even_if_the_archive_folder_is_older(self) -> None:
+        folder = self.root / "archive" / "2026-11-30"
+        folder.mkdir(parents=True)
+        (folder / "trending-1800.html").write_text(
+            "<!DOCTYPE html><html><body><p>晚班</p></body></html>",
+            encoding="utf-8",
+        )
+        (folder / "trending-1800.json").write_text(
+            '{"kind":"trending","slot":"18:00","subject":"GitHub 热门项目 · 2026-12-01 07:01（上海）",'
+            '"sentAt":"2026-12-01T07:01:25+08:00"}\n',
+            encoding="utf-8",
+        )
+        page = rebuild_site(self.root, datetime(2026, 12, 1, 15, 30, tzinfo=SHANGHAI)).read_text(encoding="utf-8")
+        self.assertIn('data-day="2026-12-01"', page)
+        self.assertIn('src="letters/2026-11-30/trending-1800.html"', page)
+        self.assertIn('id="pending" hidden', page)
+        self.assertIn("2026-12-01 07:01 发出", page)
+
 
 if __name__ == "__main__":
     unittest.main()

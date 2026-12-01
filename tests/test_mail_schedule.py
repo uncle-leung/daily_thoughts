@@ -83,25 +83,25 @@ class MailScheduleTest(unittest.TestCase):
         self.assertIsNone(begin_send("ideas", now))
         self.assertIsNone(begin_send("classics", now))
 
-    def test_a_run_after_midnight_sends_yesterdays_evening_letter(self) -> None:
+    def test_a_run_after_midnight_waits_for_the_morning_slot(self) -> None:
         late = datetime(2026, 11, 2, 0, 42, tzinfo=SHANGHAI)
-        self.assertEqual(begin_send("trending", late), "18:00")
-        mark_sent("trending", late, "18:00")
-        marker = Path(os.environ["MAIL_STATE_DIR"]) / "2026-11-01" / "trending-1800"
-        self.assertTrue(marker.is_file())
-        self.assertFalse((Path(os.environ["MAIL_STATE_DIR"]) / "2026-11-02" / "trending-1800").exists())
         self.assertIsNone(begin_send("trending", late))
+        self.assertEqual(letters_due(late), [])
+        early = datetime(2026, 12, 1, 7, 1, tzinfo=SHANGHAI)
+        self.assertIsNone(begin_send("trending", early))
+        self.assertIsNone(begin_send("classics", early))
         morning = datetime(2026, 11, 2, 8, 0, tzinfo=SHANGHAI)
         self.assertEqual(begin_send("trending", morning), "08:00")
 
-    def test_a_delayed_morning_runner_still_sends_until_14(self) -> None:
+    def test_a_delayed_morning_runner_still_sends_until_the_evening_slot(self) -> None:
         late = datetime(2026, 10, 29, 10, 40, tzinfo=SHANGHAI)
         self.assertEqual(letters_due(late), ["trending", "events", "ideas", "classics"])
-        still_open = datetime(2026, 10, 29, 13, 39, tzinfo=SHANGHAI)
-        self.assertEqual(begin_send("trending", still_open), "08:00")
-        self.assertEqual(letters_due(still_open), ["trending", "events", "ideas", "classics"])
-        closed = datetime(2026, 10, 29, 14, 0, tzinfo=SHANGHAI)
-        self.assertEqual(letters_due(closed), [])
+        afternoon = datetime(2026, 10, 29, 15, 30, tzinfo=SHANGHAI)
+        self.assertEqual(begin_send("trending", afternoon), "08:00")
+        self.assertEqual(letters_due(afternoon), ["trending", "events", "ideas", "classics"])
+        evening = datetime(2026, 10, 29, 18, 0, tzinfo=SHANGHAI)
+        self.assertEqual(begin_send("trending", evening), "18:00")
+        self.assertEqual(begin_send("events", evening), "08:15")
 
     def test_a_delayed_evening_runner_still_sends_after_23(self) -> None:
         delayed = datetime(2026, 10, 28, 20, 30, tzinfo=SHANGHAI)
@@ -207,9 +207,9 @@ class MailScheduleTest(unittest.TestCase):
         marker = Path(os.environ["MAIL_STATE_DIR"]) / "2026-10-28" / "trending-0800"
         self.assertNotIn("owner@example.com", marker.read_text(encoding="utf-8"))
 
-    def test_idle_hour_does_not_start_letters(self) -> None:
+    def test_before_morning_does_not_start_letters(self) -> None:
         os.environ["DIGEST_TO"] = "reader@example.com"
-        now = datetime(2026, 10, 29, 15, 0, tzinfo=SHANGHAI)
+        now = datetime(2026, 10, 29, 7, 1, tzinfo=SHANGHAI)
         with patch("mail_schedule._stamp", return_value=now):
             with patch("mail_schedule.subprocess.run") as run:
                 code = main()

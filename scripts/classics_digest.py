@@ -18,7 +18,7 @@ from classics_pages import (  # noqa: E402
     select_pieces,
     subject_for,
 )
-from mail_schedule import begin_send, require_recipient, slot_day  # noqa: E402
+from mail_schedule import begin_send, letter_clock, require_recipient, slot_day  # noqa: E402
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
 
@@ -62,6 +62,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if require_recipient() is None:
             return 3
+        now = letter_clock(now, slot)
     day = edition_day(now, slot or slot_for(now))
     pieces = select_pieces(day)
     subject = subject_for(day, pieces)

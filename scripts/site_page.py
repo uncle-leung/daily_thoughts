@@ -378,18 +378,27 @@ def latest_letters(
     return chosen
 
 
+def _shown_day(folder_day: str, row: dict[str, str]) -> str:
+    """Shanghai date the letter was actually sent. The archive folder can be older."""
+    sent = _parse_sent_at(row.get("sentAt") or "")
+    if sent is None:
+        return folder_day
+    return sent.date().isoformat()
+
+
 def _letter_html(day: str, row: dict[str, str], *, heading: bool = True) -> str:
     title = KIND_TITLE[row["kind"]]
     stem = f"{row['kind']}-{row['slot'].replace(':', '')}"
+    shown = _shown_day(day, row)
     clock = _clock(row["sentAt"])
-    when = f"{day} {clock} 发出" if clock else f"{day} 已发出"
+    when = f"{shown} {clock} 发出" if clock else f"{shown} 已发出"
     subject = row["subject"]
     head = f"<h2 id=\"letter-{stem}\">{html.escape(title)}</h2>" if heading else ""
     meta = f"<p class=\"meta\">{html.escape(when)}"
     if subject:
         meta += f" · {html.escape(subject)}"
     meta += "</p>"
-    attrs = f' data-day="{html.escape(day)}" data-channel="{html.escape(row["kind"])}"'
+    attrs = f' data-day="{html.escape(shown)}" data-channel="{html.escape(row["kind"])}"'
     if row["html"]:
         href = f"letters/{day}/{stem}.html"
         frame = (
@@ -460,8 +469,10 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
     chosen = latest_letters(days, today)
     yesterday = _shift_day(today, -1)
     mailed = {kind: item for kind, item in chosen.items() if kind != "classics"}
-    today_sent = any(item is not None and item[0] == today for item in mailed.values())
-    yesterday_shown = any(item is not None and item[0] == yesterday for item in mailed.values())
+    today_sent = any(item is not None and _shown_day(item[0], item[1]) == today for item in mailed.values())
+    yesterday_shown = any(
+        item is not None and _shown_day(item[0], item[1]) == yesterday for item in mailed.values()
+    )
     pending_attr, pending_text = _pending_copy(today_sent, yesterday_shown)
     lead = f"今天 · {today}"
     body = channel_tabs_markup(chosen, today)

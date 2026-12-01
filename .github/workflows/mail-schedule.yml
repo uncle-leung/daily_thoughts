@@ -7,9 +7,10 @@ on:
     - cron: "0,15,30,45 0 * * *"
     - cron: "0,15,30,45 10 * * *"
     # GitHub often starts a schedule late or drops a tick. Keep checking while a
-    # letter is still due: 08:00–14:00 Shanghai (UTC 0–5) and 18:00 through 08:00
-    # the next morning (UTC 10–23).
-    - cron: "2,17,32,47 0-5,10-23 * * *"
+    # letter is still due: 08:00 through 24:00 Shanghai (UTC 0–15).
+    # UTC 16–23 is 00:00–08:00 Shanghai. Do not run then: that gap used to
+    # send the previous evening around 07:00, and the page kept yesterday's letter.
+    - cron: "2,17,32,47 0-15 * * *"
   workflow_dispatch:
 
 permissions:

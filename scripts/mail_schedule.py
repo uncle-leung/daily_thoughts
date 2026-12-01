@@ -2,9 +2,11 @@
 """Send each daily letter once, starting at its Shanghai time.
 
 GitHub Actions starts scheduled work late and sometimes skips a tick.
-A morning letter stays open from its clock time until 14:00. An evening
-letter stays open until 08:00 the next morning, so a run after midnight
-still sends last night's letters. Each mailbox is sent at most once per slot.
+A morning letter stays open from its own clock time until that channel's
+evening slot. An evening letter stays open until midnight the same day.
+Nothing is sent between midnight and 08:00: a run in that gap used to
+deliver the previous evening around 07:00 and the page filed it as yesterday.
+Each mailbox is sent at most once per slot.
 """
 
 from __future__ import annotations
@@ -14,15 +16,14 @@ import os
 import re
 import subprocess
 import sys
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
-# 14:00 Shanghai is 06:00 UTC, the same cutoff the letter body uses to
-# choose morning versus evening copy. Evening stays open until the next 08:00.
+# Morning letters open at 08:00 Shanghai and stay due until that channel's
+# evening slot. Evening letters are due only until midnight the same day.
 MORNING_OPEN = (8, 0)
-MORNING_CLOSE = (14, 0)
 SLOTS = {
     "trending": ("08:00", "18:00"),
     "events": ("08:15", "18:15"),
@@ -94,24 +95,26 @@ def _minutes(value: datetime | tuple[int, int] | str) -> int:
 
 
 def slot_day(now: datetime, slot: str) -> date:
-    """Calendar day the slot belongs to. After midnight, evening is still yesterday."""
-    current = _stamp(now)
-    if _minutes(slot) >= _minutes("12:00") and _minutes(current) < _minutes(MORNING_OPEN):
-        return current.date() - timedelta(days=1)
-    return current.date()
+    """Calendar day the slot belongs to. A slot is never pushed onto the next morning."""
+    return _stamp(now).date()
+
+
+def letter_clock(now: datetime, slot: str) -> datetime:
+    """Scheduled Shanghai instant for a slot. Late runners still print this time."""
+    day = slot_day(now, slot)
+    hour, minute = int(slot[:2]), int(slot[3:])
+    return datetime(day.year, day.month, day.day, hour, minute, tzinfo=SHANGHAI)
 
 
 def due_delivery(kind: str, now: datetime | None = None) -> tuple[date, str] | None:
-    """Return the unsent slot that is open now, with the day it belongs to."""
+    """Return the slot that is open now, with the day it belongs to."""
     current = _stamp(now)
     morning, evening = SLOTS[kind]
     mins = _minutes(current)
     if mins >= _minutes(evening):
         return current.date(), evening
-    if _minutes(morning) <= mins < _minutes(MORNING_CLOSE):
+    if _minutes(morning) <= mins < _minutes(evening):
         return current.date(), morning
-    if mins < _minutes(MORNING_OPEN):
-        return current.date() - timedelta(days=1), evening
     return None
 
 
