@@ -1,15 +1,15 @@
-# 每日三封信
+# 每日四封信
 
-每天按上海时间发三封信，并把已经发出的正文留在一个公开页面上。收件邮箱只放在 GitHub Actions 的 Secret `DIGEST_TO` 和 `DIGEST_ALSO` 里，不写进仓库，运行日志里也不打印。
+每天按上海时间发四封信，并把已经发出的正文留在一个公开页面上。收件邮箱只放在 GitHub Actions 的 Secret `DIGEST_TO` 和 `DIGEST_ALSO` 里，不写进仓库，运行日志里也不打印。
 
 | 邮件 | 上海时间 | 内容 |
 | --- | --- | --- |
 | GitHub 热门项目 | 08:00、18:00 | [github.com/trending](https://github.com/trending) 的今日、本周、本月榜，另加一份中文社区今日榜 |
 | 国内外大事 | 08:15、18:15 | 国内 10 条、国外 10 条。每条先是中文，下面是学习用英文和生词 |
 | 每日想法 | 08:30、18:30 | 10 条，中英对照，先读中文再读英文，用来学英语 |
-| NBA直播 | 08:45、18:45 | 今天与明天的开球时间（上海），全国转播对照 [iptv-org sports.m3u](https://iptv-org.github.io/iptv/categories/sports.m3u) 里的 NBA TV / ESPN / TNT / ABC / Sportsnet |
+| 中国古代文学 | 08:45、18:45 | 当天十篇。文采、气势、意境、读出来顺口。每篇写明表达、意境、好在哪里；点开有配图、原文、白话和逐句 |
 
-主题上的时间是实际发出时的上海时间。上午和晚上不是同一组内容。NBA 那一封按开球日的上海日历切分今天/明天。
+主题上的时间是实际发出时的上海时间。GitHub 热门、大事和想法，上午和晚上不是同一组内容。中国古代文学同一天的两封是同一组十篇，按上海日历换日，四天一轮。
 
 ## 定时任务
 
@@ -41,7 +41,7 @@ GitHub 仍可能把计划任务推迟。上午拖过 14:00、晚上拖过第二�
 python3 scripts/github_trending_digest.py --html-out digests/latest.html --text-out digests/latest.txt
 python3 scripts/major_events.py --text-out digests/events.txt
 python3 scripts/daily_ideas.py --text-out digests/ideas.txt
-python3 scripts/nba_digest.py --text-out digests/nba.txt
+python3 scripts/classics_digest.py --text-out digests/classics.txt
 ```
 
 本地发信时从环境变量读收件人：
@@ -56,7 +56,7 @@ DIGEST_TO=发信邮箱 DIGEST_ALSO=另一个邮箱 QQ_SMTP_AUTH_CODE=你的授�
 
 https://uncle-leung.github.io/daily_thoughts/
 
-页面只展示上海日历的今天和昨天，每个频道只留这两天里最近发出的一封。更早的正文仍在 `archive/`，页面上不再列出。2026-10-28 上午 10:17 那三封是页面做好之前发的，只有发送记录，没有正文。
+页面只展示上海日历的今天和昨天，每个频道只留这两天里最近发出的一封。更早的正文仍在 `archive/`，页面上不再列出。中国古代文学这一栏不嵌邮件，直接列出当天十篇，点进 `docs/classics/` 里的单篇。2026-10-28 上午 10:17 那三封是页面做好之前发的，只有发送记录，没有正文。
 
 GitHub Free 只给公开仓库提供 Pages。仓库改为公开后，在 **Settings → Pages** 选择 **GitHub Actions**。这一步还没选时，部署会失败，信仍然会发出。
 

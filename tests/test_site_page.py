@@ -82,20 +82,21 @@ class SitePageTest(unittest.TestCase):
         )
         remember_letter(
             self.root,
-            "nba",
+            "classics",
             "08:45",
             datetime(2026, 10, 28, 8, 50, tzinfo=SHANGHAI),
-            "NBA直播",
-            "<!DOCTYPE html><html><body><td style=\"background:#1f2328;color:#c9d1d9\">NBA</td></body></html>",
-            "nba\n",
+            "中国古代文学",
+            "<!DOCTYPE html><html><body><td style=\"background:#1f2328;color:#c9d1d9\">文</td></body></html>",
+            "classics\n",
         )
         rebuild_site(self.root, NOW)
         index = (self.root / "docs" / "index.html").read_text(encoding="utf-8")
         self.assertIn("Space Grotesk", index)
         self.assertIn("Daily Thoughts", index)
         self.assertIn("--accent: #14b8a6", index)
-        self.assertIn(">NBA LIVE</button>", index)
-        letter = (self.root / "docs" / "letters" / "2026-10-28" / "nba-0845.html").read_text(encoding="utf-8")
+        self.assertIn(">中国古代文学</button>", index)
+        self.assertNotIn("NBA LIVE", index)
+        letter = (self.root / "docs" / "letters" / "2026-10-28" / "classics-0845.html").read_text(encoding="utf-8")
         self.assertIn("data-daily-theme", letter)
         self.assertIn("#0c2430", letter)
 
@@ -191,19 +192,22 @@ class SitePageTest(unittest.TestCase):
         self.assertIn(">GITHUB TRENDING</button>", page)
         self.assertIn(">MAJOR EVENTS</button>", page)
         self.assertIn(">DAILY THOUGHTS</button>", page)
-        self.assertIn(">NBA LIVE</button>", page)
+        self.assertIn(">中国古代文学</button>", page)
+        self.assertNotIn("NBA LIVE", page)
         self.assertNotIn("GITHUB TRENDING ·", page)
         self.assertNotIn("MAJOR EVENTS ·", page)
         self.assertNotIn("DAILY THOUGHTS ·", page)
-        self.assertNotIn("NBA LIVE ·", page)
         self.assertIn('src="letters/2026-10-28/trending-0800.html"', page)
         self.assertNotIn("letters/2026-10-27/trending-", page)
         self.assertNotIn("letters/2026-10-26/", page)
         self.assertIn('src="letters/2026-10-28/ideas-1830.html"', page)
         self.assertNotIn("ideas-0830.html", page)
         self.assertIn('src="letters/2026-10-27/events-0815.html"', page)
-        self.assertIn('data-channel="nba" data-empty="true"', page)
-        self.assertIn("今天和昨天都还没有这封信。", page)
+        self.assertIn('data-classics-root', page)
+        self.assertIn("<b>表达</b>", page)
+        self.assertIn("<b>意境</b>", page)
+        self.assertIn("<b>好在</b>", page)
+        self.assertNotIn('class="empty"', page)
         self.assertNotIn("更早的信", page)
         self.assertNotIn("下面是最近留下的内容", page)
         self.assertIn('id="pending" hidden', page)
@@ -215,20 +219,20 @@ class SitePageTest(unittest.TestCase):
                 'type="button" role="tab" id="tab-channel-trending" aria-controls="panel-channel-trending" aria-selected="true">GITHUB TRENDING',
                 'type="button" role="tab" id="tab-channel-events" aria-controls="panel-channel-events" aria-selected="false">MAJOR EVENTS',
                 'type="button" role="tab" id="tab-channel-ideas" aria-controls="panel-channel-ideas" aria-selected="false">DAILY THOUGHTS',
-                'type="button" role="tab" id="tab-channel-nba" aria-controls="panel-channel-nba" aria-selected="false">NBA LIVE',
+                'type="button" role="tab" id="tab-channel-classics" aria-controls="panel-channel-classics" aria-selected="false">中国古代文学',
             ],
         )
 
     def test_missing_today_shows_yesterday_and_not_older_days(self) -> None:
-        self._store("nba", "08:45", datetime(2026, 10, 27, 8, 50, tzinfo=SHANGHAI))
-        self._store("nba", "18:45", datetime(2026, 10, 27, 18, 50, tzinfo=SHANGHAI))
-        self._store("nba", "18:45", datetime(2026, 10, 26, 18, 50, tzinfo=SHANGHAI))
+        self._store("ideas", "08:45", datetime(2026, 10, 27, 8, 50, tzinfo=SHANGHAI))
+        self._store("ideas", "18:45", datetime(2026, 10, 27, 18, 50, tzinfo=SHANGHAI))
+        self._store("ideas", "18:45", datetime(2026, 10, 26, 18, 50, tzinfo=SHANGHAI))
         self._store("trending", "18:00", datetime(2026, 10, 31, 18, 5, tzinfo=SHANGHAI))
         page = rebuild_site(self.root, NOW).read_text(encoding="utf-8")
         self.assertIn("今天还没有发出的邮件。下面是昨天的信。", page)
         self.assertNotIn('id="pending" hidden', page)
-        self.assertIn('src="letters/2026-10-27/nba-1845.html"', page)
-        self.assertNotIn("nba-0845.html", page)
+        self.assertIn('src="letters/2026-10-27/ideas-1845.html"', page)
+        self.assertNotIn("ideas-0845.html", page)
         self.assertNotIn("letters/2026-10-26/", page)
         self.assertNotIn("letters/2026-10-31/", page)
         self.assertIn('data-day="2026-10-27"', page)
@@ -254,7 +258,8 @@ class SitePageTest(unittest.TestCase):
         )
         self.assertEqual(picked["events"][0], "2026-10-31")
         self.assertEqual(picked["events"][1]["slot"], "18:15")
-        self.assertIsNone(picked["nba"])
+        self.assertIsNone(picked["classics"])
+        self.assertNotIn("nba", picked)
 
 
 if __name__ == "__main__":

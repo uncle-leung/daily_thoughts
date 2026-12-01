@@ -22,16 +22,16 @@ KIND_TITLE = {
     "trending": "GitHub 热门项目",
     "events": "国内外大事",
     "ideas": "每日想法",
-    "nba": "NBA直播",
+    "classics": "中国古代文学",
 }
 KIND_TAB_LABEL = {
     "trending": "GITHUB TRENDING",
     "events": "MAJOR EVENTS",
     "ideas": "DAILY THOUGHTS",
-    "nba": "NBA LIVE",
+    "classics": "中国古代文学",
 }
-KIND_ORDER = ("trending", "events", "ideas", "nba")
-STEM_RE = re.compile(r"^(trending|events|ideas|nba)-(\d{4})$")
+KIND_ORDER = ("trending", "events", "ideas", "classics")
+STEM_RE = re.compile(r"^(trending|events|ideas|classics)-(\d{4})$")
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.I | re.S)
 ANCHOR_RE = re.compile(r"<a\b([^>]*)>", re.I)
 RANK_SECTION_RE = re.compile(
@@ -405,7 +405,7 @@ def _letter_html(day: str, row: dict[str, str], *, heading: bool = True) -> str:
     return f"<article class=\"letter missing\"{attrs}>{head}{meta}<p>{note}</p></article>"
 
 
-def channel_tabs_markup(chosen: dict[str, tuple[str, dict[str, str]] | None]) -> str:
+def channel_tabs_markup(chosen: dict[str, tuple[str, dict[str, str]] | None], today: str) -> str:
     """One tab per channel, labeled with the channel name and no send time."""
     selected_index = 0
     for index, kind in enumerate(KIND_ORDER):
@@ -425,7 +425,11 @@ def channel_tabs_markup(chosen: dict[str, tuple[str, dict[str, str]] | None]) ->
             f"{html.escape(label)}</button>"
         )
         item = chosen.get(kind)
-        if item is None:
+        if kind == "classics":
+            from classics_pages import classics_board_markup
+
+            body = classics_board_markup(date.fromisoformat(today))
+        elif item is None:
             body = (
                 f'<p class="empty" data-channel="{html.escape(kind)}" data-empty="true">'
                 "今天和昨天都还没有这封信。</p>"
@@ -455,11 +459,12 @@ def _pending_copy(today_sent: bool, yesterday_shown: bool) -> tuple[str, str]:
 def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> str:
     chosen = latest_letters(days, today)
     yesterday = _shift_day(today, -1)
-    today_sent = any(item is not None and item[0] == today for item in chosen.values())
-    yesterday_shown = any(item is not None and item[0] == yesterday for item in chosen.values())
+    mailed = {kind: item for kind, item in chosen.items() if kind != "classics"}
+    today_sent = any(item is not None and item[0] == today for item in mailed.values())
+    yesterday_shown = any(item is not None and item[0] == yesterday for item in mailed.values())
     pending_attr, pending_text = _pending_copy(today_sent, yesterday_shown)
     lead = f"今天 · {today}"
-    body = channel_tabs_markup(chosen)
+    body = channel_tabs_markup(chosen, today)
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -468,7 +473,7 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
   <title>今日邮件 · Daily Thoughts</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {{
       color-scheme: light;
@@ -690,6 +695,87 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
     }}
     #pending {{ margin-top: 14px; color: #fde68a; }}
     #pending[hidden] {{ display: none; }}
+    .classics-head {{
+      background: rgba(255,255,255,0.78);
+      border: 1px solid rgba(183,199,214,0.95);
+      border-radius: 16px;
+      padding: 18px 18px 14px;
+    }}
+    .classics-kicker {{
+      margin: 0;
+      color: #8f2d2d;
+      font-family: "Noto Serif SC", "Songti SC", serif;
+      letter-spacing: 0.18em;
+      font-size: 12px;
+    }}
+    .classics-head h2 {{
+      margin: 8px 0 0;
+      font-family: "Noto Serif SC", "Songti SC", serif;
+      font-size: 28px;
+      letter-spacing: 0.08em;
+    }}
+    .classics-head p {{ margin: 8px 0 0; line-height: 1.7; }}
+    .classic-cards {{
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }}
+    .classic-cards a {{
+      display: block;
+      position: relative;
+      text-decoration: none;
+      color: #1c140c;
+      background: #f7f1e6;
+      border: 1px solid #e0d3c0;
+      border-radius: 14px;
+      padding: 14px 16px 14px 58px;
+    }}
+    .classic-cards a:hover {{ border-color: #8f2d2d; }}
+    .classic-no {{
+      position: absolute;
+      left: 14px;
+      top: 16px;
+      width: 32px;
+      height: 32px;
+      border: 1px solid #8f2d2d;
+      color: #8f2d2d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Noto Serif SC", "Songti SC", serif;
+    }}
+    .classic-meta {{
+      display: block;
+      color: #6d5c4a;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+    }}
+    .classic-cards strong {{
+      display: block;
+      margin-top: 4px;
+      font-family: "Noto Serif SC", "Songti SC", serif;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+    }}
+    .classic-lead {{
+      display: block;
+      margin-top: 6px;
+      font-size: 16px;
+      line-height: 1.7;
+    }}
+    .classic-note {{
+      display: block;
+      margin-top: 6px;
+      font-size: 13px;
+      line-height: 1.65;
+      color: #3d342b;
+    }}
+    .classic-note b {{
+      color: #8f2d2d;
+      margin-right: 6px;
+    }}
     @media (max-width: 640px) {{
       header.top {{ padding: 22px 18px; }}
       .letter-tabs button {{ padding: 9px 10px; letter-spacing: 0.04em; font-size: 11px; }}
@@ -702,7 +788,7 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
       <p class="brand">Daily Thoughts</p>
       <h1>今日邮件</h1>
       <p id="lead" data-date="{html.escape(today)}">{html.escape(lead)}</p>
-      <p>这里显示今天和昨天的信。点上方频道切换，不用一直往下翻。</p>
+      <p>这里显示今天和昨天的信。中国古代文学每天换十篇，点进去能看原文、配图，以及它在表达什么、意境在哪、好在哪里。</p>
       <p id="pending"{pending_attr}>{html.escape(pending_text)}</p>
     </header>
     {body}
@@ -798,6 +884,7 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
       }}
     }})();
   </script>
+  <script src="classics/read.js"></script>
 </body>
 </html>
 """
@@ -840,6 +927,9 @@ def rebuild_site(root: Path, now: datetime | None = None) -> Path:
                 theme_published_letter(open_links_in_new_tab(body)),
                 encoding="utf-8",
             )
+    from classics_pages import publish_classics
+
+    publish_classics(docs)
     index = docs / "index.html"
     index.write_text(render_index(days, today), encoding="utf-8")
     (docs / ".nojekyll").write_text("", encoding="utf-8")

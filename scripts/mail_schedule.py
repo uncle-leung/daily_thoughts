@@ -27,7 +27,7 @@ SLOTS = {
     "trending": ("08:00", "18:00"),
     "events": ("08:15", "18:15"),
     "ideas": ("08:30", "18:30"),
-    "nba": ("08:45", "18:45"),
+    "classics": ("08:45", "18:45"),
 }
 COMMANDS = {
     "trending": [
@@ -54,13 +54,13 @@ COMMANDS = {
         "--text-out",
         "digests/ideas.txt",
     ],
-    "nba": [
-        "scripts/nba_digest.py",
+    "classics": [
+        "scripts/classics_digest.py",
         "--send",
         "--html-out",
-        "digests/nba.html",
+        "digests/classics.html",
         "--text-out",
-        "digests/nba.txt",
+        "digests/classics.txt",
     ],
 }
 
