@@ -31,7 +31,7 @@ from bilingual import (  # noqa: E402
     vocab_html,
 )
 from cursor_news import load_cursor_events  # noqa: E402
-from mail_schedule import begin_send, require_recipient  # noqa: E402
+from mail_schedule import begin_send, letter_clock, require_recipient  # noqa: E402
 from github_trending_digest import USER_AGENT, finish_delivery  # noqa: E402
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
@@ -438,6 +438,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if require_recipient() is None:
             return 3
+        now = letter_clock(now, slot)
     cursor_pair = load_cursor_events(now)
     if cursor_pair is not None:
         domestic, world = cursor_pair

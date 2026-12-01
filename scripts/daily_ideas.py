@@ -29,7 +29,7 @@ from bilingual import (
 )
 from current_signals import load_signals, simplify_signal
 from cursor_news import load_cursor_ideas
-from mail_schedule import begin_send, require_recipient
+from mail_schedule import begin_send, letter_clock, require_recipient
 from github_trending_digest import finish_delivery
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
@@ -516,6 +516,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if require_recipient() is None:
             return 3
+        now = letter_clock(now, slot)
     ideas = load_cursor_ideas(now)
     if ideas is None:
         try:

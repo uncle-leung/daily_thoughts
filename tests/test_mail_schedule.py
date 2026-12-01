@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import daily_ideas  # noqa: E402
 import github_trending_digest  # noqa: E402
 import major_events  # noqa: E402
-import nba_digest  # noqa: E402
+import classics_digest  # noqa: E402
 from mail_schedule import (  # noqa: E402
     begin_send,
     letters_due,
@@ -50,12 +50,12 @@ class MailScheduleTest(unittest.TestCase):
         self.assertEqual(begin_send("trending", early), "08:00")
         self.assertIsNone(begin_send("events", early))
         self.assertIsNone(begin_send("ideas", early))
-        self.assertIsNone(begin_send("nba", early))
+        self.assertIsNone(begin_send("classics", early))
         late_morning = datetime(2026, 10, 28, 9, 9, tzinfo=SHANGHAI)
         self.assertEqual(begin_send("trending", late_morning), "08:00")
         self.assertEqual(begin_send("events", late_morning), "08:15")
         self.assertEqual(begin_send("ideas", late_morning), "08:30")
-        self.assertEqual(begin_send("nba", late_morning), "08:45")
+        self.assertEqual(begin_send("classics", late_morning), "08:45")
 
     def test_a_sent_slot_is_not_repeated(self) -> None:
         now = datetime(2026, 10, 28, 8, 20, tzinfo=SHANGHAI)
@@ -68,7 +68,7 @@ class MailScheduleTest(unittest.TestCase):
         self.assertEqual(begin_send("trending", late), "18:00")
         self.assertEqual(begin_send("events", late), "18:15")
         self.assertEqual(begin_send("ideas", late), "18:30")
-        self.assertEqual(begin_send("nba", late), "18:45")
+        self.assertEqual(begin_send("classics", late), "18:45")
 
     def test_before_the_slot_nothing_is_due_once_last_night_went_out(self) -> None:
         now = datetime(2026, 10, 28, 7, 50, tzinfo=SHANGHAI)
@@ -76,38 +76,38 @@ class MailScheduleTest(unittest.TestCase):
             ("trending", "18:00"),
             ("events", "18:15"),
             ("ideas", "18:30"),
-            ("nba", "18:45"),
+            ("classics", "18:45"),
         ):
             mark_sent(kind, now, slot)
         self.assertIsNone(begin_send("trending", now))
         self.assertIsNone(begin_send("ideas", now))
-        self.assertIsNone(begin_send("nba", now))
+        self.assertIsNone(begin_send("classics", now))
 
-    def test_a_run_after_midnight_sends_yesterdays_evening_letter(self) -> None:
+    def test_a_run_after_midnight_waits_for_the_morning_slot(self) -> None:
         late = datetime(2026, 11, 2, 0, 42, tzinfo=SHANGHAI)
-        self.assertEqual(begin_send("trending", late), "18:00")
-        mark_sent("trending", late, "18:00")
-        marker = Path(os.environ["MAIL_STATE_DIR"]) / "2026-11-01" / "trending-1800"
-        self.assertTrue(marker.is_file())
-        self.assertFalse((Path(os.environ["MAIL_STATE_DIR"]) / "2026-11-02" / "trending-1800").exists())
         self.assertIsNone(begin_send("trending", late))
+        self.assertEqual(letters_due(late), [])
+        early = datetime(2026, 12, 1, 7, 1, tzinfo=SHANGHAI)
+        self.assertIsNone(begin_send("trending", early))
+        self.assertIsNone(begin_send("classics", early))
         morning = datetime(2026, 11, 2, 8, 0, tzinfo=SHANGHAI)
         self.assertEqual(begin_send("trending", morning), "08:00")
 
-    def test_a_delayed_morning_runner_still_sends_until_14(self) -> None:
+    def test_a_delayed_morning_runner_still_sends_until_the_evening_slot(self) -> None:
         late = datetime(2026, 10, 29, 10, 40, tzinfo=SHANGHAI)
-        self.assertEqual(letters_due(late), ["trending", "events", "ideas", "nba"])
-        still_open = datetime(2026, 10, 29, 13, 39, tzinfo=SHANGHAI)
-        self.assertEqual(begin_send("trending", still_open), "08:00")
-        self.assertEqual(letters_due(still_open), ["trending", "events", "ideas", "nba"])
-        closed = datetime(2026, 10, 29, 14, 0, tzinfo=SHANGHAI)
-        self.assertEqual(letters_due(closed), [])
+        self.assertEqual(letters_due(late), ["trending", "events", "ideas", "classics"])
+        afternoon = datetime(2026, 10, 29, 15, 30, tzinfo=SHANGHAI)
+        self.assertEqual(begin_send("trending", afternoon), "08:00")
+        self.assertEqual(letters_due(afternoon), ["trending", "events", "ideas", "classics"])
+        evening = datetime(2026, 10, 29, 18, 0, tzinfo=SHANGHAI)
+        self.assertEqual(begin_send("trending", evening), "18:00")
+        self.assertEqual(begin_send("events", evening), "08:15")
 
     def test_a_delayed_evening_runner_still_sends_after_23(self) -> None:
         delayed = datetime(2026, 10, 28, 20, 30, tzinfo=SHANGHAI)
-        self.assertEqual(letters_due(delayed), ["trending", "events", "ideas", "nba"])
+        self.assertEqual(letters_due(delayed), ["trending", "events", "ideas", "classics"])
         at_close_used_to_be = datetime(2026, 10, 28, 23, 0, tzinfo=SHANGHAI)
-        self.assertEqual(letters_due(at_close_used_to_be), ["trending", "events", "ideas", "nba"])
+        self.assertEqual(letters_due(at_close_used_to_be), ["trending", "events", "ideas", "classics"])
 
     def test_missing_recipient_does_not_start_the_letters(self) -> None:
         os.environ.pop("DIGEST_TO", None)
@@ -145,10 +145,10 @@ class MailScheduleTest(unittest.TestCase):
             with patch.object(daily_ideas, "load_cursor_ideas") as load_ideas:
                 self.assertEqual(daily_ideas.main(["--send"]), 3)
                 load_ideas.assert_not_called()
-        with patch.object(nba_digest, "_stamp", return_value=now):
-            with patch.object(nba_digest, "load_iptv_catalog") as load_catalog:
-                self.assertEqual(nba_digest.main(["--send"]), 3)
-                load_catalog.assert_not_called()
+        with patch.object(classics_digest, "_stamp", return_value=now):
+            with patch("github_trending_digest.finish_delivery") as finish:
+                self.assertEqual(classics_digest.main(["--send"]), 3)
+                finish.assert_not_called()
 
     def test_extra_mailbox_is_appended_and_duplicates_are_dropped(self) -> None:
         os.environ["DIGEST_TO"] = " owner@example.com, not-an-email "
@@ -207,9 +207,9 @@ class MailScheduleTest(unittest.TestCase):
         marker = Path(os.environ["MAIL_STATE_DIR"]) / "2026-10-28" / "trending-0800"
         self.assertNotIn("owner@example.com", marker.read_text(encoding="utf-8"))
 
-    def test_idle_hour_does_not_start_letters(self) -> None:
+    def test_before_morning_does_not_start_letters(self) -> None:
         os.environ["DIGEST_TO"] = "reader@example.com"
-        now = datetime(2026, 10, 29, 15, 0, tzinfo=SHANGHAI)
+        now = datetime(2026, 10, 29, 7, 1, tzinfo=SHANGHAI)
         with patch("mail_schedule._stamp", return_value=now):
             with patch("mail_schedule.subprocess.run") as run:
                 code = main()
