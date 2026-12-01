@@ -1,0 +1,67 @@
+每日想法 · 2026-12-01 18:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-01 18:30 上海时间
+
+1. [世间 · World] 台湾地方选举：16字全名「王妃」如何高票当选桃园市议员？
+EN: Taiwan local elections: How did the 16-character name "Princess" get elected as a Taoyuan City Councilor with a high vote?
+BBC中文报道，台湾开票夜反覆唱出十六字全名，「王妃天崩开局穿越整顿霸凌者佀广洋」在桃园一选区何以拿下最高票。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: BBC Chinese reported that on the voting night in Taiwan, the full sixteen-character name was repeatedly sung, and why "Princess Tianbeng Begins to Travel to Rectify the Bully Gu Guangyang" won the highest number of votes in a constituency in Taoyuan. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: election 选举 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节
+EN: Valve cancels next February's Steam New Product Festival due to massive influx of AI slop
+Solidot报道，由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that due to the influx of AI slop games, Valve announced the cancellation of the Steam New Product Festival next February. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] 从岗位到课堂，学大教育探索AI应用人才培养新路径
+EN: From job to classroom, Xueda Education explores new paths for cultivating AI application talents
+中国日报网报道，从岗位到课堂，学大教育探索AI应用人才培养新路径。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: China Daily reported that from the workplace to the classroom, Xueda Education is exploring new ways to cultivate AI application talents. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 消费券变了 养老、家政、宠物都能用 服务消费更划算了
+EN: Consumption coupons have changed. They can be used for elderly care, housekeeping, and pets. Service consumption is more cost-effective.
+新浪财经报道，消费券变了 养老、家政、宠物都能用 服务消费更划算了。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: Sina Finance reported that consumer coupons have changed and can be used for elderly care, housekeeping, and pets, making service consumption more cost-effective. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: elder care 养老 · aging population 老龄化 · job 岗位
+
+5. [财富 · Wealth] 现货黄金一度涨破3700美元，周大福、周生生等金价重返1100元
+EN: Spot gold once rose above 3,700 US dollars, and gold prices such as Chow Tai Fook and Chow Sang Sang returned to 1,100 yuan.
+中华网财经报道，现货黄金一度涨破3700美元，周大福、周生生等金价重返1100元。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: China.com Financial reported that spot gold once rose above 3,700 US dollars, and gold prices such as Chow Tai Fook and Chow Sang Sang returned to 1,100 yuan. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: gold 黄金 · funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+6. [健康 · Health] 基于癌症护士与临床营养师多维教育干预的实体瘤患者癌症相关性恶病质预防随机对照试验研究
+EN: A randomized controlled trial on the prevention of cancer-related cachexia in patients with solid tumors based on multidimensional educational intervention between cancer nurses and clinical nutritionists
+生物通报道，基于癌症护士与临床营养师多维教育干预的实体瘤患者癌症相关性恶病质预防随机对照试验研究。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Biology News reported that a randomized controlled trial study was conducted on the prevention of cancer-related cachexia in patients with solid tumors based on multi-dimensional educational intervention by cancer nurses and clinical nutritionists. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+7. [世间 · World] 朝鲜烤肉店热潮：战争与网络犯罪带来大量资金推波助澜
+EN: North Korea's BBQ restaurant craze: Fueled by huge amounts of money from war and cybercrime
+BBC报道，朝鲜烤肉店热潮：战争与网络犯罪带来大量资金推波助澜。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: BBC reported that North Korea’s barbecue restaurant craze: war and cybercrime bring a lot of money to fuel the fire. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: election 选举 · conflict 冲突 · sanctions 制裁
+
+8. [知识 · Knowledge] Signal 将阻止 AI 助手通过屏幕读取消息
+EN: Signal will prevent AI assistants from reading messages through the screen
+Solidot报道，越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Solidot reported that more and more smartphones have built-in AI assistants, such as Google's Gemini and Apple's Siri. They can read all the content displayed on the screen and store any information obtained. Whether it is ultimately stored in a local database or a remote server depends on the operating system agent (OS agent). The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: remote 远程 · model 模型
+
+9. [知识 · Knowledge] Nvidia：揭秘这家游戏晶片制造商如何成为市值数兆美元的AI巨头
+EN: Nvidia: How the gaming chip maker became a multi-trillion dollar AI giant
+BBC中文报道，短短几年内，Nvidia这家晶片制造商已发展成为全球最重要的科技公司之一。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that in just a few years, Nvidia, a chip manufacturer, has developed into one of the most important technology companies in the world. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+10. [知识 · Knowledge] 前沿 AI 实验室可能找到了 RSA 的弱点
+EN: Frontier AI Lab may have found a weakness in RSA
+Solidot报道，多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that several computer scientists claim that cutting-edge AI labs such as OpenAI and Anthropic may have discovered algorithms that could compromise the security of internet communications. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: algorithm 算法 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
