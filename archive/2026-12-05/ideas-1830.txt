@@ -1,0 +1,68 @@
+每日想法 · 2026-12-05 18:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-05 18:30 上海时间
+
+1. [世间 · World] 特朗普称中期选举失利是解决伊朗问题的“小代价”
+EN: Trump calls midterm election defeat a 'small price' to pay for solving Iran problem
+紫牛新闻报道，特朗普称中期选举失利是解决伊朗问题的“小代价”。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: Ziniu News reported that Trump called the midterm election defeat a "small price" to pay for solving the Iran problem. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: election 选举 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 黄仁勋在听证会承认「晶片被走私到中国」
+EN: Jensen Huang admitted at the hearing that "chips were smuggled into China"
+BBC中文报道，黄仁勋历经了三小时激烈的答问，美国总统特朗普在听证会期间受访称仍然支持黄仁勋，但未来几天「很容易改变主意」。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: BBC Chinese reported that Jensen Huang went through three hours of intense questions and answers. During the hearing, US President Trump was interviewed and said that he still supports Jensen Huang, but "it is easy to change his mind" in the next few days. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: president 总统 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] OpenAI 要求员工在IPO前将营收作为“北极星”指标
+EN: OpenAI asks employees to use revenue as 'North Star' metric ahead of IPO
+新浪财经报道，OpenAI 要求员工在IPO前将营收作为“北极星”指标。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Sina Finance reported that OpenAI requires employees to use revenue as a "North Star" indicator before the IPO. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [健康 · Health] Anthropic CEO称十年内癌症心脏病或将成为历史
+EN: Anthropic CEO says cancer and heart disease may be a thing of the past within 10 years
+新浪网报道，Anthropic CEO称十年内癌症心脏病或将成为历史。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Sina reported that Anthropic CEO said that cancer and heart disease may become a thing of the past within ten years. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+5. [世间 · World] 让乌克兰冲突至少持续至2029年？英法发表联合声明：网传领导人通话记录是假的！
+EN: Let the conflict in Ukraine continue until at least 2029? Britain and France issued a joint statement: The leader's call records reported online are false!
+21财经报道，让乌克兰冲突至少持续至2029年，英法发表联合声明：网传领导人通话记录是假的。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: 21 Finance reported that the conflict in Ukraine will continue until at least 2029. Britain and France issued a joint statement: The leader’s call records uploaded online are false. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: conflict 冲突 · statement 声明 · leaders 领导人 · election 选举 · sanctions 制裁
+
+6. [知识 · Knowledge] 12月5日外盘头条：英伟达官宣推迟提交10-Q文件 Anthropic和OpenAI料将面临欧盟正式调查比特币跌破5万美元
+EN: External headlines on December 5: Nvidia officially announced that it will postpone the submission of 10-Q documents. Anthropic and OpenAI are expected to face formal investigations by the European Union. Bitcoin fell below $50,000.
+新浪财经报道，12月5日外盘头条：英伟达官宣推迟提交10-Q文件 Anthropic和OpenAI料将面临欧盟正式调查比特币跌破5万美元。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Sina Finance reported that the headlines on December 5 were: Nvidia officially announced that it would postpone the submission of 10-Q documents. Anthropic and OpenAI are expected to face formal investigations by the European Union. Bitcoin fell below $50,000. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: investigation 调查 · model 模型
+
+7. [知识 · Knowledge] 2026上市公司发展年会：AI重写产业与资本坐标
+EN: 2026 Annual Development Conference of Listed Companies: AI rewrites industry and capital coordinates
+中国科技网报道，2026上市公司发展年会：AI重写产业与资本坐标。资本扎堆时，新闻会把每一次融资写成转折点。转折对你是否成立，只看一件事：它有没有让你手头的工作更省时间；没有，就当背景。
+EN: China Science and Technology Network reported that the 2026 Annual Development Conference of Listed Companies: AI rewrites the coordinates of industry and capital. When capital crowds together, the news writes every funding round as a turning point. For you, it is a turning point only if it saves time on the work in your hands. If it does not, treat it as background.
+生词: funding 融资
+
+8. [知识 · Knowledge] 2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养
+EN: 2026 China Artificial Intelligence Conference opens in Chengdu, focusing on cutting-edge technology and talent training
+中国新闻网报道，2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: China News Network reported that the 2026 China Artificial Intelligence Conference opened in Chengdu, focusing on cutting-edge technology and talent cultivation. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+9. [知识 · Knowledge] 2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕- 中国日报网
+EN: The 2026 China Artificial Intelligence Conference and the annual meeting of deans (department heads) of the National Artificial Intelligence Institute opened in Chengdu - China Daily
+China Daily报道，2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕- 中国日报网。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: China Daily reported that the 2026 China Artificial Intelligence Conference and the annual meeting of deans (department heads) of the National Artificial Intelligence Institute opened in Chengdu - China Daily.com. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+10. [知识 · Knowledge] 2026大湾区（官洲）医学人工智能大会召开，钟南山：医疗AI要回到临床，还要经得住循证、验证和推广的考验
+EN: The 2026 Greater Bay Area (Guanzhou) Medical Artificial Intelligence Conference was held. Zhong Nanshan: Medical AI must return to clinical practice and must withstand the test of evidence-based, verification and promotion.
+广州日报新花城报道，2026大湾区（官洲）医学人工智能大会召开，钟南山：医疗AI要回到临床，还要经得住循证、验证和推广的考验。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Guangzhou Daily Xinhuacheng reported that the 2026 Greater Bay Area (Guanzhou) Medical Artificial Intelligence Conference was held. Zhong Nanshan: For medical AI to return to clinical practice, it must also withstand the test of evidence-based, verification and promotion. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: artificial intelligence 人工智能
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
