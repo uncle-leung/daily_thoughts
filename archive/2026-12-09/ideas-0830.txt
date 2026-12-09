@@ -1,0 +1,68 @@
+每日想法 · 2026-12-09 08:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-09 08:30 上海时间
+
+1. [世间 · World] 《战争雷霆》论坛关闭
+EN: War Thunder forum closed
+Solidot报道，曾经多次泄露军事机密的《战争雷霆》论坛宣布关闭，《战争雷霆》开发商 Gaijin Entertainment 称，在线环境始终在变，在游戏开发早期专门的论坛是玩家在网上进行交流的主要方式。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: Solidot reported that the "War Thunder" forum, which had repeatedly leaked military secrets, announced its closure. "War Thunder" developer Gaijin Entertainment said that the online environment is always changing. In the early days of game development, dedicated forums were the main way for players to communicate online. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: military 军事 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] Anthropic 和 OpenAI 先后发现椭圆曲线密码学弱点
+EN: Anthropic and OpenAI have discovered weaknesses in elliptic curve cryptography
+Solidot报道，《纽约时报》报道，Anthropic 和 OpenAI 的模型先后发现了椭圆曲线密码学（ECC）一个版本（估计是 ECC P-256）的弱点。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported and the New York Times reported that models from Anthropic and OpenAI have successively discovered weaknesses in a version of elliptic curve cryptography (ECC) (estimated to be ECC P-256). This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: model 模型 · artificial intelligence 人工智能 · funding 融资
+
+3. [工作 · Work] 「扶贫中」引爆中国舆论：VOGUE 编辑失言与青年就业焦虑
+EN: "Poverty Alleviation" Detonates Chinese Public Opinion: VOGUE Editor's Gaffe and Youth Employment Anxiety
+BBC中文报道，《VOGUE》中国版编辑「辣堡」因公开大学生求职信引发争议，舆论焦点迅速从个人失言，延伸至青年就业与社会阶层问题。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: BBC Chinese reported that the editor of "VOGUE" China, "Spicy Burger", caused controversy when he published the application letter of a college student. The focus of public opinion quickly extended from a personal gaffe to youth employment and social class issues. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 中国人民大学人口与健康学院与佛山市高明区卫生健康局共建健康中国社会实践与实习基地
+EN: The School of Population and Health of Renmin University of China and the Health Bureau of Gaoming District, Foshan City jointly build a healthy China social practice and internship base
+人大新闻网报道，中国人民大学人口与健康学院与佛山市高明区卫生健康局共建健康中国社会实践与实习基地。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: The National People's Congress News Network reported that the School of Population and Health of Renmin University of China and the Health Bureau of Gaoming District, Foshan City jointly built a healthy China social practice and internship base. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: aging population 老龄化 · job 岗位
+
+5. [财富 · Wealth] 前11月进出口49.8万亿元增20.8%，规模已超去年全年，11月单月增27.8%，南方基金司南投顾关注外需韧性与出口结构升级
+EN: In the first 11 months, imports and exports increased by 20.8% to 49.8 trillion yuan. The scale has exceeded last year's whole year. In November, the single-month increase was 27.8%. Southern Asset Management and Southern Investment Consulting are focusing on the resilience of external demand and the upgrade of the export structure.
+财联社报道，前11月进出口49.8万亿元增20.8%，规模已超去年全年，11月单月增27.8%，南方基金司南投顾关注外需韧性与出口结构升级。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: The Associated Press of Finance reported that imports and exports in the first 11 months increased by 20.8% to 49.8 trillion yuan, which exceeded the whole of last year. In November, the single-month increase was 27.8%. The Southern Asset Management Company, Nanjing Investment Consulting, paid attention to the resilience of external demand and the upgrade of the export structure. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: exports 出口 · funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+6. [健康 · Health] 【喜报】金宇优邦马流感灭活疫苗喜获农业农村部兽药产品批准文号
+EN: [Good News] Jinyu Youbang Horse Inactivated Influenza Vaccine has received a veterinary drug product approval number from the Ministry of Agriculture and Rural Affairs
+Sohu报道，【喜报】金宇优邦马流感灭活疫苗喜获农业农村部兽药产品批准文号。这是公共卫生消息，不是给你的治疗方案。防治方法只看卫生机构的说法，远方的数字改变不了今晚的作息，但提醒人不要把稳定当成永远。
+EN: Sohu reports, [Good news] Jinyu Youban’s inactivated equine influenza vaccine has received a veterinary drug product approval number from the Ministry of Agriculture and Rural Affairs. This is public-health news, not a treatment plan for you. For prevention and treatment, read only what health authorities say. A number far away does not change tonight's routine, but it is a reminder not to treat stability as permanent.
+生词: flu 流感 · vaccine 疫苗 · public health 公共卫生
+
+7. [世间 · World] 纽约中国移民厨师梁杰财遇害案，目前已知的细节
+EN: The murder of Chinese immigrant chef Liang Jiancai in New York, currently known details
+BBC中文报道，梁杰财下班乘搭地铁回家途中遭三名青少年袭击，当中包括一名12岁男童，他们分别被控谋杀、企图谋杀及袭击等罪名。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: BBC Chinese reported that Liang Jiechai was attacked by three teenagers on his way home from work on the subway, including a 12-year-old boy. They were charged with murder, attempted murder and assault. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: attack 袭击 · election 选举 · conflict 冲突 · sanctions 制裁
+
+8. [知识 · Knowledge] Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本
+EN: Paradox admits Crusader Kings 3 DLC contains AI-assisted text
+Solidot报道，Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Solidot reports that Paradox’s recently released “Crusader Kings 3” DLC “Silk and Silver” has caused controversy among players because its text is suspected to be written by LLM. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: model 模型
+
+9. [知识 · Knowledge] 用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方
+EN: The user threatened Anthropic while chatting with Claude and was reported to the police by Anthropic
+Solidot报道，7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Solidot reported that on July 29, a Claude user claimed in the chat that he planned to use C4 explosives to blow up Anthropic’s San Francisco headquarters that afternoon. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: police 警方
+
+10. [知识 · Knowledge] 调查显示八成科技从业者认为 AI 增加了工作量和工作压力
+EN: Survey shows that 80% of technology practitioners believe that AI has increased workload and work pressure
+Solidot报道，非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that a survey by the non-profit organization TechEquity showed that nearly 80% of technology practitioners believe that AI has increased workload and work pressure. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: investigation 调查 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
