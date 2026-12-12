@@ -1,0 +1,67 @@
+每日想法 · 2026-12-12 08:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-12 08:30 上海时间
+
+1. [世间 · World] 中国移民厨师梁杰财遇袭身亡案 表弟亲述：「他的生活正开始变好」
+EN: Chinese immigrant chef Liang Jiancai was attacked and killed, his cousin said: "His life is starting to get better."
+BBC中文报道，梁杰财表弟受访时表示，梁杰财一直努力工作、偿还债务，「他的生活正开始变好，却被夺走了生命」。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: BBC Chinese reported that Liang Jiechai's cousin said in an interview that Liang Jiechai had been working hard and paying off debts. "His life was starting to get better, but his life was taken away.". This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] Dario Amodei 想要杀死开放权重模型
+EN: Dario Amodei wants to kill the open weight model
+Solidot报道，美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that US lawmakers from both parties have proposed a new bill, the TRACE Act, which clearly requires platforms such as Hugging Face and GitHub to register users of specific models and tools they host. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: open weights 开放权重 · model 模型 · artificial intelligence 人工智能 · funding 融资
+
+3. [工作 · Work] 中央经济工作会议定调2027：就业跃升为最大关切
+EN: Central Economic Work Conference sets the tone for 2027: Employment becomes the biggest concern
+亚洲协会在发给BBC中文的分析中预计，2027年中国增长目标将定在4.5%左右；北京将维持大体支持性的财政和货币立场，但财政赤字不会大幅扩张。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: In an analysis sent to BBC Chinese, the Asia Society predicts that China's growth target will be set at around 4.5% in 2027; Beijing will maintain a generally supportive fiscal and monetary stance, but the fiscal deficit will not expand significantly. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 中央决定：明年适当提高养老金、继续“国补”
+EN: The central government has decided to increase pensions appropriately next year and continue “state subsidies”
+新浪网报道，中央决定：明年适当提高养老金、继续“国补”。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: Sina reported that the central government has decided to appropriately increase pensions next year and continue “state subsidies”. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: elder care 养老 · aging population 老龄化 · job 岗位
+
+5. [财富 · Wealth] 现货黄金价格涨1.02% 现货白银价格涨1%
+EN: Spot gold prices rose 1.02% and spot silver prices rose 1%.
+每日经济新闻报道，现货黄金价格涨1.02% 现货白银价格涨1%。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: Daily Economic News reported that spot gold prices rose 1.02% and spot silver prices rose 1%. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: gold 黄金 · funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+6. [健康 · Health] COL12A1相关疾病：从肌病型Ehlers-Danlos综合征到细胞外基质相关肌营养不良的再分类与多学科管理
+EN: COL12A1-related disorders: reclassification and multidisciplinary management from myopathic Ehlers-Danlos syndrome to extracellular matrix-associated muscular dystrophy
+生物通报道，COL12A1相关疾病：从肌病型Ehlers-Danlos综合征到细胞外基质相关肌营养不良的再分类与多学科管理。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Biology News reported that COL12A1-related diseases: reclassification and multidisciplinary management from myopathic Ehlers-Danlos syndrome to extracellular matrix-related muscular dystrophy. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+7. [世间 · World] 纽约中国移民厨师梁杰财遇害案，目前已知的细节
+EN: The murder of Chinese immigrant chef Liang Jiancai in New York, currently known details
+BBC中文报道，梁杰财下班乘搭地铁回家途中遭三名青少年袭击，当中包括一名12岁男童，他们分别被控谋杀、企图谋杀及袭击等罪名。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: BBC Chinese reported that Liang Jiechai was attacked by three teenagers on his way home from work on the subway, including a 12-year-old boy. They were charged with murder, attempted murder and assault. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: attack 袭击 · election 选举 · conflict 冲突 · sanctions 制裁
+
+8. [知识 · Knowledge] Muse登陆台湾香港：AI代理能做什么？风险怎么防？
+EN: Muse lands in Taiwan and Hong Kong: What can AI agents do? How to prevent risks?
+BBC中文报道，人工智能代理能协助用户「办事」，但科技专家警告，免费的应用背后有代价，大量个资或会被科技公司利用。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that artificial intelligence agents can help users "do things", but technology experts warn that there are costs behind free applications, and a large amount of personal data may be used by technology companies. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+9. [世间 · World] 国际新闻早知道丨普京提议俄乌战场“节日停火” 以军袭击加沙地带多地致8死多伤
+EN: Know the international news early丨Putin proposed a "holiday ceasefire" on the Russian-Ukrainian battlefield. The Israeli army attacked many places in the Gaza Strip, resulting in 8 deaths and many injuries.
+央广网报道，国际新闻早知道丨普京提议俄乌战场“节日停火” 以军袭击加沙地带多地致8死多伤。时事值得知道，是为了下次讨论时手里有事实，而不是只有转发。记住这一条的主体和结果，其余的评论可以先放下。
+EN: CCTV reported that international news had long been known: Putin proposed a "holiday cease-fire" on the Russian-Ukrainian battlefield. The Israeli army attacked many places in the Gaza Strip, killing 8 people and injuring many others. Current events are worth knowing so that the next conversation leaves you with facts, not only a repost. Remember who acted and what resulted. The rest of the commentary can wait.
+生词: ceasefire 停火 · attack 袭击
+
+10. [知识 · Knowledge] Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书
+EN: Anthropic CEO Dario Amodei personally approved the downloading of pirated e-books from Shadow Library BT
+Solidot报道，Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Solidot reports that Dario Amodei personally approved the downloading of pirated e-books from shadow libraries such as LibGen while working at OpenAI and co-founding Anthropic. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
