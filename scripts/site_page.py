@@ -922,7 +922,12 @@ def rebuild_site(root: Path, now: datetime | None = None) -> Path:
     if letters.exists():
         shutil.rmtree(letters)
     letters.mkdir(parents=True, exist_ok=True)
+    # The index only links today and yesterday. Older letter HTML stays in
+    # archive/ and is not published again.
+    window = _window_days(today)
     for day, rows in days:
+        if day not in window:
+            continue
         for row in rows:
             if not row["html"]:
                 continue

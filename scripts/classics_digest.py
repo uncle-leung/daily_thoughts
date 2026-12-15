@@ -8,7 +8,6 @@ import os
 import sys
 from datetime import datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -18,23 +17,18 @@ from classics_pages import (  # noqa: E402
     select_pieces,
     subject_for,
 )
-from mail_schedule import begin_send, letter_clock, require_recipient, slot_day  # noqa: E402
-
-SHANGHAI = ZoneInfo("Asia/Shanghai")
-
-
-def _stamp(now: datetime | None = None) -> datetime:
-    current = now or datetime.now(SHANGHAI)
-    if current.tzinfo is None:
-        return current.replace(tzinfo=SHANGHAI)
-    return current.astimezone(SHANGHAI)
+from mail_schedule import (  # noqa: E402
+    _stamp,
+    begin_send,
+    half_day_slot,
+    letter_clock,
+    require_recipient,
+    slot_day,
+)
 
 
 def slot_for(now: datetime | None = None) -> str:
-    current = _stamp(now)
-    from datetime import timezone
-
-    return "08:45" if current.astimezone(timezone.utc).hour < 6 else "18:45"
+    return half_day_slot(now, "08:45", "18:45")
 
 
 def edition_day(now: datetime, slot: str | None) -> datetime.date:
@@ -80,7 +74,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.send:
         sys.stdout.write(text)
         return 0
-    from github_trending_digest import finish_delivery
+    from mail_delivery import finish_delivery
 
     return finish_delivery(
         "classics",

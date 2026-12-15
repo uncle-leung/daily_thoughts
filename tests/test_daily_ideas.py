@@ -153,6 +153,8 @@ class DailyIdeasTest(unittest.TestCase):
 
     def test_slot_labels(self) -> None:
         self.assertEqual(slot_for(datetime(2026, 10, 28, 8, 30, tzinfo=SHANGHAI)), "08:30")
+        self.assertEqual(slot_for(datetime(2026, 10, 28, 13, 59, tzinfo=SHANGHAI)), "08:30")
+        self.assertEqual(slot_for(datetime(2026, 10, 28, 14, 0, tzinfo=SHANGHAI)), "18:30")
         self.assertEqual(slot_for(datetime(2026, 10, 28, 18, 30, tzinfo=SHANGHAI)), "18:30")
 
     def test_old_headlines_are_left_out(self) -> None:

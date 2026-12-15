@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import daily_ideas  # noqa: E402
 import github_trending_digest  # noqa: E402
+import mail_delivery  # noqa: E402
 import major_events  # noqa: E402
 import classics_digest  # noqa: E402
 from mail_schedule import (  # noqa: E402
@@ -191,9 +192,9 @@ class MailScheduleTest(unittest.TestCase):
             targets = list(kwargs["recipients"])  # type: ignore[index]
             return [targets[0]], targets[1:]
 
-        with patch.object(github_trending_digest, "send_qq_smtp", side_effect=fake_send):
-            with patch.object(github_trending_digest, "publish_sent_letter"):
-                code = github_trending_digest.finish_delivery(
+        with patch.object(mail_delivery, "send_qq_smtp", side_effect=fake_send):
+            with patch.object(mail_delivery, "publish_sent_letter"):
+                code = mail_delivery.finish_delivery(
                     "trending",
                     now,
                     "08:00",

@@ -9,7 +9,7 @@
 | 每日想法 | 08:30、18:30 | 10 条，中英对照，先读中文再读英文，用来学英语 |
 | 中国古代文学 | 08:45、18:45 | 当天十篇。文采、气势、意境、读出来顺口。每篇写明表达、意境、好在哪里；点开有配图、原文、白话和逐句 |
 
-主题上的时间是实际发出时的上海时间。GitHub 热门、大事和想法，上午和晚上不是同一组内容。中国古代文学同一天的两封是同一组十篇，按上海日历换日，四天一轮。
+主题和正文里印的时间是这一档的上海时间，不是运行器迟到后的钟点。GitHub 热门、大事和想法，上午和晚上不是同一组内容。中国古代文学同一天的两封是同一组十篇，按上海日历换日，四天一轮。
 
 ## 定时任务
 
@@ -50,13 +50,21 @@ python3 scripts/classics_digest.py --text-out digests/classics.txt
 DIGEST_TO=发信邮箱 DIGEST_ALSO=另一个邮箱 QQ_SMTP_AUTH_CODE=你的授权码 python3 scripts/github_trending_digest.py --send
 ```
 
+## 测试
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+只用 Python 标准库。向 `main` 推送，以及打开拉取请求时，`.github/workflows/tests.yml` 会跑同一条命令。
+
 ## 公开页面
 
 发出去的信留在 `archive/`，页面由 `docs/` 生成。定时任务提交这些文件后，触发 `.github/workflows/publish-page.yml`，部署到：
 
 https://uncle-leung.github.io/daily_thoughts/
 
-页面只展示上海日历的今天和昨天，每个频道只留这两天里最近发出的一封。更早的正文仍在 `archive/`，页面上不再列出。中国古代文学这一栏不嵌邮件，直接列出当天十篇，点进 `docs/classics/` 里的单篇。2026-10-28 上午 10:17 那三封是页面做好之前发的，只有发送记录，没有正文。
+页面只展示上海日历的今天和昨天，每个频道只留这两天里最近发出的一封。更早的正文仍在 `archive/`，页面上不再列出。`docs/letters/` 也只保留这两天的页面，不再把更早的信放进 GitHub Pages。中国古代文学这一栏不嵌邮件，直接列出当天十篇，点进 `docs/classics/` 里的单篇。2026-10-28 上午 10:17 那三封是页面做好之前发的，只有发送记录，没有正文。
 
 GitHub Free 只给公开仓库提供 Pages。仓库改为公开后，在 **Settings → Pages** 选择 **GitHub Actions**。这一步还没选时，部署会失败，信仍然会发出。
 

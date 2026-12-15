@@ -73,6 +73,16 @@ def _stamp(now: datetime | None = None) -> datetime:
     return current.astimezone(SHANGHAI)
 
 
+def half_day_slot(now: datetime | None, morning: str, evening: str) -> str:
+    """Morning slot until 14:00 Shanghai (06:00 UTC), then the evening slot.
+
+    Letter previews use this. Sending uses due_delivery instead, so a late
+    morning run still sends the morning letter until that channel's evening slot.
+    """
+    current = _stamp(now)
+    return morning if current.astimezone(ZoneInfo("UTC")).hour < 6 else evening
+
+
 def state_root() -> Path:
     override = os.environ.get("MAIL_STATE_DIR", "").strip()
     if override:

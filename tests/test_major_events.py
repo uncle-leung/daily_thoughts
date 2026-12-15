@@ -94,6 +94,8 @@ class MajorEventsTest(unittest.TestCase):
 
     def test_slot_labels(self) -> None:
         self.assertEqual(slot_for(datetime(2026, 10, 28, 8, 15, tzinfo=SHANGHAI)), "08:15")
+        self.assertEqual(slot_for(datetime(2026, 10, 28, 13, 59, tzinfo=SHANGHAI)), "08:15")
+        self.assertEqual(slot_for(datetime(2026, 10, 28, 14, 0, tzinfo=SHANGHAI)), "18:15")
         self.assertEqual(slot_for(datetime(2026, 10, 28, 18, 15, tzinfo=SHANGHAI)), "18:15")
 
 

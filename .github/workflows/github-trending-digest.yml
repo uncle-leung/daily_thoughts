@@ -36,7 +36,7 @@ jobs:
 
       - name: Publish the page
         id: save
-        if: success()
+        if: ${{ !cancelled() }}
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
@@ -50,7 +50,7 @@ jobs:
           fi
 
       - name: Ask Pages to deploy
-        if: steps.save.outputs.changed == 'true'
+        if: ${{ !cancelled() && steps.save.outputs.changed == 'true' }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

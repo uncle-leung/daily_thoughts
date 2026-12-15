@@ -1,15 +1,23 @@
 import pathlib
 import sys
+import tempfile
 import unittest
 import unittest.mock
 import urllib.error
-from datetime import datetime
+from datetime import date, datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
 
 import bilingual  # noqa: E402
-from bilingual import annotate_study_letter, attach_study_english, glossary_hits, usable_english  # noqa: E402
+from bilingual import (  # noqa: E402
+    annotate_study_letter,
+    attach_study_english,
+    glossary_hits,
+    retain_used_translations,
+    usable_english,
+)
 from major_events import render_html  # noqa: E402
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
@@ -102,6 +110,38 @@ class BilingualTest(unittest.TestCase):
         attach_study_english([item], translator=lambda _text: "", cache={}, write_cache=False)
         self.assertEqual(item["body_en"], "What is worth keeping is one concrete fact.")
         self.assertFalse(item.get("title_en"))
+
+    def test_cache_keeps_recent_letters_and_drops_old_ones(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old = root / "archive" / "2026-10-01"
+            recent = root / "archive" / "2026-12-14"
+            old.mkdir(parents=True)
+            recent.mkdir(parents=True)
+            (old / "events-0815.html").write_text("旧闻标题。这是很久以前的正文。", encoding="utf-8")
+            (recent / "ideas-0830.html").write_text("新近标题。这是这两周的正文。", encoding="utf-8")
+            cache = {
+                "旧闻标题。": "An old headline.",
+                "这是很久以前的正文。": "This is an old sentence.",
+                "新近标题。": "A recent headline.",
+                "这是这两周的正文。": "This is a recent sentence.",
+                "还没写进归档的新句子。": "A sentence not archived yet.",
+            }
+            kept = retain_used_translations(cache, root, today=date(2026, 12, 15))
+        self.assertEqual(
+            set(kept),
+            {"新近标题。", "这是这两周的正文。", "还没写进归档的新句子。"},
+        )
+        self.assertEqual(kept["新近标题。"], "A recent headline.")
+
+    def test_cache_without_an_archive_is_left_intact(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            kept = retain_used_translations(
+                {"一句还没归档的话。": "A sentence with no archive yet."},
+                Path(tmp),
+                today=date(2026, 12, 15),
+            )
+        self.assertEqual(kept, {"一句还没归档的话。": "A sentence with no archive yet."})
 
 
 if __name__ == "__main__":

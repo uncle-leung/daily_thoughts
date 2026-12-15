@@ -14,7 +14,6 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -31,10 +30,9 @@ from bilingual import (  # noqa: E402
     vocab_html,
 )
 from cursor_news import load_cursor_events  # noqa: E402
-from mail_schedule import begin_send, letter_clock, require_recipient  # noqa: E402
-from github_trending_digest import USER_AGENT, finish_delivery  # noqa: E402
+from mail_delivery import USER_AGENT, finish_delivery  # noqa: E402
+from mail_schedule import _stamp, begin_send, half_day_slot, letter_clock, require_recipient  # noqa: E402
 
-SHANGHAI = ZoneInfo("Asia/Shanghai")
 MAX_AGE = timedelta(hours=40)
 SENTENCE_RE = re.compile(r"(?<=[。！？])")
 TAG_RE = re.compile(r"<[^>]+>")
@@ -56,17 +54,10 @@ def sentence_count(text: str) -> int:
     return len([part for part in SENTENCE_RE.split(text) if part.strip()])
 
 
-def _stamp(now: datetime | None = None) -> datetime:
-    current = now or datetime.now(SHANGHAI)
-    if current.tzinfo is None:
-        return current.replace(tzinfo=SHANGHAI)
-    return current.astimezone(SHANGHAI)
-
-
 def slot_for(now: datetime | None = None) -> str:
-    current = _stamp(now)
     # 08:15 Shanghai is 00:15 UTC; 18:15 Shanghai is 10:15 UTC.
-    return "08:15" if current.astimezone(ZoneInfo("UTC")).hour < 6 else "18:15"
+    # The morning preview lasts until 14:00 Shanghai, matching the other letters.
+    return half_day_slot(now, "08:15", "18:15")
 
 
 def subject_for(now: datetime | None = None) -> str:

@@ -251,7 +251,7 @@ class ParseTrendingTest(unittest.TestCase):
         try:
             FakeSMTP.created = []
             FakeSMTP.reject_extra = False
-            with patch("github_trending_digest.smtplib.SMTP_SSL", FakeSMTP):
+            with patch("mail_delivery.smtplib.SMTP_SSL", FakeSMTP):
                 code, delivered = deliver_letter(
                     subject="subject",
                     text="hello",
@@ -272,7 +272,7 @@ class ParseTrendingTest(unittest.TestCase):
             FakeSMTP.created = []
             FakeSMTP.reject_extra = True
             notes = io.StringIO()
-            with patch("github_trending_digest.smtplib.SMTP_SSL", FakeSMTP):
+            with patch("mail_delivery.smtplib.SMTP_SSL", FakeSMTP):
                 with redirect_stderr(notes):
                     code, delivered = deliver_letter(
                         subject="subject",
@@ -295,6 +295,13 @@ class ParseTrendingTest(unittest.TestCase):
                     os.environ.pop(name, None)
                 else:
                     os.environ[name] = value
+
+    def test_delivery_helpers_are_shared(self) -> None:
+        import mail_delivery
+
+        self.assertIs(deliver_letter, mail_delivery.deliver_letter)
+        self.assertIs(formsubmit_needs_activation, mail_delivery.formsubmit_needs_activation)
+        self.assertIs(redact, mail_delivery.redact)
 
     def test_logs_do_not_keep_the_mailbox(self) -> None:
         self.assertEqual(
