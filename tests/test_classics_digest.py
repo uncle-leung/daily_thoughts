@@ -89,7 +89,7 @@ class ClassicsDigestTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             os.environ["MAIL_STATE_DIR"] = tmp
             with patch.object(classics_digest, "_stamp", return_value=now):
-                with patch("github_trending_digest.finish_delivery") as finish:
+                with patch("mail_delivery.finish_delivery") as finish:
                     self.assertEqual(classics_digest.main(["--send"]), 3)
                     finish.assert_not_called()
         os.environ.pop("MAIL_STATE_DIR", None)

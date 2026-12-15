@@ -12,7 +12,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 CATEGORY_EN = {
     "世间": "World",
@@ -184,6 +186,74 @@ def cache_path(root: Path | None = None) -> Path:
     return (root or repo_root()) / "data" / "study-en.json"
 
 
+# Translations of events and ideas that are still inside this many Shanghai
+# days stay in data/study-en.json. Older lines are already stored in archive/
+# and are not translated again unless the same sentence shows up in a new letter.
+CACHE_KEEP_DAYS = 14
+_DAY_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _cache_today(today: date | None = None) -> date:
+    if today is not None:
+        return today
+    return datetime.now(ZoneInfo("Asia/Shanghai")).date()
+
+
+def _cache_earliest(today: date | None = None) -> date:
+    return _cache_today(today) - timedelta(days=CACHE_KEEP_DAYS - 1)
+
+
+def _study_blobs(root: Path, *, today: date | None = None) -> tuple[str, str]:
+    """Plain text of events/ideas letters, split into recent and everything."""
+    earliest = _cache_earliest(today)
+    recent: list[str] = []
+    older: list[str] = []
+    archive = root / "archive"
+    if not archive.is_dir():
+        return "", ""
+    for folder in archive.iterdir():
+        if not folder.is_dir() or not _DAY_RE.fullmatch(folder.name):
+            continue
+        try:
+            day = date.fromisoformat(folder.name)
+        except ValueError:
+            continue
+        bucket = recent if day >= earliest else older
+        for path in folder.glob("*.html"):
+            if not (path.name.startswith("events-") or path.name.startswith("ideas-")):
+                continue
+            page = path.read_text(encoding="utf-8")
+            text = normalize(_TAG_RE.sub(" ", page))
+            if text:
+                bucket.append(text)
+    return "\n".join(recent), "\n".join(older)
+
+
+def retain_used_translations(
+    cache: dict[str, str],
+    root: Path,
+    *,
+    today: date | None = None,
+) -> dict[str, str]:
+    """Keep translations still inside the retention window, plus ones not archived yet.
+
+    A sentence only present in an older letter is dropped. Its English is already
+    in that letter's archive HTML, so dropping it does not translate it again.
+    """
+    recent, older = _study_blobs(root, today=today)
+    whole = recent + "\n" + older
+    kept: dict[str, str] = {}
+    for key, value in cache.items():
+        english = usable_english(str(value))
+        needle = normalize(str(key))
+        if not english or not needle:
+            continue
+        if needle in recent or needle not in whole:
+            kept[str(key)] = english
+    return kept
+
+
 def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(text or "")).strip()
 
@@ -222,7 +292,14 @@ def load_cache(path: Path | None = None) -> dict[str, str]:
 def save_cache(cache: dict[str, str], path: Path | None = None) -> None:
     file = path or cache_path()
     file.parent.mkdir(parents=True, exist_ok=True)
-    ordered = {key: cache[key] for key in sorted(cache)}
+    stored = {str(key): str(value) for key, value in cache.items() if usable_english(str(value))}
+    try:
+        repo_cache = file.resolve() == cache_path().resolve()
+    except OSError:
+        repo_cache = False
+    if repo_cache:
+        stored = retain_used_translations(stored, file.resolve().parents[1])
+    ordered = {key: stored[key] for key in sorted(stored)}
     file.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
@@ -584,8 +661,15 @@ def _archive_strings(root: Path) -> list[str]:
     archive = root / "archive"
     if not archive.is_dir():
         return []
+    earliest = _cache_earliest()
     for path in sorted(archive.rglob("*.html")):
         if not (path.name.startswith("events-") or path.name.startswith("ideas-")):
+            continue
+        try:
+            day = date.fromisoformat(path.parent.name)
+        except ValueError:
+            day = None
+        if day is not None and day < earliest:
             continue
         page = path.read_text(encoding="utf-8")
         for match in PAIR_RE.finditer(page):
@@ -600,7 +684,7 @@ def _archive_strings(root: Path) -> list[str]:
 
 
 def warm_cache(root: Path | None = None, *, workers: int = 4) -> int:
-    """Translate archived events and ideas that do not yet have English."""
+    """Translate recent archived events and ideas that do not yet have English."""
     base = root or repo_root()
     stored = load_cache(cache_path(base))
     pending = [text for text in _archive_strings(base) if normalize(text) not in stored]

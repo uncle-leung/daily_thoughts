@@ -11,7 +11,6 @@ import re
 import sys
 from datetime import datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -29,10 +28,9 @@ from bilingual import (
 )
 from current_signals import load_signals, simplify_signal
 from cursor_news import load_cursor_ideas
-from mail_schedule import begin_send, letter_clock, require_recipient
-from github_trending_digest import finish_delivery
+from mail_delivery import finish_delivery
+from mail_schedule import _stamp, begin_send, half_day_slot, letter_clock, require_recipient
 
-SHANGHAI = ZoneInfo("Asia/Shanghai")
 CATEGORIES = ("世间", "人生", "工作", "健康", "财富", "知识")
 QUOTA = (
     ("ai", 3),
@@ -232,17 +230,10 @@ def sentence_count(text: str) -> int:
     return len([part for part in SENTENCE_RE.split(text) if part.strip()])
 
 
-def _stamp(now: datetime | None = None) -> datetime:
-    current = now or datetime.now(SHANGHAI)
-    if current.tzinfo is None:
-        return current.replace(tzinfo=SHANGHAI)
-    return current.astimezone(SHANGHAI)
-
-
 def slot_for(now: datetime | None = None) -> str:
-    current = _stamp(now)
     # 08:30 Shanghai is 00:30 UTC; 18:30 Shanghai is 10:30 UTC.
-    return "08:30" if current.astimezone(ZoneInfo("UTC")).hour < 6 else "18:30"
+    # The morning preview lasts until 14:00 Shanghai, matching the other letters.
+    return half_day_slot(now, "08:30", "18:30")
 
 
 def subject_for(now: datetime | None = None) -> str:

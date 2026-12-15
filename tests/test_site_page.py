@@ -211,7 +211,9 @@ class SitePageTest(unittest.TestCase):
         self.assertNotIn("更早的信", page)
         self.assertNotIn("下面是最近留下的内容", page)
         self.assertIn('id="pending" hidden', page)
-        self.assertTrue((self.root / "docs" / "letters" / "2026-10-26" / "trending-1800.html").is_file())
+        self.assertTrue((self.root / "docs" / "letters" / "2026-10-28" / "trending-0800.html").is_file())
+        self.assertTrue((self.root / "docs" / "letters" / "2026-10-27" / "events-0815.html").is_file())
+        self.assertFalse((self.root / "docs" / "letters" / "2026-10-26").exists())
         buttons = [part.split("</button>")[0] for part in page.split("<button ")[1:]]
         self.assertEqual(
             buttons,
