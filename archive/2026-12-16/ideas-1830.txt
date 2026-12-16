@@ -1,0 +1,68 @@
+每日想法 · 2026-12-16 18:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-16 18:30 上海时间
+
+1. [知识 · Knowledge] 韩国全民 AI 服务启用第一天故障频发
+EN: South Korea’s national AI service experienced frequent failures on the first day of its launch
+Solidot报道，韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that "Everyone's AI", a national artificial intelligence (AI) service launched by the South Korean government in partnership with private enterprises, experienced malfunctions on the first day it was launched. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: government 政府 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+2. [工作 · Work] AI“长出”新岗位 AI训练数据催生就业新赛道
+EN: AI "grows" new jobs AI training data creates new employment tracks
+新浪新闻报道，AI“长出”新岗位 AI训练数据催生就业新赛道。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Sina News reports that AI "grows" new jobs and AI training data creates new employment tracks. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+3. [人生 · Life] 平台经济突出问题不容忽视
+EN: Prominent issues in the platform economy cannot be ignored
+中国经济网报道，平台经济突出问题不容忽视。人口、养老、消费和平台规则，正在改写普通人的日程和账单。读的时候找一个具体的人，而不是只记住一个大词；具体了，才知道它离你有多远。
+EN: China Economic Network reported that the outstanding issues of the platform economy cannot be ignored. Population, elder care, spending, and platform rules are rewriting ordinary schedules and bills. While you read, look for one specific person, not only a big word. Once it is specific, you can tell how far it is from you.
+生词: elder care 养老
+
+4. [知识 · Knowledge] Anthropic：人类无法再跟上AI发展的时代已经来临
+EN: Anthropic: The era has come when humans can no longer keep up with the development of AI
+BBC中文报道，Anthropic共同创办人克拉克表示，人工智能界多名领军人物长期预言的所谓「奇点」，如今已开始出现。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that Anthropic co-founder Clark said that the so-called "singularity" long predicted by many leading figures in the artificial intelligence industry has now begun to occur. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+5. [知识 · Knowledge] G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点
+EN: G20 summit ends: Six major highlights including the Russia-Ukraine war, Jensen Huang, Takaichi Sanae’s stance on China and AI regulation
+BBC报道，G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC reported that the G20 summit ended: six major highlights including the Russia-Ukraine war, Jensen Huang, Takaichi Sanae's stance on China and AI regulation. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: summit 峰会
+
+6. [知识 · Knowledge] 12月16日智度股份涨停：创投概念，消费电子概念，AI智能体概念热股_个股掘金
+EN: Zhidu shares hit the daily limit on December 16: hot stocks in venture capital concepts, consumer electronics concepts, and AI intelligence concepts_Individual stock nuggets
+证券之星报道，12月16日智度股份涨停：创投概念，消费电子概念，AI智能体概念热股_个股掘金。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Securities Star reported that Zhidu shares hit the daily limit on December 16: venture capital concepts, consumer electronics concepts, AI intelligent agent concepts hot stocks_individual stock nuggets. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+7. [知识 · Knowledge] 16:10:56【人工智能交易潮水退去 MSCI全球指数今年涨幅将近归零】
+EN: 16:10:56 [The tide of artificial intelligence trading recedes, and the MSCI Global Index’s increase this year is almost zero]
+财联社报道，16:10:56【人工智能交易潮水退去 MSCI全球指数今年涨幅将近归零】。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Financial Associated Press reported, 16:10:56 [The tide of artificial intelligence trading has receded, and the MSCI Global Index’s gain this year has almost returned to zero]. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+8. [知识 · Knowledge] AI大模型与云基础设施协同：技术演进与安全实践
+EN: Collaboration between AI large models and cloud infrastructure: technology evolution and security practices
+Baidu AI Cloud报道，AI大模型与云基础设施协同：技术演进与安全实践。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Baidu AI Cloud reports, AI large model and cloud infrastructure collaboration: technology evolution and security practices. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: model 模型
+
+9. [知识 · Knowledge] AI大模型企业市值波动解析：从暴涨到回落的技术与市场逻辑
+EN: Analysis of market value fluctuations of AI large model companies: technology and market logic from skyrocketing to falling
+Baidu AI Cloud报道，AI大模型企业市值波动解析：从暴涨到回落的技术与市场逻辑。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Baidu AI Cloud reported that analysis of market value fluctuations of large AI model companies: technology and market logic from skyrocketing to falling. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: model 模型 · artificial intelligence 人工智能 · funding 融资
+
+10. [知识 · Knowledge] AI大模型使用成本差异解析：技术架构与场景适配的深度探讨
+EN: Analysis of cost differences in using large AI models: in-depth discussion of technical architecture and scene adaptation
+Baidu AI Cloud报道，AI大模型使用成本差异解析：技术架构与场景适配的深度探讨。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Baidu AI Cloud reported that analysis of cost differences in the use of large AI models: an in-depth discussion of technical architecture and scene adaptation. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: model 模型
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
