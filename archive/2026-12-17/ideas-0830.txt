@@ -1,0 +1,60 @@
+每日想法 · 2026-12-17 08:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-17 08:30 上海时间
+
+1. [世间 · World] 普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」
+BBC中文报道，這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 为追赶 AI 竞争对手 Meta 大规模拆书扫描
+Solidot报道，根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] 億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元
+BBC中文报道，這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 中国社会科学院大学商学院院长荆林波：扩大消费路径要聚焦人口、收入、消费预期和供需适配性
+京报网报道，中国社会科学院大学商学院院长荆林波：扩大消费路径要聚焦人口、收入、消费预期和供需适配性。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: aging population 老龄化 · job 岗位
+
+5. [健康 · Health] 借力诺奖前沿技术，公利医院探索血液“分子指纹”疾病早筛新路径_上观新闻
+借力诺奖前沿技术，公利医院探索血液“分子指纹”疾病早筛新路径_上观新闻。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: hospital 医院 · public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+6. [世间 · World] 特朗普：已与普京通话，希望看到俄乌永久停火；泽连斯基：已就三个时段停火达成共识
+21财经报道，特朗普：已与普京通话，希望看到俄乌永久停火；泽连斯基：已就三个时段停火达成共识。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: ceasefire 停火 · election 选举 · conflict 冲突 · sanctions 制裁
+
+7. [知识 · Knowledge] AI 如何影响哈佛的 Math 55 课
+EN: How AI affects Harvard’s Math 55 class
+Solidot报道，Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Solidot reported that Math 55 is a mathematics elective course for first-year students at Harvard University. It is known for its extremely difficult level and fast progress. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: model 模型
+
+8. [世间 · World] 超强厄尔尼诺对中国 2027 年的气候意味着什么
+Solidot报道，正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么，厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: climate 气候 · heat wave 热浪
+
+9. [知识 · Knowledge] G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點
+BBC中文报道，在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: artificial intelligence 人工智能
+
+10. [知识 · Knowledge] 猴子使用类似算法的方法解决背包问题
+EN: Monkey uses algorithm-like approach to solve knapsack problem
+Solidot报道，打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合，这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加，组合数会呈指数级增长。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that tasks such as packing luggage or balancing budgets aim to select the optimal combination within specified constraints. This task is called the knapsack problem and is an NP-complete problem, that is, as the number of options increases, the number of combinations will grow exponentially. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: algorithm 算法 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
