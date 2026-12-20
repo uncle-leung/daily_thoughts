@@ -1,0 +1,67 @@
+每日想法 · 2026-12-20 08:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-20 08:30 上海时间
+
+1. [世间 · World] 美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入
+EN: U.S. population growth rate hits record low, with emigration surpassing immigration for the first time.
+BBC中文报道，美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: According to a BBC Chinese report, the latest data from the U.S. Census Bureau shows that during the 12 months when the White House cracked down on immigration, the U.S. population growth rate reached its lowest level on record, and the number of people leaving the country exceeded the number of people entering for the first time. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: aging population 老龄化 · job 岗位
+
+2. [知识 · Knowledge] Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想
+EN: Anthropic offers $100 million to test AI-generated biological hypotheses
+Solidot报道，Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that Anthropic said its Claude AI agent team generated tens of thousands of new biological hypotheses in just two months by analyzing publicly available genomic data. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] AI就业影响：不是踩刹车是系安全带
+EN: AI's Impact on Employment: Not Hitting the Brakes, But Fastening Your Seatbelt
+新浪网报道，AI就业影响：不是踩刹车是系安全带。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Sina.com reported on the impact of AI on employment: It's not about hitting the brakes, but fastening your seatbelt. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 绝经后女性生殖时序特征与晚年抑郁症状的关联：基于中国健康与养老追踪调查（CHARLS）的观察性研究
+EN: Association between postmenopausal women's reproductive timing characteristics and late-life depressive symptoms: An observational study based on the China Health and Retirement Longitudinal Study (CHARLS)
+生物通报道，绝经后女性生殖时序特征与晚年抑郁症状的关联：基于中国健康与养老追踪调查（CHARLS）的观察性研究。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: Bioon reports on the association between postmenopausal women's reproductive timing characteristics and late-life depressive symptoms: an observational study based on the China Health and Retirement Longitudinal Study (CHARLS). An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: symptom 症状 · elder care 养老 · investigation 调查 · aging population 老龄化 · job 岗位
+
+5. [健康 · Health] C 反应蛋白–甘油三酯–葡萄糖指数与 14 种常见慢性疾病的横断面关联及前瞻性预测性能研究
+EN: Cross-sectional associations and prospective predictive performance of the C-reactive protein–triglyceride–glucose index with 14 common chronic diseases
+生物通报道，C 反应蛋白–甘油三酯–葡萄糖指数与 14 种常见慢性疾病的横断面关联及前瞻性预测性能研究。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Bioon reported on a study of the cross-sectional associations and prospective predictive performance of the C-reactive protein–triglyceride–glucose index with 14 common chronic diseases. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+6. [世间 · World] G20峰會落幕：俄烏戰爭、黃仁勳、高市對華表態等六大看點
+EN: G20 Summit Concludes: Six Key Highlights Including the Russia-Ukraine War, Jensen Huang, and Kaohsiung's Stance on China
+BBC中文报道，在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: According to a BBC Chinese report, the two-day G20 summit held at Trump's golf resort in Miami has concluded. The war in Ukraine and U.S.-China relations were the focal points of discussion, while progress on AI regulation was limited. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: artificial intelligence 人工智能 · election 选举 · conflict 冲突 · sanctions 制裁
+
+7. [知识 · Knowledge] 加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案
+EN: California police uncover more than $200 million in Nvidia chip theft
+Solidot报道，在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Police seized an estimated $200 million worth of stolen Nvidia computing chips during a highway chase in Southern California involving a large semi-truck, Solidot reports. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: police 警方 · chip 芯片 · model 模型
+
+8. [世间 · World] 中国碳排放预计十年来首次下降
+EN: China's carbon emissions expected to fall for first time in a decade
+Solidot报道，全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: Solidot reports that the Global Carbon Project predicts that China’s carbon dioxide emissions from fossil sources will fall by 0.9% this year to 12.3 billion metric tons. Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: emissions 排放 · heat wave 热浪
+
+9. [知识 · Knowledge] 英国手语新增 100 个 AI 相关词汇
+EN: 100 new AI-related words added to British Sign Language
+Solidot报道，英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Solidot reports that 100 new AI-related words and phrases have been added to British Sign Language, including deepfake, AI slop, machine learning, AI psychosis, disinformation, guardrails, data bias, and . Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+10. [知识 · Knowledge] Adobe 为其应用加入生成式 AI 关闭开关
+EN: Adobe adds generative AI off switch to its apps
+Solidot报道，面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that, facing intense pressure from photographers and news organizations such as the New York Times, Adobe has added a one-click disabling feature in Photoshop and Lightroom that allows you to choose to turn off all generative AI features. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
