@@ -1,0 +1,310 @@
+GitHub 热门项目 · 2026-12-20 18:00（上海）
+
+排名来自 GitHub Trending 官方榜，按该时段新增 Star 排序。每条用两三句话说明这个项目是做什么的。
+整理时间：2026-12-20 18:00 上海时间
+
+## 今日热门
+
+1. google/GNM
+   从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。
+   Python · 3,710 Star · 347 Fork · 今日 +1,241 Star
+   https://github.com/google/GNM
+
+2. HiveForensics-AI/knolo-core
+   智能体用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。
+   JavaScript · 645 Star · 299 Fork · 今日 +326 Star
+   https://github.com/HiveForensics-AI/knolo-core
+
+3. Leonxlnx/cinetic
+   在您的编程智能体的指导下，通过代码进行电影放映和动作设计。Cinematic v3 是一种用于编程智能体的运动设计技能。
+   TypeScript · 6,265 Star · 412 Fork · 今日 +1,368 Star
+   https://github.com/Leonxlnx/cinetic
+
+4. ag-ui-protocol/ag-ui
+   AG-UI：代理-用户交互协议，将代理引入前端应用程序。AG-UI 是一种开放、轻量级、基于事件的协议，它标准化了 AI 代理连接到面向用户的应用程序的方式。
+   TypeScript · 23,192 Star · 2,057 Fork · 今日 +94 Star
+   https://github.com/ag-ui-protocol/ag-ui
+
+5. 1jehuang/jcode
+   用 Rust 编写的高性能编码智能体框架，专为重型多智能体开发工作流程而构建。
+   Rust · 22,904 Star · 2,710 Fork · 今日 +180 Star
+   https://github.com/1jehuang/jcode
+
+6. antirez/ds4
+   适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎。
+   C · 24,975 Star · 2,455 Fork · 今日 +202 Star
+   https://github.com/antirez/ds4
+
+7. sickn33/agentic-awesome-skills
+   超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。CLI、MCP 和插件。
+   Python · 52,531 Star · 7,629 Fork · 今日 +613 Star
+   https://github.com/sickn33/agentic-awesome-skills
+
+8. google-research/harness2
+   框架是围绕模型的系统，使其能够充当代理：提示、工具、内存、技能、编排等等。
+   Python · 30,640 Star · 3,061 Fork · 今日 +357 Star
+   https://github.com/google-research/harness2
+
+9. SnailSploit/Claude-Red
+   claude-red 是一个专为 Claude 技能系统设计的进攻性安全技能库。每项技能都是一个结构化的 SKILL.md 文件，为 Claude 提供针对特定攻击面的专家级方法——从 SQLi 到 shellcode，从 EDR 规避到漏洞利用开发。claude-red 是 Claude 技能系统的进攻性安全技能库。
+   Python · 12,784 Star · 1,832 Fork · 今日 +191 Star
+   https://github.com/SnailSploit/Claude-Red
+
+10. fastrepl/anarlog
+   用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。anarlog 是 Granola 的开源替代品。
+   Rust · 11,429 Star · 918 Fork · 今日 +532 Star
+   https://github.com/fastrepl/anarlog
+
+11. immich-app/immich
+   高性能自托管照片和视频管理解决方案。
+   TypeScript · 122,697 Star · 7,973 Fork · 今日 +684 Star
+   https://github.com/immich-app/immich
+
+12. openhackai/OpenHack
+   #1 开源渗透测试框架。OpenHack 是一个本地人工智能安全扫描器。
+   TypeScript · 2,517 Star · 486 Fork · 今日 +512 Star
+   https://github.com/openhackai/OpenHack
+
+13. ZigZagBoi1/V14.00-v14.23-Research
+   开源PS5 14.00 Kernal R/W V14.00-14.23越狱研究。内核读/写已完成。克隆它并构建您自己的。
+   Assembly · 866 Star · 174 Fork · 今日 +42 Star
+   https://github.com/ZigZagBoi1/V14.00-v14.23-Research
+
+14. debpalash/VoiceStudio
+   VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创建。
+   Python · 130,928 Star · 14,771 Fork · 今日 +656 Star
+   https://github.com/debpalash/VoiceStudio
+
+## 本周热门
+
+1. BitterSecurity/Decepticon
+   红队自主黑客代理。状态是公共源状态，而不是发布日期。
+   Python · 20,874 Star · 3,505 Fork · 本周 +9,188 Star
+   https://github.com/BitterSecurity/Decepticon
+
+2. openai/plugins
+   OpenAI 插件。
+   JavaScript · 12,379 Star · 1,455 Fork · 本周 +3,634 Star
+   https://github.com/openai/plugins
+
+3. shanraisshan/claude-code-best-practice
+   从氛围编码到代理工程 - 实践使克劳德变得完美。
+   HTML · 74,282 Star · 7,199 Fork · 本周 +4,166 Star
+   https://github.com/shanraisshan/claude-code-best-practice
+
+4. twobirdsfly/Hentai-Park
+   跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls。
+   TypeScript · 20,704 Star · 2,102 Fork · 本周 +11,441 Star
+   https://github.com/twobirdsfly/Hentai-Park
+
+5. Ray-lea/Argus
+   现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit。
+   Rust · 28,674 Star · 953 Fork · 本周 +11,610 Star
+   https://github.com/Ray-lea/Argus
+
+6. Leonxlnx/cinetic
+   在您的编程智能体的指导下，通过代码进行电影放映和动作设计。Cinematic v3 是一种用于编程智能体的运动设计技能。
+   TypeScript · 6,265 Star · 412 Fork · 本周 +3,162 Star
+   https://github.com/Leonxlnx/cinetic
+
+7. mksglu/context-mode
+   免费的本地插件，可将工具输出保留在编程智能体的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。
+   JavaScript · 43,095 Star · 2,839 Fork · 本周 +5,515 Star
+   https://github.com/mksglu/context-mode
+
+8. abhinavxd/libredesk
+   单个二进制文件中的开源、自托管客户支持台。Intercom、Zendesk、Chatwoot 的轻量级替代品。
+   Go · 5,517 Star · 516 Fork · 本周 +1,794 Star
+   https://github.com/abhinavxd/libredesk
+
+9. google-gemini/gemini-skills
+   Gemini API、SDK 和模型/代理交互的技能。
+   Python · 7,383 Star · 734 Fork · 本周 +1,508 Star
+   https://github.com/google-gemini/gemini-skills
+
+10. magnitudedev/magnitude
+   开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。Magnitude 是一款开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。
+   Rust · 23,199 Star · 1,949 Fork · 本周 +4,755 Star
+   https://github.com/magnitudedev/magnitude
+
+11. NousResearch/hermes-agent
+   与您一起成长的智能体。如果您的防病毒软件（Bitdefender、Windows Defender 等）从 Hermes bin 文件夹 (%LOCALAPPDATA%\hermes\bin\uv.exe) 隔离 uv.exe，则这是误报。
+   Python · 274,756 Star · 62,788 Fork · 本周 +3,944 Star
+   https://github.com/NousResearch/hermes-agent
+
+12. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 26,238 Star · 2,452 Fork · 本周 +2,531 Star
+   https://github.com/langbot-app/LangBot
+
+13. shiyu-coder/Kronos
+   Kronos：金融市场语言的基础模型。Kronos 是一系列仅解码器的基础模型，专门针对金融市场的“语言”——K 线序列进行了预训练。
+   Python · 50,361 Star · 8,267 Fork · 本周 +1,443 Star
+   https://github.com/shiyu-coder/Kronos
+
+14. mattpocock/skills
+   真正工程师的技能，直接来自我的 .agents 目录。您和代理之间存在沟通障碍。
+   Shell · 353,589 Star · 29,967 Fork · 本周 +7,742 Star
+   https://github.com/mattpocock/skills
+
+15. stablyai/orca
+   Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+   TypeScript · 198,258 Star · 12,824 Fork · 本周 +19,157 Star
+   https://github.com/stablyai/orca
+
+## 本月热门
+
+1. BaaRai/ARTEX
+   ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。Autumn-27/ARTEX、AGPL-3.0 的社区延续。
+   Go · 47,354 Star · 17,069 Fork · 本月 +36,442 Star
+   https://github.com/BaaRai/ARTEX
+
+2. elementalsouls/Claude-BugHunter
+   用于错误搜寻和外部红队工作的 Claude Code 技能包 - 87 项技能、17 条斜线命令、涵盖 24 个核心漏洞类别的 681 种披露报告模式，以及企业身份 + 基础设施攻击矩阵。claude-bughunter 是 Claude Code 技能系统的嵌入式技能包。
+   Python · 39,843 Star · 3,664 Fork · 本月 +28,307 Star
+   https://github.com/elementalsouls/Claude-BugHunter
+
+3. openai/plugins
+   OpenAI 插件。
+   JavaScript · 12,379 Star · 1,455 Fork · 本月 +4,307 Star
+   https://github.com/openai/plugins
+
+4. mvanhorn/last30days-skill
+   排名第一的代理社交搜索引擎。AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。运行时技能规范位于 Skills/last30days/SKILL.md 中，它是最新命令和设置行为的事实来源。
+   Python · 86,065 Star · 7,807 Fork · 本月 +15,712 Star
+   https://github.com/mvanhorn/last30days-skill
+
+5. stablyai/orca
+   Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+   TypeScript · 198,258 Star · 12,824 Fork · 本月 +67,271 Star
+   https://github.com/stablyai/orca
+
+6. p-e-w/heretic
+   免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等。Heretic 是一款独特的工具，可让您执行只有拥有大量计算能力的公司通常才会执行的操作：*修改*而不仅仅是运行语言模型。
+   Python · 48,459 Star · 10,643 Fork · 本月 +6,031 Star
+   https://github.com/p-e-w/heretic
+
+7. pingdotgg/t3code
+   从任何计算机或手机控制 Claude Code、Codex 等的最佳方式。性能是这里的一个特点。
+   TypeScript · 106,301 Star · 17,763 Fork · 本月 +40,427 Star
+   https://github.com/pingdotgg/t3code
+
+8. HKUDS/CLI-Anything
+   “CLI-Anything：使所有软件代理原生”——CLI-Hub：https://clianything.cc/。CLI 是人类和智能体的通用界面：。
+   Python · 74,910 Star · 6,874 Fork · 本月 +14,808 Star
+   https://github.com/HKUDS/CLI-Anything
+
+9. cursor/plugins
+   光标插件规范和官方插件。
+   TypeScript · 26,586 Star · 3,042 Fork · 本月 +9,069 Star
+   https://github.com/cursor/plugins
+
+10. google-labs-code/stitch-skills
+   旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编程智能体兼容。
+   TypeScript · 18,544 Star · 1,812 Fork · 本月 +8,057 Star
+   https://github.com/google-labs-code/stitch-skills
+
+11. VoltAgent/awesome-design-md
+   流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编程智能体生成匹配的 UI。DESIGN.md 是一个纯文本设计系统文档，AI 代理可以读取该文档来生成一致的 UI。
+   未标注语言 · 143,133 Star · 15,417 Fork · 本月 +14,999 Star
+   https://github.com/VoltAgent/awesome-design-md
+
+12. mksglu/context-mode
+   免费的本地插件，可将工具输出保留在编程智能体的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。
+   JavaScript · 43,095 Star · 2,839 Fork · 本月 +8,666 Star
+   https://github.com/mksglu/context-mode
+
+13. anthropics/skills
+   代理技能的公共存储库。
+   Python · 210,108 Star · 24,587 Fork · 本月 +12,795 Star
+   https://github.com/anthropics/skills
+
+14. obra/superpowers
+   有效的代理技能框架和软件开发方法。Superpowers 是一种适用于编程智能体的完整软件开发方法，建立在一组可组合技能和一些确保你的智能体使用它们的初始指令之上。
+   Shell · 341,161 Star · 30,354 Fork · 本月 +21,910 Star
+   https://github.com/obra/superpowers
+
+15. MengTo/Skills
+   使用 Codex、Claude、Cursor 和其他 AI 编程智能体的设计师和构建者的代理技能。
+   HTML · 11,525 Star · 1,283 Fork · 本月 +3,233 Star
+   https://github.com/MengTo/Skills
+
+## 中文社区今日热门
+
+1. krahets/hello-algo
+   《Hello 算法》：动画图解、一键运行的数据结构与算法教程。本项目旨在打造一本开源免费、新手友好的数据结构与算法入门教程。
+   Python · 133,420 Star · 15,593 Fork · 今日 +86 Star
+   https://github.com/krahets/hello-algo
+
+2. AstrBotDevs/AstrBot
+   AI Agent Assistant & 开发框架，集成了大量 IM 平台、大型语言模型、插件和 AI 功能。AstrBot 是一款开源一体化智能体聊天机器人平台，与主流即时通讯应用程序集成。
+   Python · 48,621 Star · 3,853 Fork · 今日 +45 Star
+   https://github.com/AstrBotDevs/AstrBot
+
+3. MaaAssistantArknights/MaaAssistantArknights
+   《明日方舟》小助手，全日常一键长草。MAA 支持命令行界面（CLI）操作，支持 Linux，macOS 和 Windows，可用于自动化脚本或在无图形界面的服务器上使用。
+   C++ · 25,185 Star · 3,029 Fork · 今日 +20 Star
+   https://github.com/MaaAssistantArknights/MaaAssistantArknights
+
+4. Evil0ctal/Douyin_TikTok_Download_API
+   自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。是一个实时实例，向所有人开放。
+   Python · 22,014 Star · 3,052 Fork · 今日 +30 Star
+   https://github.com/Evil0ctal/Douyin_TikTok_Download_API
+
+5. OI-wiki/OI-wiki
+   （某大型游戏线上攻略，内含炫酷算术魔法）。
+   TypeScript · 27,350 Star · 4,689 Fork · 今日 +5 Star
+   https://github.com/OI-wiki/OI-wiki
+
+6. d2l-ai/d2l-zh
+   《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。
+   Python · 83,061 Star · 12,485 Fork · 今日 +24 Star
+   https://github.com/d2l-ai/d2l-zh
+
+7. zhayujie/CowAgent
+   开源个人人工智能助手和智能体框架。计划任务，运行工具和技能，利用记忆和知识进行自我进化。多智能体、多模式、多渠道。
+   Python · 48,430 Star · 10,480 Fork · 今日 +17 Star
+   https://github.com/zhayujie/CowAgent
+
+8. HIllya51/LunaTranslator
+   视觉小说翻译器 / Visual Novel Translator。
+   C++ · 14,761 Star · 1,233 Fork · 今日 +23 Star
+   https://github.com/HIllya51/LunaTranslator
+
+9. lss233/kirara-ai
+   可 DIY 的 多模态 AI 聊天机器人 | 快速接入 微信、 QQ、Telegram、等聊天平台 | 支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话。
+   Python · 19,641 Star · 1,856 Fork · 今日 +44 Star
+   https://github.com/lss233/kirara-ai
+
+10. coolsnowwolf/lede
+   Lean 的 LEDE 来源。支持 OpenWrt、Debian、Armbian 等多种系统，可应用于网关、轻量服务器或开发板等领域。
+   C · 31,620 Star · 18,910 Fork · 今日 +7 Star
+   https://github.com/coolsnowwolf/lede
+
+11. maotoumao/MusicFree
+   插件化、定制化、无广告的免费音乐播放器。插件化：本软件仅仅是一个播放器，本身并不集成任何平台的任何音源。
+   TypeScript · 30,075 Star · 2,137 Fork · 今日 +60 Star
+   https://github.com/maotoumao/MusicFree
+
+12. halo-dev/halo
+   Halo 是一款强大易用的开源建站工具。从个人博客、知识库。到企业官网、在线商城。
+   Java · 40,771 Star · 10,312 Fork · 今日 +27 Star
+   https://github.com/halo-dev/halo
+
+13. 521xueweihan/GitHub520
+   让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）。
+   Python · 30,723 Star · 2,789 Fork · 今日 +24 Star
+   https://github.com/521xueweihan/GitHub520
+
+14. jeequan/jeepay
+   Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。Jeepay 是一套面向互联网企业的开源支付系统，支持 普通商户模式 / 多渠道服务商模式 / 聚合码支付 / 多商户多应用接入。
+   Java · 6,711 Star · 2,076 Fork · 今日 +11 Star
+   https://github.com/jeequan/jeepay
+
+15. ScottSloan/Bili23-Downloader
+   开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。下载管理 | 下载列表显示进度百分比与预计剩余时间，以标签展示画质、编码、音质、格式与附加内容；支持按标题、文件名、UP 主、合集名、BV 号搜索，并可按状态与媒体类型筛选，批量操作只作用于当前显示的任务。
+   Python · 10,081 Star · 729 Fork · 今日 +25 Star
+   https://github.com/ScottSloan/Bili23-Downloader
+
+每天 08:00 和 18:00（上海时间）自动发送。
+来源：https://github.com/trending
