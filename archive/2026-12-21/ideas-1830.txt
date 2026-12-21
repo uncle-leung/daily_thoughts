@@ -1,0 +1,67 @@
+每日想法 · 2026-12-21 18:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-21 18:30 上海时间
+
+1. [世间 · World] 美国对古巴制裁涉及中国公司，外交部：美方应立即停止滥施“长臂管辖”
+EN: U.S. sanctions on Cuba involve Chinese companies, Ministry of Foreign Affairs: The U.S. should immediately stop indiscriminately imposing "long-arm jurisdiction"
+京报网报道，美国对古巴制裁涉及中国公司，外交部：美方应立即停止滥施“长臂管辖”。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: The Beijing News reported that the U.S. sanctions against Cuba involve Chinese companies. The Ministry of Foreign Affairs said that the U.S. should immediately stop indiscriminately imposing "long-arm jurisdiction.". This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: sanctions 制裁 · foreign ministry 外交部 · diplomacy 外交 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 英国手语新增 100 个 AI 相关词汇
+EN: 100 new AI-related words added to British Sign Language
+Solidot报道，英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that 100 new AI-related words and phrases have been added to British Sign Language, including deepfake, AI slop, machine learning, AI psychosis, disinformation, guardrails, data bias, and . This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] @灵活就业人员，找到新工作，记得先办理灵活就业参保退出_上观新闻
+EN: @Flexible employment personnel, if you find a new job, remember to apply for flexible employment insurance withdrawal first_Shangguan News
+@灵活就业人员，找到新工作，记得先办理灵活就业参保退出_上观新闻。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: @flexible employment personnel, if you find a new job, remember to apply for flexible employment insurance withdrawal first_Shangguan News. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [财富 · Wealth] 金价承压于3700美元关口：年末多空激烈博弈，转机藏在美元回调里
+EN: The price of gold is under pressure at the US$3,700 mark: the fierce long-short game at the end of the year, and the turning point is hidden in the correction of the US dollar
+中财网报道，金价承压于3700美元关口：年末多空激烈博弈，转机藏在美元回调里。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: Zhongcai.com reported that gold prices were under pressure at the $3,700 mark: there was an intense long-short game at the end of the year, and the turning point was hidden in the correction of the US dollar. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+5. [健康 · Health] 世卫组织：印度尼帕病毒疫情全球公共卫生风险低
+EN: WHO: Global public health risk of Nipah virus outbreak in India is low
+茂名网报道，世卫组织：印度尼帕病毒疫情全球公共卫生风险低。这是公共卫生消息，不是给你的治疗方案。防治方法只看卫生机构的说法，远方的数字改变不了今晚的作息，但提醒人不要把稳定当成永远。
+EN: Maoming.com reported that WHO: The global public health risk of the Nipah virus epidemic in India is low. This is public-health news, not a treatment plan for you. For prevention and treatment, read only what health authorities say. A number far away does not change tonight's routine, but it is a reminder not to treat stability as permanent.
+生词: epidemic 疫情 · public health 公共卫生
+
+6. [世间 · World] 美“星舰”因地面推进剂系统泄漏推迟第16次试飞
+EN: US "Starship" postpones 16th test flight due to ground propellant system leakage
+新华网报道，美“星舰”因地面推进剂系统泄漏推迟第16次试飞。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: Xinhuanet reported that the 16th test flight of the US "Starship" was postponed due to a leak in the ground propellant system. Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: heat wave 热浪
+
+7. [知识 · Knowledge] 我让AI替我打电话，发现了什么？
+EN: I asked AI to make calls for me, and what did I find?
+BBC中文报道，我让AI替我打电话，发现了什么。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that I asked AI to make calls for me and discovered something. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: model 模型
+
+8. [知识 · Knowledge] 12:41:10 财联社12月21日电，Anthropic美股夜盘交易中股价跌近4%
+EN: 12:41:10 China Financial News Agency reported on December 21 that Anthropic’s share price fell nearly 4% in U.S. overnight trading.
+12:41:10 财联社12月21日电，Anthropic美股夜盘交易中股价跌近4%。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: 12:41:10 China Financial News Agency reported on December 21 that Anthropic’s share price fell nearly 4% in U.S. overnight trading. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+9. [知识 · Knowledge] 12月21日国光电器涨停：创投概念，消费电子概念，人工智能概念热股_个股掘金
+EN: Guoguang Electric's daily limit on December 21: venture capital concepts, consumer electronics concepts, artificial intelligence concepts hot stocks_Individual stock nuggets
+证券之星报道，12月21日国光电器涨停：创投概念，消费电子概念，人工智能概念热股_个股掘金。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Securities Star reported that Guoguang Electric reached its daily limit on December 21: venture capital concepts, consumer electronics concepts, artificial intelligence concepts hot stocks_individual stock nuggets. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+10. [知识 · Knowledge] 14:21:01【主力资金监控：人工智能板块净流入超144亿】
+EN: 14:21:01 [Main Fund Monitoring: Net inflow of artificial intelligence sector exceeds 14.4 billion]
+财联社报道，14:21:01【主力资金监控：人工智能板块净流入超144亿】。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Financial Associated Press reported, 14:21:01 [Main fund monitoring: The net inflow of the artificial intelligence sector exceeded 14.4 billion]. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
