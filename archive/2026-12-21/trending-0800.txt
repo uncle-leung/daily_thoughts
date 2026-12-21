@@ -1,0 +1,305 @@
+GitHub 热门项目 · 2026-12-21 08:00（上海）
+
+排名来自 GitHub Trending 官方榜，按该时段新增 Star 排序。每条用两三句话说明这个项目是做什么的。
+整理时间：2026-12-21 08:00 上海时间
+
+## 今日热门
+
+1. google/GNM
+   An open ecosystem of parametric human models and perception stacks, starting with GNM Head。
+   Python · 4,452 Star · 398 Fork · 今日 +1,240 Star
+   https://github.com/google/GNM
+
+2. HiveForensics-AI/knolo-core
+   The open framework AI agents use to share knowledge with one another.Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used.Local-first, deterministic, no vector DB required。
+   JavaScript · 879 Star · 332 Fork · 今日 +327 Star
+   https://github.com/HiveForensics-AI/knolo-core
+
+3. Leonxlnx/cinetic
+   Cinematic launch films and motion design from code, directed by your coding agent。Cinetic v3 is a motion design skill for coding agents。
+   TypeScript · 7,091 Star · 464 Fork · 今日 +1,369 Star
+   https://github.com/Leonxlnx/cinetic
+
+4. ag-ui-protocol/ag-ui
+   AG-UI: the Agent-User Interaction Protocol.Bring Agents into Frontend Applications。AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications。
+   TypeScript · 23,411 Star · 2,068 Fork · 今日 +57 Star
+   https://github.com/ag-ui-protocol/ag-ui
+
+5. 1jehuang/jcode
+   High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows。
+   Rust · 23,115 Star · 2,731 Fork · 今日 +180 Star
+   https://github.com/1jehuang/jcode
+
+6. antirez/ds4
+   DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm。
+   C · 25,083 Star · 2,461 Fork · 今日 +202 Star
+   https://github.com/antirez/ds4
+
+7. sickn33/agentic-awesome-skills
+   3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI.AAS Core adds local catalog discovery, agent-owned selection and plan preview.CLI, MCP and plugins。
+   Python · 52,870 Star · 7,649 Fork · 今日 +613 Star
+   https://github.com/sickn33/agentic-awesome-skills
+
+8. google-research/harness2
+   A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more。
+   Python · 31,027 Star · 3,082 Fork · 今日 +352 Star
+   https://github.com/google-research/harness2
+
+9. SnailSploit/Claude-Red
+   claude-red is a curated library of offensive security skills designed for the Claude skills system.Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development。claude-red is a curated library of offensive security skills for the Claude Skills system。
+   Python · 13,030 Star · 1,846 Fork · 今日 +188 Star
+   https://github.com/SnailSploit/Claude-Red
+
+10. fastrepl/anarlog
+   Open-source, local-first AI notepad for private meetings.Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola。anarlog is an open-source alternative to Granola。
+   Rust · 11,869 Star · 942 Fork · 今日 +533 Star
+   https://github.com/fastrepl/anarlog
+
+11. immich-app/immich
+   High performance self-hosted photo and video management solution。
+   TypeScript · 123,043 Star · 7,983 Fork · 今日 +682 Star
+   https://github.com/immich-app/immich
+
+12. openhackai/OpenHack
+   The #1 Open Source Pentest Harness。OpenHack is a local AI security scanner。
+   TypeScript · 3,065 Star · 553 Fork · 今日 +511 Star
+   https://github.com/openhackai/OpenHack
+
+13. debpalash/VoiceStudio
+   VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages。
+   Python · 131,662 Star · 14,823 Fork · 今日 +659 Star
+   https://github.com/debpalash/VoiceStudio
+
+## 本周热门
+
+1. BitterSecurity/Decepticon
+   Autonomous Hacking Agent for Red Team。Status is the public source state, not a release date。
+   Python · 21,177 Star · 3,562 Fork · 本周 +9,491 Star
+   https://github.com/BitterSecurity/Decepticon
+
+2. openai/plugins
+   OpenAI Plugins。
+   JavaScript · 12,464 Star · 1,461 Fork · 本周 +3,746 Star
+   https://github.com/openai/plugins
+
+3. shanraisshan/claude-code-best-practice
+   from vibe coding to agentic engineering - practice makes claude perfect。
+   HTML · 74,492 Star · 7,214 Fork · 本周 +4,495 Star
+   https://github.com/shanraisshan/claude-code-best-practice
+
+4. twobirdsfly/Hentai-Park
+   跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls。
+   TypeScript · 21,495 Star · 2,153 Fork · 本周 +10,070 Star
+   https://github.com/twobirdsfly/Hentai-Park
+
+5. Ray-lea/Argus
+   现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit。
+   Rust · 29,432 Star · 977 Fork · 本周 +11,319 Star
+   https://github.com/Ray-lea/Argus
+
+6. Leonxlnx/cinetic
+   Cinematic launch films and motion design from code, directed by your coding agent。Cinetic v3 is a motion design skill for coding agents。
+   TypeScript · 7,091 Star · 464 Fork · 本周 +4,287 Star
+   https://github.com/Leonxlnx/cinetic
+
+7. mksglu/context-mode
+   Free, local plugin that keeps tool output out of your coding agent's context window.Sandbox and SQLite FTS5 search, 99% fewer bytes in context.Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents.
+   JavaScript · 43,300 Star · 2,853 Fork · 本周 +4,725 Star
+   https://github.com/mksglu/context-mode
+
+8. abhinavxd/libredesk
+   Open-source, self-hosted customer support desk in a single binary.A lightweight alternative to Intercom, Zendesk, Chatwoot。
+   Go · 5,617 Star · 518 Fork · 本周 +1,662 Star
+   https://github.com/abhinavxd/libredesk
+
+9. google-gemini/gemini-skills
+   Skills for the Gemini API, SDK and model/agent interactions。
+   Python · 7,465 Star · 739 Fork · 本周 +2,090 Star
+   https://github.com/google-gemini/gemini-skills
+
+10. magnitudedev/magnitude
+   Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU。Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs。
+   Rust · 23,444 Star · 1,974 Fork · 本周 +4,510 Star
+   https://github.com/magnitudedev/magnitude
+
+11. NousResearch/hermes-agent
+   The agent that grows with you。If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder (%LOCALAPPDATA%\hermes\bin\uv.exe), this is a false positive。
+   Python · 274,915 Star · 62,846 Fork · 本周 +3,706 Star
+   https://github.com/NousResearch/hermes-agent
+
+12. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 26,361 Star · 2,464 Fork · 本周 +1,952 Star
+   https://github.com/langbot-app/LangBot
+
+13. shiyu-coder/Kronos
+   Kronos: A Foundation Model for the Language of Financial Markets。Kronos is a family of decoder-only foundation models, pre-trained specifically for the "language" of financial markets—K-line sequences。
+   Python · 50,403 Star · 8,271 Fork · 本周 +1,507 Star
+   https://github.com/shiyu-coder/Kronos
+
+14. mattpocock/skills
+   Skills for Real Engineers.Straight from my .agents directory。There is a communication gap between you and the agent。
+   Shell · 353,923 Star · 29,995 Fork · 本周 +7,773 Star
+   https://github.com/mattpocock/skills
+
+15. stablyai/orca
+   Orca lets you run a fleet of bots with your own subscription (e.g.Claude Code, Grok, Agy, Codex).Available on desktop, mobile and remote runtime。
+   TypeScript · 199,390 Star · 12,908 Fork · 本周 +19,558 Star
+   https://github.com/stablyai/orca
+
+## 本月热门
+
+1. BaaRai/ARTEX
+   ARTEX: AI autonomous penetration testing system.Self-hosted, model-agnostic, evidence-backed findings.Community continuation of Autumn-27/ARTEX, AGPL-3.0。
+   Go · 47,822 Star · 17,245 Fork · 本月 +34,850 Star
+   https://github.com/BaaRai/ARTEX
+
+2. elementalsouls/Claude-BugHunter
+   A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices。claude-bughunter is a drop-in skill bundle for the Claude Code skills system。
+   Python · 39,971 Star · 3,669 Fork · 本月 +26,947 Star
+   https://github.com/elementalsouls/Claude-BugHunter
+
+3. openai/plugins
+   OpenAI Plugins。
+   JavaScript · 12,464 Star · 1,461 Fork · 本月 +4,445 Star
+   https://github.com/openai/plugins
+
+4. mvanhorn/last30days-skill
+   The #1 agentic social search engine.AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources。The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior。
+   Python · 86,213 Star · 7,822 Fork · 本月 +15,273 Star
+   https://github.com/mvanhorn/last30days-skill
+
+5. stablyai/orca
+   Orca lets you run a fleet of bots with your own subscription (e.g.Claude Code, Grok, Agy, Codex).Available on desktop, mobile and remote runtime。
+   TypeScript · 199,390 Star · 12,908 Fork · 本月 +68,391 Star
+   https://github.com/stablyai/orca
+
+6. p-e-w/heretic
+   Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more。Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: *Modify,* rather than merely run, language models。
+   Python · 48,918 Star · 10,799 Fork · 本月 +6,220 Star
+   https://github.com/p-e-w/heretic
+
+7. pingdotgg/t3code
+   The best way to control Claude Code, Codex and more from any computer or phone。Performance is a feature here。
+   TypeScript · 106,727 Star · 17,819 Fork · 本月 +40,056 Star
+   https://github.com/pingdotgg/t3code
+
+8. HKUDS/CLI-Anything
+   "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/。CLI is the universal interface for both humans and AI agents:。
+   Python · 75,013 Star · 6,883 Fork · 本月 +14,224 Star
+   https://github.com/HKUDS/CLI-Anything
+
+9. cursor/plugins
+   Cursor plugin specification and official plugins。
+   TypeScript · 26,696 Star · 3,058 Fork · 本月 +8,997 Star
+   https://github.com/cursor/plugins
+
+10. google-labs-code/stitch-skills
+   A library of Agent Skills designed to work with the Stitch MCP server.Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor。
+   TypeScript · 18,581 Star · 1,812 Fork · 本月 +7,815 Star
+   https://github.com/google-labs-code/stitch-skills
+
+11. VoltAgent/awesome-design-md
+   A collection of DESIGN.md files analysis by popular brand design systems.Drop one into your project and let coding agents generate a matching UI。DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI。
+   未标注语言 · 143,372 Star · 15,439 Fork · 本月 +15,222 Star
+   https://github.com/VoltAgent/awesome-design-md
+
+12. mksglu/context-mode
+   Free, local plugin that keeps tool output out of your coding agent's context window.Sandbox and SQLite FTS5 search, 99% fewer bytes in context.Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents.
+   JavaScript · 43,300 Star · 2,853 Fork · 本月 +8,968 Star
+   https://github.com/mksglu/context-mode
+
+13. anthropics/skills
+   Public repository for Agent Skills。
+   Python · 210,282 Star · 24,607 Fork · 本月 +12,753 Star
+   https://github.com/anthropics/skills
+
+14. obra/superpowers
+   An agentic skills framework & software development methodology that works。Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them。
+   Shell · 341,370 Star · 30,368 Fork · 本月 +21,489 Star
+   https://github.com/obra/superpowers
+
+15. MengTo/Skills
+   Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents。
+   HTML · 11,711 Star · 1,304 Fork · 本月 +3,700 Star
+   https://github.com/MengTo/Skills
+
+## 中文社区今日热门
+
+1. krahets/hello-algo
+   《Hello 算法》：动画图解、一键运行的数据结构与算法教程。本项目旨在打造一本开源免费、新手友好的数据结构与算法入门教程。
+   Python · 133,438 Star · 15,594 Fork · 今日 +65 Star
+   https://github.com/krahets/hello-algo
+
+2. AstrBotDevs/AstrBot
+   AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature。AstrBot is an open-source all-in-one Agent chatbot platform that integrates with mainstream instant messaging apps。
+   Python · 48,636 Star · 3,851 Fork · 今日 +37 Star
+   https://github.com/AstrBotDevs/AstrBot
+
+3. MaaAssistantArknights/MaaAssistantArknights
+   《明日方舟》小助手，全日常一键长草。MAA 支持命令行界面（CLI）操作，支持 Linux，macOS 和 Windows，可用于自动化脚本或在无图形界面的服务器上使用。
+   C++ · 25,192 Star · 3,029 Fork · 今日 +17 Star
+   https://github.com/MaaAssistantArknights/MaaAssistantArknights
+
+4. Evil0ctal/Douyin_TikTok_Download_API
+   自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。is a live instance, open to everyone。
+   Python · 22,027 Star · 3,054 Fork · 今日 +29 Star
+   https://github.com/Evil0ctal/Douyin_TikTok_Download_API
+
+5. OI-wiki/OI-wiki
+   （某大型游戏线上攻略，内含炫酷算术魔法）。
+   TypeScript · 27,356 Star · 4,689 Fork · 今日 +6 Star
+   https://github.com/OI-wiki/OI-wiki
+
+6. d2l-ai/d2l-zh
+   《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。
+   Python · 83,072 Star · 12,486 Fork · 今日 +19 Star
+   https://github.com/d2l-ai/d2l-zh
+
+7. zhayujie/CowAgent
+   Open-source personal AI assistant & Agent Harness.Plans tasks, runs tools and skills, self-evolves with memory and knowledge.Multi-agent, multi-model, multi-channel.
+   Python · 48,438 Star · 10,480 Fork · 今日 +16 Star
+   https://github.com/zhayujie/CowAgent
+
+8. HIllya51/LunaTranslator
+   视觉小说翻译器 / Visual Novel Translator。
+   C++ · 14,769 Star · 1,232 Fork · 今日 +24 Star
+   https://github.com/HIllya51/LunaTranslator
+
+9. lss233/kirara-ai
+   可 DIY 的 多模态 AI 聊天机器人 | 快速接入 微信、 QQ、Telegram、等聊天平台 | 支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话。
+   Python · 19,650 Star · 1,857 Fork · 今日 +48 Star
+   https://github.com/lss233/kirara-ai
+
+10. 1c7/chinese-independent-developer
+   ‍ ‍ ‍ ‍ ‍ 中国独立开发者项目列表 -- 分享大家都在做什么。
+   未标注语言 · 62,853 Star · 5,757 Fork · 今日 +16 Star
+   https://github.com/1c7/chinese-independent-developer
+
+11. coolsnowwolf/lede
+   Lean's LEDE source。支持 OpenWrt、Debian、Armbian 等多种系统，可应用于网关、轻量服务器或开发板等领域。
+   C · 31,623 Star · 18,906 Fork · 今日 +7 Star
+   https://github.com/coolsnowwolf/lede
+
+12. maotoumao/MusicFree
+   插件化、定制化、无广告的免费音乐播放器。插件化：本软件仅仅是一个播放器，本身并不集成任何平台的任何音源。
+   TypeScript · 30,086 Star · 2,137 Fork · 今日 +64 Star
+   https://github.com/maotoumao/MusicFree
+
+13. halo-dev/halo
+   Halo 是一款强大易用的开源建站工具。从个人博客、知识库。到企业官网、在线商城。
+   Java · 40,776 Star · 10,312 Fork · 今日 +27 Star
+   https://github.com/halo-dev/halo
+
+14. 521xueweihan/GitHub520
+   让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）。
+   Python · 30,729 Star · 2,790 Fork · 今日 +23 Star
+   https://github.com/521xueweihan/GitHub520
+
+15. jeequan/jeepay
+   Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。Jeepay 是一套面向互联网企业的开源支付系统，支持 普通商户模式 / 多渠道服务商模式 / 聚合码支付 / 多商户多应用接入。
+   Java · 6,717 Star · 2,076 Fork · 今日 +10 Star
+   https://github.com/jeequan/jeepay
+
+每天 08:00 和 18:00（上海时间）自动发送。
+来源：https://github.com/trending
