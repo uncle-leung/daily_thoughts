@@ -23,14 +23,18 @@ KIND_TITLE = {
     "events": "国内外大事",
     "ideas": "每日想法",
     "classics": "中国古代文学",
+    "ai": "人工智能",
 }
 KIND_TAB_LABEL = {
     "trending": "GITHUB TRENDING",
     "events": "MAJOR EVENTS",
     "ideas": "DAILY THOUGHTS",
     "classics": "中国古代文学",
+    "ai": "人工智能",
 }
-KIND_ORDER = ("trending", "events", "ideas", "classics")
+LETTER_KINDS = ("trending", "events", "ideas", "classics")
+KIND_ORDER = ("trending", "events", "ideas", "classics", "ai")
+BOARD_KINDS = {"classics", "ai"}
 STEM_RE = re.compile(r"^(trending|events|ideas|classics)-(\d{4})$")
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.I | re.S)
 ANCHOR_RE = re.compile(r"<a\b([^>]*)>", re.I)
@@ -151,7 +155,7 @@ def remember_letter(
     text: str,
 ) -> None:
     """Store one sent letter. The page is rebuilt from this folder and mail-state."""
-    if kind not in KIND_TITLE or not re.fullmatch(r"\d{2}:\d{2}", slot):
+    if kind not in LETTER_KINDS or not re.fullmatch(r"\d{2}:\d{2}", slot):
         raise ValueError(f"unknown letter slot {kind} {slot}")
     from mail_schedule import slot_day
 
@@ -179,6 +183,17 @@ def publish_sent_letter(kind: str, sent_at: datetime, slot: str, subject: str, h
         print(f"site update failed: {exc}")
     else:
         print(f"site updated for {kind} {slot}")
+
+
+def publish_generated_letter(kind: str, sent_at: datetime, slot: str, subject: str, html_body: str, text: str) -> None:
+    """Keep a generated letter on the site. Mail is not sent."""
+    import os
+
+    root = repo_root()
+    remember_letter(root, kind, slot, sent_at, subject, html_body, text)
+    if os.environ.get("SITE_REFRESH", "").strip() != "1":
+        rebuild_site(root, sent_at)
+    print(f"published {kind} {slot}")
 
 
 def _blank(kind: str, slot: str) -> dict[str, str]:
@@ -391,7 +406,7 @@ def _letter_html(day: str, row: dict[str, str], *, heading: bool = True) -> str:
     stem = f"{row['kind']}-{row['slot'].replace(':', '')}"
     shown = _shown_day(day, row)
     clock = _clock(row["sentAt"])
-    when = f"{shown} {clock} 发出" if clock else f"{shown} 已发出"
+    when = f"{shown} {clock} 更新" if clock else f"{shown} 已更新"
     subject = row["subject"]
     head = f"<h2 id=\"letter-{stem}\">{html.escape(title)}</h2>" if heading else ""
     meta = f"<p class=\"meta\">{html.escape(when)}"
@@ -404,17 +419,21 @@ def _letter_html(day: str, row: dict[str, str], *, heading: bool = True) -> str:
         frame = (
             f"<iframe title=\"{html.escape(title)}\" src=\"{href}\" "
             "onload=\"fitLetter(this)\"></iframe>"
-            f"<p class=\"open\"><a href=\"{href}\" target=\"_blank\" rel=\"noopener noreferrer\">单独打开这封</a></p>"
+            f"<p class=\"open\"><a href=\"{href}\" target=\"_blank\" rel=\"noopener noreferrer\">单独打开这一栏</a></p>"
         )
         return f"<article class=\"letter\"{attrs}>{head}{meta}{frame}</article>"
     if row["text"]:
         body = f"<pre>{html.escape(row['text'])}</pre>"
         return f"<article class=\"letter\"{attrs}>{head}{meta}{body}</article>"
-    note = "这封已经发出。当时没有把正文留在页面上，之后发出的信会完整显示在这里。"
+    note = "这一栏已经更新。当时没有把正文留在页面上，之后更新的内容会完整显示在这里。"
     return f"<article class=\"letter missing\"{attrs}>{head}{meta}<p>{note}</p></article>"
 
 
-def channel_tabs_markup(chosen: dict[str, tuple[str, dict[str, str]] | None], today: str) -> str:
+def channel_tabs_markup(
+    chosen: dict[str, tuple[str, dict[str, str]] | None],
+    today: str,
+    root: Path | None = None,
+) -> str:
     """One tab per channel, labeled with the channel name and no send time."""
     selected_index = 0
     for index, kind in enumerate(KIND_ORDER):
@@ -438,10 +457,14 @@ def channel_tabs_markup(chosen: dict[str, tuple[str, dict[str, str]] | None], to
             from classics_pages import classics_board_markup
 
             body = classics_board_markup(date.fromisoformat(today))
+        elif kind == "ai":
+            from ai_pages import ai_board_markup
+
+            body = ai_board_markup(date.fromisoformat(today), root)
         elif item is None:
             body = (
                 f'<p class="empty" data-channel="{html.escape(kind)}" data-empty="true">'
-                "今天和昨天都还没有这封信。</p>"
+                "今天和昨天都还没有这一栏。</p>"
             )
         else:
             day, row = item
@@ -459,29 +482,31 @@ def channel_tabs_markup(chosen: dict[str, tuple[str, dict[str, str]] | None], to
 
 def _pending_copy(today_sent: bool, yesterday_shown: bool) -> tuple[str, str]:
     if today_sent:
-        return " hidden", "今天还没有发出的邮件。"
+        return " hidden", "今天还没有更新的内容。"
     if yesterday_shown:
-        return "", "今天还没有发出的邮件。下面是昨天的信。"
-    return "", "今天还没有发出的邮件。"
+        return "", "今天还没有更新的内容。下面是昨天的内容。"
+    return "", "今天还没有更新的内容。"
 
 
-def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> str:
+def render_index(
+    days: list[tuple[str, list[dict[str, str]]]], today: str, root: Path | None = None
+) -> str:
     chosen = latest_letters(days, today)
     yesterday = _shift_day(today, -1)
-    mailed = {kind: item for kind, item in chosen.items() if kind != "classics"}
+    mailed = {kind: item for kind, item in chosen.items() if kind not in BOARD_KINDS}
     today_sent = any(item is not None and _shown_day(item[0], item[1]) == today for item in mailed.values())
     yesterday_shown = any(
         item is not None and _shown_day(item[0], item[1]) == yesterday for item in mailed.values()
     )
     pending_attr, pending_text = _pending_copy(today_sent, yesterday_shown)
     lead = f"今天 · {today}"
-    body = channel_tabs_markup(chosen, today)
+    body = channel_tabs_markup(chosen, today, root)
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>今日邮件 · Daily Thoughts</title>
+  <title>今日内容 · Daily Thoughts</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -787,6 +812,92 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
       color: #8f2d2d;
       margin-right: 6px;
     }}
+    .ai-head {{
+      background: rgba(255,255,255,0.78);
+      border: 1px solid rgba(183,199,214,0.95);
+      border-radius: 16px;
+      padding: 18px 18px 14px;
+    }}
+    .ai-kicker {{
+      margin: 0;
+      color: #0f766e;
+      font-family: "Space Grotesk", "IBM Plex Sans", sans-serif;
+      letter-spacing: 0.18em;
+      font-size: 12px;
+      font-weight: 700;
+    }}
+    .ai-head h2 {{
+      margin: 8px 0 0;
+      font-family: "Space Grotesk", "IBM Plex Sans", sans-serif;
+      font-size: 28px;
+      letter-spacing: -0.03em;
+    }}
+    .ai-head p {{ margin: 8px 0 0; line-height: 1.7; }}
+    .ai-cards {{
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }}
+    .ai-cards a {{
+      display: block;
+      position: relative;
+      text-decoration: none;
+      color: #102433;
+      background: rgba(255,255,255,0.82);
+      border: 1px solid #b7c7d6;
+      border-radius: 14px;
+      padding: 14px 16px 14px 58px;
+    }}
+    .ai-cards a:hover {{ border-color: #0f766e; }}
+    .ai-no {{
+      position: absolute;
+      left: 14px;
+      top: 16px;
+      width: 32px;
+      height: 32px;
+      border: 1px solid #0f766e;
+      color: #0f766e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Space Grotesk", "IBM Plex Sans", sans-serif;
+      font-weight: 700;
+    }}
+    .ai-meta {{
+      display: block;
+      color: #5b6f7e;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+    }}
+    .ai-cards strong {{
+      display: block;
+      margin-top: 4px;
+      font-size: 18px;
+      line-height: 1.45;
+    }}
+    .ai-summary {{
+      display: block;
+      margin-top: 6px;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #2b4556;
+    }}
+    .ai-open {{
+      display: block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: #0f766e;
+    }}
+    .ai-empty {{
+      background: var(--card);
+      border: 1px dashed var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      color: var(--muted);
+      margin-top: 12px;
+    }}
     @media (max-width: 640px) {{
       header.top {{ padding: 22px 18px; }}
       .letter-tabs button {{ padding: 9px 10px; letter-spacing: 0.04em; font-size: 11px; }}
@@ -797,9 +908,9 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
   <main>
     <header class="top">
       <p class="brand">Daily Thoughts</p>
-      <h1>今日邮件</h1>
+      <h1>今日内容</h1>
       <p id="lead" data-date="{html.escape(today)}">{html.escape(lead)}</p>
-      <p>这里显示今天和昨天的信。中国古代文学每天换十篇，点进去能看原文、配图，以及它在表达什么、意境在哪、好在哪里。</p>
+      <p>这里显示今天和昨天的内容，每天上海时间 08:00 和 17:00 更新。中国古代文学每天换十篇，点进去能看原文、配图，以及它在表达什么、意境在哪、好在哪里。人工智能一栏列出当天最多十条，覆盖产业变化、工具用法和思想判断。</p>
       <p id="pending"{pending_attr}>{html.escape(pending_text)}</p>
     </header>
     {body}
@@ -830,8 +941,14 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
       if (!tab) return;
       var root = tab.closest("[data-letters]");
       if (!root) return;
-      showLetterPanel(root, tab.getAttribute("aria-controls"));
+      var id = tab.getAttribute("aria-controls");
+      showLetterPanel(root, id);
+      if (id === "panel-channel-ai") history.replaceState(null, "", "#ai");
+      else if (location.hash === "#ai") history.replaceState(null, "", location.pathname + location.search);
     }});
+    if (location.hash === "#ai") {{
+      showLetterPanel(document.querySelector("[data-letters]"), "panel-channel-ai");
+    }}
     window.addEventListener("message", function (event) {{
       var data = event.data || {{}};
       if (data.source !== "daily-letter") return;
@@ -875,7 +992,7 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
           var note = document.createElement("p");
           note.className = "empty";
           note.setAttribute("data-empty", "true");
-          note.textContent = "今天和昨天都还没有这封信。";
+          note.textContent = "今天和昨天都还没有这一栏。";
           letters[n].replaceWith(note);
         }}
       }}
@@ -889,8 +1006,8 @@ def render_index(days: list[tuple[str, list[dict[str, str]]]], today: str) -> st
             if (still[k].getAttribute("data-day") === yesterday) yesterdayCount++;
           }}
           pending.textContent = yesterdayCount
-            ? "今天还没有发出的邮件。下面是昨天的信。"
-            : "今天还没有发出的邮件。";
+            ? "今天还没有更新的内容。下面是昨天的内容。"
+            : "今天还没有更新的内容。";
         }}
       }}
     }})();
@@ -947,7 +1064,7 @@ def rebuild_site(root: Path, now: datetime | None = None) -> Path:
 
     publish_classics(docs)
     index = docs / "index.html"
-    index.write_text(render_index(days, today), encoding="utf-8")
+    index.write_text(render_index(days, today, root), encoding="utf-8")
     (docs / ".nojekyll").write_text("", encoding="utf-8")
     return index
 

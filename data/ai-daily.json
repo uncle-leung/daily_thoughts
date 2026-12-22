@@ -1,0 +1,96 @@
+{
+  "day": "2026-12-22",
+  "collectedAt": "2026-12-22T17:32:27.546995+08:00",
+  "items": [
+    {
+      "title": "Anthropic 推出新模型，对人工智能研究有争议的限制",
+      "summary": "周一，Anthropic 推出了两款新型号 - Claude Opus 5.6 和 Claude Sonnet 5。",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published": "2026-12-21T15:35:21-05:00",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "英伟达丑闻促使国会打击芯片出口",
+      "summary": "在英伟达发生大规模安全丑闻后，国会已向唐纳德·特朗普总统提交了三项芯片出口管制法案，该法案团结了立法者……",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published": "2026-12-21T18:05:26-05:00",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "当然AI无法制作GTA VI",
+      "summary": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人制作的。侠盗猎车手 VI，其双…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-21T10:54:57-05:00",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "OpenAI 声称已经解决了另一个享有盛誉的数学千年奖问题",
+      "summary": "OpenAI 表示，它已经解决了数学中最棘手的开放问题之一，克服了一些世界上最优秀的数学家多年来一直未能解决的挑战……",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-21T14:51:07-05:00",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "2026 年 70 条最有用的实用技巧",
+      "summary": "以下是 2026 年 Google 针对 Gemini、Gemini Notebook、搜索中的 AI 模式、Google Photos 等最有用的 70 个 AI 实用技巧。",
+      "source": "Google AI",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Meta 将监视 Muse 用户的会话",
+      "summary": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推荐。也就是 Meta 要监视用户的 Muse 会话来精准广告投放。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86223",
+      "published": "Mon, 21 Dec 2026 22:20:49 +0800",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "2026 年度汉字是“智”",
+      "summary": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86227",
+      "published": "Tue, 22 Dec 2026 14:15:02 +0800",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Anthropic 对模型的安全限制引发广泛争议",
+      "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86229",
+      "published": "Tue, 22 Dec 2026 14:40:55 +0800",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "为什么生物学家感觉到人工智能正在前方思考",
+      "summary": "",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "published": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "MiniMax 与四家国产 EDA 龙头企业达成战略合作：含华大九天、概伦电子、鸿芯微纳、芯和半导体",
+      "summary": "IT之家 12 月 22 日消息，MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯片设计智能体，与概伦电子合作开展模拟芯片设计，与鸿芯微纳推进数字芯片设计，以及与芯和半导体探索芯片封装方案，推动大模型与工业软件的双向协同迭代。据介绍，MiniMax 已在华大九天的支持下， 将…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/673.htm",
+      "published": "Tue, 22 Dec 2026 06:46:13 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    }
+  ]
+}

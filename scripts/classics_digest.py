@@ -41,6 +41,7 @@ def edition_day(now: datetime, slot: str | None) -> datetime.date:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Email the day's ten classical Chinese pieces.")
     parser.add_argument("--send", action="store_true")
+    parser.add_argument("--publish", action="store_true")
     parser.add_argument("--html-out", default="")
     parser.add_argument("--text-out", default="")
     return parser
@@ -57,6 +58,14 @@ def main(argv: list[str] | None = None) -> int:
         if require_recipient() is None:
             return 3
         now = letter_clock(now, slot)
+    elif args.publish:
+        from site_refresh import publish_clock
+
+        found = publish_clock(now)
+        if found is None:
+            print("skip classics: waiting for 08:00 or 17:00")
+            return 0
+        now, slot = found
     day = edition_day(now, slot or slot_for(now))
     pieces = select_pieces(day)
     subject = subject_for(day, pieces)
@@ -71,6 +80,11 @@ def main(argv: list[str] | None = None) -> int:
         os.makedirs(os.path.dirname(args.html_out) or ".", exist_ok=True)
         Path(args.html_out).write_text(html_body, encoding="utf-8")
         print(f"wrote {args.html_out}")
+    if args.publish:
+        from site_page import publish_generated_letter
+
+        publish_generated_letter("classics", now, slot or "08:00", subject, html_body, text)
+        return 0
     if not args.send:
         sys.stdout.write(text)
         return 0

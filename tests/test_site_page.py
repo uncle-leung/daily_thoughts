@@ -45,7 +45,7 @@ class SitePageTest(unittest.TestCase):
         )
         index = rebuild_site(self.root, NOW)
         page = index.read_text(encoding="utf-8")
-        self.assertIn("今日邮件", page)
+        self.assertIn("今日内容", page)
         self.assertIn("今天 · 2026-10-28", page)
         self.assertIn("data-letters", page)
         self.assertIn(">GITHUB TRENDING</button>", page)
@@ -68,7 +68,7 @@ class SitePageTest(unittest.TestCase):
 
     def test_a_day_with_no_mail_says_so(self) -> None:
         page = rebuild_site(self.root, NOW).read_text(encoding="utf-8")
-        self.assertIn("今天还没有发出的邮件。", page)
+        self.assertIn("今天还没有更新的内容。", page)
 
     def test_index_page_uses_the_tech_theme(self) -> None:
         remember_letter(
@@ -95,6 +95,7 @@ class SitePageTest(unittest.TestCase):
         self.assertIn("Daily Thoughts", index)
         self.assertIn("--accent: #14b8a6", index)
         self.assertIn(">中国古代文学</button>", index)
+        self.assertIn(">人工智能</button>", index)
         self.assertNotIn("NBA LIVE", index)
         letter = (self.root / "docs" / "letters" / "2026-10-28" / "classics-0845.html").read_text(encoding="utf-8")
         self.assertIn("data-daily-theme", letter)
@@ -193,6 +194,7 @@ class SitePageTest(unittest.TestCase):
         self.assertIn(">MAJOR EVENTS</button>", page)
         self.assertIn(">DAILY THOUGHTS</button>", page)
         self.assertIn(">中国古代文学</button>", page)
+        self.assertIn(">人工智能</button>", page)
         self.assertNotIn("NBA LIVE", page)
         self.assertNotIn("GITHUB TRENDING ·", page)
         self.assertNotIn("MAJOR EVENTS ·", page)
@@ -222,8 +224,11 @@ class SitePageTest(unittest.TestCase):
                 'type="button" role="tab" id="tab-channel-events" aria-controls="panel-channel-events" aria-selected="false">MAJOR EVENTS',
                 'type="button" role="tab" id="tab-channel-ideas" aria-controls="panel-channel-ideas" aria-selected="false">DAILY THOUGHTS',
                 'type="button" role="tab" id="tab-channel-classics" aria-controls="panel-channel-classics" aria-selected="false">中国古代文学',
+                'type="button" role="tab" id="tab-channel-ai" aria-controls="panel-channel-ai" aria-selected="false">人工智能',
             ],
         )
+        self.assertIn("data-ai-root", page)
+        self.assertIn("今天还没有取到可核对的 AI 条目", page)
 
     def test_missing_today_shows_yesterday_and_not_older_days(self) -> None:
         self._store("ideas", "08:45", datetime(2026, 10, 27, 8, 50, tzinfo=SHANGHAI))
@@ -231,7 +236,7 @@ class SitePageTest(unittest.TestCase):
         self._store("ideas", "18:45", datetime(2026, 10, 26, 18, 50, tzinfo=SHANGHAI))
         self._store("trending", "18:00", datetime(2026, 10, 31, 18, 5, tzinfo=SHANGHAI))
         page = rebuild_site(self.root, NOW).read_text(encoding="utf-8")
-        self.assertIn("今天还没有发出的邮件。下面是昨天的信。", page)
+        self.assertIn("今天还没有更新的内容。下面是昨天的内容。", page)
         self.assertNotIn('id="pending" hidden', page)
         self.assertIn('src="letters/2026-10-27/ideas-1845.html"', page)
         self.assertNotIn("ideas-0845.html", page)
@@ -249,7 +254,7 @@ class SitePageTest(unittest.TestCase):
         self.assertIn('src="letters/2026-10-31/events-1815.html"', page)
         self.assertNotIn("events-0815.html", page)
         self.assertNotIn("letters/2026-10-30/", page)
-        self.assertIn("今天还没有发出的邮件。下面是昨天的信。", page)
+        self.assertIn("今天还没有更新的内容。下面是昨天的内容。", page)
         picked = latest_letters(
             [
                 ("2026-10-30", [{"kind": "events", "slot": "18:15", "sentAt": "2026-10-30T18:20:00+08:00"}]),
@@ -261,6 +266,7 @@ class SitePageTest(unittest.TestCase):
         self.assertEqual(picked["events"][0], "2026-10-31")
         self.assertEqual(picked["events"][1]["slot"], "18:15")
         self.assertIsNone(picked["classics"])
+        self.assertIsNone(picked["ai"])
         self.assertNotIn("nba", picked)
 
     def test_a_letter_sent_today_is_shown_as_today_even_if_the_archive_folder_is_older(self) -> None:
@@ -279,7 +285,7 @@ class SitePageTest(unittest.TestCase):
         self.assertIn('data-day="2026-12-01"', page)
         self.assertIn('src="letters/2026-11-30/trending-1800.html"', page)
         self.assertIn('id="pending" hidden', page)
-        self.assertIn("2026-12-01 07:01 发出", page)
+        self.assertIn("2026-12-01 07:01 更新", page)
 
 
 if __name__ == "__main__":

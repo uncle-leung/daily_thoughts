@@ -428,7 +428,7 @@ def render_text(ideas: list[dict[str, str]], now: datetime | None = None) -> str
         lines.append("其中没有对上当天报道的条目，用的是这个时代里仍然成立的判断。")
         lines.append("")
     lines.append("材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。")
-    lines.append("每天 08:30 和 18:30（上海时间）自动发送。")
+    lines.append("每天 08:00 和 17:00（上海时间）更新到页面。")
     return "\n".join(lines).strip() + "\n"
 
 
@@ -474,7 +474,7 @@ def render_html(ideas: list[dict[str, str]], now: datetime | None = None) -> str
           <div style="font-size:22px;font-weight:700;margin-top:6px;">十条想法</div>
           {header_en_html(IDEAS_SUBTITLE_EN)}
           <div style="font-size:13px;color:#9ad7d0;margin-top:8px;">
-            {html.escape(current.strftime("%Y-%m-%d %H:%M"))} 上海时间 · 每天 08:30 与 18:30
+            {html.escape(current.strftime("%Y-%m-%d %H:%M"))} 上海时间 · 每天 08:00 与 17:00
           </div>
         </td></tr>
         <tr><td style="background:#ffffff;padding:8px 24px 22px;border:1px solid #d0d7de;border-top:0;border-radius:0 0 12px 12px;">
@@ -492,6 +492,7 @@ def render_html(ideas: list[dict[str, str]], now: datetime | None = None) -> str
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Email ten daily reflections.")
     parser.add_argument("--send", action="store_true", help="Deliver the letter by email.")
+    parser.add_argument("--publish", action="store_true", help="Publish the letter to the site without sending mail.")
     parser.add_argument("--html-out", default="", help="Write the HTML letter to this path.")
     parser.add_argument("--text-out", default="", help="Write the plain-text letter to this path.")
     return parser
@@ -508,6 +509,14 @@ def main(argv: list[str] | None = None) -> int:
         if require_recipient() is None:
             return 3
         now = letter_clock(now, slot)
+    elif args.publish:
+        from site_refresh import publish_clock
+
+        found = publish_clock(now)
+        if found is None:
+            print("skip ideas: waiting for 08:00 or 17:00")
+            return 0
+        now, slot = found
     ideas = load_cursor_ideas(now)
     if ideas is None:
         try:
@@ -532,6 +541,11 @@ def main(argv: list[str] | None = None) -> int:
         with open(args.html_out, "w", encoding="utf-8") as handle:
             handle.write(html_body)
         print(f"wrote {args.html_out}")
+    if args.publish:
+        from site_page import publish_generated_letter
+
+        publish_generated_letter("ideas", now, slot or "08:00", subject, html_body, text)
+        return 0
     if not args.send:
         sys.stdout.write(text)
         return 0

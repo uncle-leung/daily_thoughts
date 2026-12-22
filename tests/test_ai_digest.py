@@ -1,0 +1,232 @@
+import json
+import sys
+import tempfile
+import unittest
+from datetime import date, datetime
+from pathlib import Path
+from unittest.mock import patch
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+from ai_digest import (  # noqa: E402
+    angle_of,
+    parse_feed,
+    prepare_items,
+    refresh_brief,
+    save_snapshot,
+    select_daily,
+)
+from ai_pages import ai_board_markup  # noqa: E402
+from site_page import rebuild_site  # noqa: E402
+
+SHANGHAI = ZoneInfo("Asia/Shanghai")
+NOW = datetime(2026, 12, 22, 9, 0, tzinfo=SHANGHAI)
+
+RSS = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<item>
+  <title>OpenAI 发布新模型，推理速度明显加快 - 示例源</title>
+  <link>https://example.com/model</link>
+  <description>新模型把同样任务的步骤缩短了，企业开始评估要不要换接口。</description>
+  <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>怎样把 ChatGPT 用在每周复盘里 - 工具周刊</title>
+  <link>https://example.com/tool</link>
+  <description>先让它列出本周重复劳动，再只改你愿意负责的那一处判断。</description>
+  <pubDate>Tue, 22 Dec 2026 02:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>研究者讨论人工智能对齐还缺哪一块判断 - 思想刊</title>
+  <link>https://example.com/idea</link>
+  <description>文章认为能力变便宜之后，更贵的是人要不要把决定交出去。</description>
+  <pubDate>Tue, 22 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>宝马五系报价跌破二十三万</title>
+  <link>https://example.com/car</link>
+  <description>这不是人工智能新闻。</description>
+  <pubDate>Tue, 22 Dec 2026 03:10:00 GMT</pubDate>
+</item>
+<item>
+  <title>没有链接的人工智能标题也要丢掉</title>
+  <link></link>
+  <description>缺少来源链接。</description>
+  <pubDate>Tue, 22 Dec 2026 03:20:00 GMT</pubDate>
+</item>
+</channel></rss>
+"""
+
+ATOM = """<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry>
+    <title>Anthropic debuts new models with research limits</title>
+    <link href="https://example.com/claude"/>
+    <summary>The lab released two models and added limits on using them for AI research.</summary>
+    <updated>2026-12-21T15:35:21+00:00</updated>
+  </entry>
+</feed>
+"""
+
+
+def _item(title: str, link: str, angle: str, summary: str = "一条已经核对过来源的说明，足够当作摘要。") -> dict[str, str]:
+    return {
+        "title": title,
+        "summary": summary,
+        "source": "示例源",
+        "link": link,
+        "published": "Tue, 22 Dec 2026 01:00:00 GMT",
+        "angle": angle,
+        "score": "5",
+    }
+
+
+class AiDigestTest(unittest.TestCase):
+    def test_rss_and_atom_keep_real_links_and_drop_empty_ones(self) -> None:
+        rss_items = parse_feed(RSS.encode("utf-8"), "Google 新闻")
+        self.assertEqual(rss_items[0]["source"], "示例源")
+        self.assertEqual(rss_items[0]["link"], "https://example.com/model")
+        atom_items = parse_feed(ATOM.encode("utf-8"), "The Verge")
+        self.assertEqual(atom_items[0]["link"], "https://example.com/claude")
+        prepared = prepare_items(rss_items, NOW)
+        titles = [item["title"] for item in prepared]
+        self.assertIn("OpenAI 发布新模型，推理速度明显加快", titles)
+        self.assertNotIn("宝马五系报价跌破二十三万", titles)
+        self.assertTrue(all(item["link"].startswith("http") for item in prepared))
+
+    def test_daily_list_covers_three_angles_and_never_pads(self) -> None:
+        pool = [
+            _item("产业一条：新模型发布", "https://example.com/i1", "industry"),
+            _item("产业二条：芯片出口规则", "https://example.com/i2", "industry"),
+            _item("产业三条：数据中心建设", "https://example.com/i3", "industry"),
+            _item("产业四条：开源权重更新", "https://example.com/i4", "industry"),
+            _item("产业五条：不应挤掉别的角度", "https://example.com/i5", "industry"),
+            _item("工具一条：ChatGPT 改版", "https://example.com/t1", "tools"),
+            _item("工具二条：Claude 用法", "https://example.com/t2", "tools"),
+            _item("工具三条：Cursor 工作流", "https://example.com/t3", "tools"),
+            _item("思想一条：对齐还缺判断", "https://example.com/d1", "ideas"),
+            _item("思想二条：智能体越界", "https://example.com/d2", "ideas"),
+            _item("思想三条：人要留下责任", "https://example.com/d3", "ideas"),
+        ]
+        chosen = select_daily(pool)
+        self.assertEqual(len(chosen), 10)
+        angles = [item["angle"] for item in chosen]
+        self.assertEqual(angles.count("industry"), 4)
+        self.assertEqual(angles.count("tools"), 3)
+        self.assertEqual(angles.count("ideas"), 3)
+        short = select_daily(pool[:3])
+        self.assertEqual(len(short), 3)
+        self.assertEqual(angle_of("怎样用提示词做每周复盘"), "tools")
+        self.assertEqual(angle_of("研究者讨论人工智能对齐还缺哪一块判断"), "ideas")
+
+    def test_page_lists_sourced_items_and_does_not_invent_the_rest(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            save_snapshot(
+                root,
+                {
+                    "day": "2026-12-22",
+                    "collectedAt": NOW.isoformat(),
+                    "items": [
+                        {
+                            "title": "OpenAI 发布新模型",
+                            "summary": "新模型把同样任务的步骤缩短了。",
+                            "source": "示例源",
+                            "link": "https://example.com/model",
+                            "published": "Tue, 22 Dec 2026 01:00:00 GMT",
+                            "angle": "industry",
+                            "angleLabel": "产业变化",
+                        }
+                    ],
+                },
+            )
+            markup = ai_board_markup(date(2026, 12, 22), root)
+            self.assertIn("OpenAI 发布新模型", markup)
+            self.assertIn('href="https://example.com/model"', markup)
+            self.assertIn("今天取到 1 条真实来源", markup)
+            self.assertNotIn("今日十条凑满", markup)
+            page = rebuild_site(root, NOW).read_text(encoding="utf-8")
+            classics_at = page.index(">中国古代文学</button>")
+            ai_at = page.index(">人工智能</button>")
+            self.assertLess(classics_at, ai_at)
+            self.assertIn("OpenAI 发布新模型", page)
+            self.assertIn('id="panel-channel-ai"', page)
+
+    def test_refresh_keeps_previous_snapshot_when_feeds_fail(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            previous = {
+                "day": "2026-12-21",
+                "collectedAt": "2026-12-21T09:00:00+08:00",
+                "items": [
+                    {
+                        "title": "昨天留下的真实条目",
+                        "summary": "来源还在。",
+                        "source": "示例源",
+                        "link": "https://example.com/yesterday",
+                        "angle": "industry",
+                        "angleLabel": "产业变化",
+                    }
+                ],
+            }
+            save_snapshot(root, previous)
+
+            def boom(url: str, timeout: int = 25) -> bytes:
+                raise OSError("offline")
+
+            kept = refresh_brief(root, NOW, fetcher=boom)
+            self.assertEqual(kept["items"][0]["title"], "昨天留下的真实条目")
+            saved = json.loads((root / "data" / "ai-daily.json").read_text(encoding="utf-8"))
+            self.assertEqual(saved["day"], "2026-12-21")
+
+    def test_stale_snapshot_is_not_shown_as_today(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            save_snapshot(
+                root,
+                {
+                    "day": "2026-12-10",
+                    "collectedAt": "2026-12-10T09:00:00+08:00",
+                    "items": [
+                        {
+                            "title": "过期条目不该出现",
+                            "summary": "太早了。",
+                            "source": "示例源",
+                            "link": "https://example.com/old",
+                            "angle": "industry",
+                            "angleLabel": "产业变化",
+                        }
+                    ],
+                },
+            )
+            markup = ai_board_markup(date(2026, 12, 22), root)
+            self.assertNotIn("过期条目不该出现", markup)
+            self.assertIn("不会用编造的新闻补齐", markup)
+
+    def test_refresh_writes_translated_real_items(self) -> None:
+        feeds = {
+            "https://example.com/rss": RSS.encode("utf-8"),
+        }
+
+        def fake_fetch(url: str, timeout: int = 25) -> bytes:
+            if url not in feeds:
+                raise OSError("skip")
+            return feeds[url]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with patch("ai_digest.feed_urls", return_value=[("Google 新闻", "https://example.com/rss")]):
+                with patch("ai_digest._translate", side_effect=lambda text: text):
+                    snapshot = refresh_brief(root, NOW, fetcher=fake_fetch)
+            self.assertEqual(snapshot["day"], "2026-12-22")
+            self.assertGreaterEqual(len(snapshot["items"]), 3)
+            self.assertLessEqual(len(snapshot["items"]), 10)
+            self.assertTrue((root / "archive" / "2026-12-22" / "ai.json").is_file())
+            for item in snapshot["items"]:
+                self.assertTrue(item["link"].startswith("http"))
+                self.assertTrue(item["title"])
+
+
+if __name__ == "__main__":
+    unittest.main()
