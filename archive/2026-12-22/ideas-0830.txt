@@ -1,0 +1,68 @@
+每日想法 · 2026-12-22 08:30（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-22 08:30 上海时间
+
+1. [世间 · World] 美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入
+EN: U.S. population growth rate hits record low, with emigration surpassing immigration for the first time.
+BBC中文报道，美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: According to a BBC Chinese report, the latest data from the U.S. Census Bureau shows that during the 12 months when the White House cracked down on immigration, the U.S. population growth rate reached its lowest level on record, and the number of people leaving the country exceeded the number of people entering for the first time. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: aging population 老龄化 · job 岗位
+
+2. [知识 · Knowledge] AI 辅助论文中的引用错误在 2026 年显著减少
+EN: Significant reduction in citation errors in AI-assisted papers by 2026
+Solidot报道，AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that AI-assisted paper manuscripts containing incorrect citations have garnered so much attention that the preprint platform arXiv announced a policy in May 2026: Authors will be banned from publishing papers on the platform for one year if the use of AI results in inaccurate citations in their papers. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
+EN: From migrant workers to Gen Z parties: Why is "Shamate" making a comeback in China?
+BBC中文报道，一種誕生於20年前、名為「殺馬特」的文化正在重新流行，這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: According to a BBC Chinese report, a culture that emerged 20 years ago called "Samate" is making a comeback. This is a popular culture created by young factory workers in southern China on the outskirts of cities. "Samate" is derived from the phonetic similarity to the English word "Smart," signifying a pursuit of fashion and style. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [财富 · Wealth] 金价回调 消费者购金意愿升温
+EN: Gold prices pullback, consumer willingness to buy gold increases
+证券日报报道，金价回调 消费者购金意愿升温。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: According to a report in the Securities Daily, gold prices have retraced, and consumers' willingness to buy gold has increased. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+5. [健康 · Health] APOE2 如何可能预防阿尔茨海默病——News-Medical
+EN: How APOE2 May Prevent Alzheimer's Disease – News-Medical
+UA.NEWS报道，APOE2 如何可能预防阿尔茨海默病——News-Medical。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: UA.NEWS reports on how APOE2 may prevent Alzheimer's disease – News-Medical. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: Alzheimer's disease 阿尔茨海默病 · public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+6. [世间 · World] 以色列反政府示威演變成暴力衝突 數十人受傷
+EN: Anti-government protests in Israel escalate into violent clashes, leaving dozens injured
+BBC中文报道，前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: According to a BBC Chinese report, thousands of people took to the streets of Tel Aviv after former Prime Minister Benjamin Netanyahu called for protests. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: government 政府 · protest 示威 · election 选举 · conflict 冲突 · sanctions 制裁
+
+7. [知识 · Knowledge] 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
+EN: What does the U.S. Congress' passage of the "strongest ever" AI chip export control bill mean for China?
+BBC中文报道，美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: According to a BBC Chinese report, the U.S. Congress has passed a new round of chip export control legislation, further restricting China's access to advanced U.S. AI chips and related manufacturing equipment, and requiring U.S. allies to cooperate in tightening export restrictions. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: export controls 出口管制 · exports 出口 · model 模型
+
+8. [世间 · World] MIT 研究显示能从太空监视 AI 数据中心的污染排放
+EN: MIT study shows that pollution emissions from AI data centers can be monitored from space
+Solidot报道，MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: Solidot reported that MIT researchers used NASA's TEMPO satellite to measure nitrogen oxide pollution generated by the SpaceX Colossus 2 data center near Memphis, Tennessee. Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: emissions 排放 · satellite 卫星 · heat wave 热浪
+
+9. [知识 · Knowledge] 在人工智能時代，還能公平地評核學生嗎？
+EN: In the era of artificial intelligence, is it still possible to fairly assess students?
+BBC中文报道，隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that as generative AI becomes increasingly capable of writing essays and completing assignments, universities are being forced to rethink how they assess students. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: artificial intelligence 人工智能
+
+10. [世间 · World] 逾 74 万唐吉诃德客户信息泄漏
+EN: Information of over 740,000 Don Quijote customers leaked
+Solidot报道，运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。这类消息的用处不是增加无力感，而是把风险从抽象变成你日历上的一件小事。睡眠、饮水和别把户外劳动排满，比把报道看完更有用。
+EN: Solidot reported that Pan Pacific International Holdings (PPIH), the Japanese company that operates discount stores such as Don Quijote, announced that over 748,000 pieces of customer information had been leaked. The use of news like this is not to add a sense of helplessness. It is to turn a risk from an abstraction into one small item on your calendar. Sleep, water, and not filling every outdoor hour matter more than finishing the article.
+生词: sleep 睡眠
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:30 和 18:30（上海时间）自动发送。
