@@ -630,7 +630,7 @@ def render_text(sections: dict[str, list[dict[str, str]]], now: datetime | None 
     if errors:
         lines.append("抓取时有部分页面失败，上面只包含成功的榜单。")
         lines.append("")
-    lines.append("每天 08:00 和 18:00（上海时间）自动发送。")
+    lines.append("每天 08:00 和 17:00（上海时间）更新到页面。")
     lines.append("来源：https://github.com/trending")
     return "\n".join(lines).strip() + "\n"
 
@@ -724,7 +724,7 @@ def render_html(sections: dict[str, list[dict[str, str]]], now: datetime | None 
           <div style="font-size:13px;letter-spacing:0.04em;color:#9ad7d0;">GITHUB TRENDING</div>
           <div style="font-size:22px;font-weight:700;margin-top:6px;">热门项目 · 日 / 周 / 月</div>
           <div style="font-size:13px;color:#9ad7d0;margin-top:8px;">
-            {html.escape(current.strftime("%Y-%m-%d %H:%M"))} 上海时间 · 每天 08:00 与 18:00
+            {html.escape(current.strftime("%Y-%m-%d %H:%M"))} 上海时间 · 每天 08:00 与 17:00
           </div>
         </td></tr>
         <tr><td style="background:#ffffff;padding:22px 24px;border:1px solid #d0d7de;border-top:0;border-radius:0 0 12px 12px;">
@@ -752,6 +752,7 @@ def digest_recipient() -> str:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Email the GitHub Trending digest.")
     parser.add_argument("--send", action="store_true", help="Deliver the digest by email.")
+    parser.add_argument("--publish", action="store_true", help="Publish the digest to the site without sending mail.")
     parser.add_argument("--limit", type=int, default=15, help="Repositories per board.")
     parser.add_argument(
         "--skip-chinese",
@@ -790,6 +791,14 @@ def main(argv: list[str] | None = None) -> int:
         if require_recipient() is None:
             return 3
         now = letter_clock(now, slot)
+    elif args.publish:
+        from site_refresh import publish_clock
+
+        found = publish_clock(now)
+        if found is None:
+            print("skip trending: waiting for 08:00 or 17:00")
+            return 0
+        now, slot = found
     try:
         sections = collect(limit=args.limit, include_chinese_daily=not args.skip_chinese)
     except RuntimeError as exc:
@@ -818,6 +827,11 @@ def main(argv: list[str] | None = None) -> int:
         with open(args.html_out, "w", encoding="utf-8") as handle:
             handle.write(html_body)
         print(f"wrote {args.html_out}")
+    if args.publish:
+        from site_page import publish_generated_letter
+
+        publish_generated_letter("trending", now, slot or "08:00", subject, html_body, text)
+        return 0
     if not args.send:
         sys.stdout.write(text)
         return 0

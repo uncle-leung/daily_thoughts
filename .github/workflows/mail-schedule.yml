@@ -1,16 +1,13 @@
-name: Mail schedule
+name: Site schedule
 
 on:
   schedule:
-    # Shanghai is UTC+8. These two lines are the slot times themselves:
-    # 08:00, 08:15, 08:30, 08:45 and 18:00, 18:15, 18:30, 18:45.
-    - cron: "0,15,30,45 0 * * *"
-    - cron: "0,15,30,45 10 * * *"
-    # GitHub often starts a schedule late or drops a tick. Keep checking while a
-    # letter is still due: 08:00 through 24:00 Shanghai (UTC 0–15).
-    # UTC 16–23 is 00:00–08:00 Shanghai. Do not run then: that gap used to
-    # send the previous evening around 07:00, and the page kept yesterday's letter.
-    - cron: "2,17,32,47 0-15 * * *"
+    # Shanghai is UTC+8. Refresh every tab at 08:00 and 17:00 Shanghai.
+    - cron: "0 0,9 * * *"
+    # GitHub often starts late or drops a tick. Keep checking while an
+    # edition is still open: 08:00 through 24:00 Shanghai (UTC 0–15).
+    # UTC 16–23 is 00:00–08:00 Shanghai. Do not run then.
+    - cron: "7,22,37,52 0-15 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,40 +19,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  send:
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Send due letters
+      - name: Refresh every tab
         env:
-          DIGEST_TO: ${{ secrets.DIGEST_TO }}
-          DIGEST_ALSO: ${{ secrets.DIGEST_ALSO }}
-          QQ_SMTP_USER: ${{ secrets.QQ_SMTP_USER }}
-          QQ_SMTP_AUTH_CODE: ${{ secrets.QQ_SMTP_AUTH_CODE }}
-          DIGEST_FALLBACK: formsubmit
           GITHUB_TOKEN: ${{ github.token }}
           CURSOR_API_KEY: ${{ secrets.CURSOR_API_KEY }}
           CURSOR_MODEL: grok-4.7
-        run: python3 scripts/mail_schedule.py
+          SITE_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: python3 scripts/site_refresh.py
 
-      # Letters that already went out must be recorded even when a later
-      # letter in this run fails. Cancellation does not commit. The send
-      # step's failure still fails the job.
-      - name: Remember what was sent
+      # Generated pages must be recorded even when a later tab fails.
+      # Cancellation does not commit. The refresh step's failure still fails the job.
+      - name: Remember what was published
         id: save
         if: ${{ !cancelled() }}
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add mail-state archive docs data/study-en.json
+          git add mail-state site-state archive docs data/study-en.json data/ai-daily.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "no new letters"
+            echo "no new pages"
           else
-            git commit -m "Publish today's letters"
+            git commit -m "Publish today's pages"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

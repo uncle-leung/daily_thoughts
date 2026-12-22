@@ -347,7 +347,7 @@ def render_text(
         )
         lines.append("")
     lines.append(material_note(list(domestic) + list(world)))
-    lines.append("每天 08:15 和 18:15（上海时间）自动发送，上下午不是同一组。")
+    lines.append("每天 08:00 和 17:00（上海时间）更新到页面，上下午不是同一组。")
     return "\n".join(lines).strip() + "\n"
 
 
@@ -394,7 +394,7 @@ def render_html(
           <div style="font-size:13px;letter-spacing:0.04em;color:#9ad7d0;">MAJOR EVENTS</div>
           <div style="font-size:22px;font-weight:700;margin-top:6px;">国内 10 条 · 国外 10 条</div>
           {header_en_html(EVENTS_SUBTITLE_EN)}
-          <div style="font-size:13px;color:#9ad7d0;margin-top:8px;">{html.escape(current.strftime("%Y-%m-%d %H:%M"))} 上海时间 · 每天 08:15 与 18:15</div>
+          <div style="font-size:13px;color:#9ad7d0;margin-top:8px;">{html.escape(current.strftime("%Y-%m-%d %H:%M"))} 上海时间 · 每天 08:00 与 17:00</div>
         </td></tr>
         <tr><td style="background:#ffffff;padding:8px 24px 22px;border:1px solid #d0d7de;border-top:0;border-radius:0 0 12px 12px;">
           {study_note_html()}
@@ -414,6 +414,7 @@ def render_html(
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Email ten domestic and ten world news briefs.")
     parser.add_argument("--send", action="store_true")
+    parser.add_argument("--publish", action="store_true")
     parser.add_argument("--html-out", default="")
     parser.add_argument("--text-out", default="")
     return parser
@@ -430,6 +431,14 @@ def main(argv: list[str] | None = None) -> int:
         if require_recipient() is None:
             return 3
         now = letter_clock(now, slot)
+    elif args.publish:
+        from site_refresh import publish_clock
+
+        found = publish_clock(now)
+        if found is None:
+            print("skip events: waiting for 08:00 or 17:00")
+            return 0
+        now, slot = found
     cursor_pair = load_cursor_events(now)
     if cursor_pair is not None:
         domestic, world = cursor_pair
@@ -462,6 +471,11 @@ def main(argv: list[str] | None = None) -> int:
         with open(args.html_out, "w", encoding="utf-8") as handle:
             handle.write(html_body)
         print(f"wrote {args.html_out}")
+    if args.publish:
+        from site_page import publish_generated_letter
+
+        publish_generated_letter("events", now, slot or "08:00", subject, html_body, text)
+        return 0
     if not args.send:
         sys.stdout.write(text)
         return 0
