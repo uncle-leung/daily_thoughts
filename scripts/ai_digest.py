@@ -42,20 +42,42 @@ AI_RE = re.compile(
 SKIP_RE = re.compile(
     r"大赛|总决赛|颁奖|学子|我校举行|挑战赛|宝马|降价|迷你主机|充电器|"
     r"赞助|sponsored|webinar|公开课报名|podcast|Decoder|mailbag|"
-    r"福利社|限时抢购|先领福利|优惠券",
+    r"福利社|限时抢购|先领福利|优惠券|专题圆桌|圆桌：|"
+    r"谢谢主持人|各位嘉宾|技术生态大会|下午好，很荣幸|"
+    r"预售|典藏版|耳机预售|婚外情|播客|商学院|教学案例",
     re.I,
 )
 TOOL_RE = re.compile(
-    r"工具|用法|提示词|提示和|prompts?|教程|怎么用|如何用|插件|"
-    r"工作流|技巧|tips?|Notebook|怎么写|如何写|办公助手",
+    r"用法|提示词|提示和|prompts?|教程|怎么用|如何用|插件|"
+    r"工作流|技巧|tips?|Notebook|怎么写|如何写|办公助手|实用技巧|"
+    r"自动登录|加载项|浏览器扩展|输密码|聊天记录",
     re.I,
 )
 IDEA_RE = re.compile(
     r"思想|思考|对齐|安全限制|伦理|准则|监管|人类|未来|意识|失控|越界|"
     r"价值观|风险|治理|责任|判断|哲学|社会|年度汉字|reckoning|"
-    r"不能让人工智能|决定我们",
+    r"不能让人工智能|决定我们|监视|隐私|争议|安全限制|模型安全|研究限制|"
+    r"先审后做|安全论证|失控|入侵",
     re.I,
 )
+ORG_RE = re.compile(
+    r"anthropic|openai|google|meta|nvidia|英伟达|微软|microsoft|"
+    r"minimax|苹果|apple|amazon|亚马逊|deepseek|月之暗面|智谱",
+    re.I,
+)
+MODEL_RE = re.compile(
+    r"claude|chatgpt|gpt-?\d(?:\.\d+)?|gemini|grok|llama|muse|"
+    r"大模型|世界模型",
+    re.I,
+)
+VERSION_RE = re.compile(r"\b\d+\.\d+\b")
+TITLE_POLISH = (
+    (re.compile(r"^当然AI无法制作"), "AI 做不出 "),
+    (re.compile(r"感觉到人工智能正在前方思考"), "意识到人工智能变革已经逼近"),
+    (re.compile(r"声称已经解决了另一个享有盛誉的数学千年奖问题"), "称又解决了一道数学千禧年大奖难题"),
+    (re.compile(r"推出新模型，对人工智能研究有争议的限制"), "发布新模型，并对 AI 研究加上有争议的限制"),
+)
+CHINESE_SOURCES = {"量子位", "IT之家", "雷锋网", "Solidot", "Google 新闻"}
 BOILERPLATE_RE = re.compile(
     r"newsletter|收件箱|在此处注册|sign up|subscribe|最初出现在我们|"
     r"每周通讯|点击 Activate",
@@ -119,7 +141,11 @@ def clean_fragment(value: str) -> str:
 
 
 def split_headline(title: str, default_source: str) -> tuple[str, str]:
-    title = title.strip()
+    title = re.sub(r"#\S+", "", title).strip()
+    title = re.sub(r"[_|].{0,20}(财富号|东方财富网|新浪网|搜狐|网易)$", "", title).strip()
+    half = len(title) // 2
+    if half >= 8 and title[:half] in title[half:]:
+        title = title[:half].strip()
     if " - " in title:
         head, tail = title.rsplit(" - ", 1)
         tail = tail.strip()
@@ -218,13 +244,36 @@ def angle_of(title: str, summary: str = "") -> str:
         return "ideas"
     if TOOL_RE.search(text):
         return "tools"
+    if re.search(r"ChatGPT|Claude|Cursor|Gemini|Copilot", text, re.I) and re.search(
+        r"支持|上线|登录|加载|用法|技巧|怎么|Office|办公",
+        text,
+        re.I,
+    ):
+        return "tools"
     return "industry"
 
 
+def cjk_ratio(text: str) -> float:
+    chars = [char for char in text if not char.isspace()]
+    if not chars:
+        return 0.0
+    return sum(1 for char in chars if "\u4e00" <= char <= "\u9fff") / len(chars)
+
+
+def polish_zh(text: str) -> str:
+    polished = text.strip()
+    for pattern, replacement in TITLE_POLISH:
+        polished = pattern.sub(replacement, polished)
+    polished = polished.replace("新型号", "新模型")
+    return polished
+
+
 def looks_ai(item: dict[str, str]) -> bool:
+    if item.get("source") in {"财富号", "东方财富网"}:
+        return False
     if item.get("source") in DEDICATED_SOURCES:
         return True
-    return bool(AI_RE.search(f"{item.get('title', '')} {item.get('summary', '')}"))
+    return bool(AI_RE.search(item.get("title") or ""))
 
 
 def accept_item(item: dict[str, str], now: datetime, max_age: timedelta) -> bool:
@@ -232,7 +281,7 @@ def accept_item(item: dict[str, str], now: datetime, max_age: timedelta) -> bool
     link = item.get("link") or ""
     if len(title) < 8 or not link.startswith("http"):
         return False
-    if SKIP_RE.search(title) or "/podcast/" in link:
+    if SKIP_RE.search(title) or SKIP_RE.search(item.get("summary") or "") or "/podcast/" in link:
         return False
     if not looks_ai(item):
         return False
@@ -242,7 +291,13 @@ def accept_item(item: dict[str, str], now: datetime, max_age: timedelta) -> bool
     return True
 
 
-def cluster_key(title: str) -> str:
+def cluster_key(title: str, summary: str = "") -> str:
+    text = f"{title} {summary}"
+    orgs = sorted({match.group(0).casefold() for match in ORG_RE.finditer(text)})
+    models = sorted({match.group(0).casefold() for match in MODEL_RE.finditer(text)})
+    versions = sorted(set(VERSION_RE.findall(text)))
+    if orgs and (models or versions):
+        return "story:" + "+".join(orgs) + ":" + "+".join(models) + ":" + "+".join(versions)
     folded = re.sub(r"[\s，。、“”\"'：:？?！!|·\-—]", "", title.casefold())
     return folded[:36]
 
@@ -263,6 +318,10 @@ def score_item(item: dict[str, str], now: datetime) -> int:
             score += 2
     if item.get("source") in DEDICATED_SOURCES | {"量子位", "Solidot", "雷锋网"}:
         score += 2
+    if item.get("source") in CHINESE_SOURCES or cjk_ratio(item.get("title") or "") >= 0.35:
+        score += 4
+    if len(summary) >= 12 and not summary.startswith("来源报道："):
+        score += 3
     link = item.get("link") or ""
     if "news.google.com" not in link:
         score += 2
@@ -279,7 +338,7 @@ def prepare_items(
         ranked = dict(item)
         ranked["angle"] = angle_of(item["title"], item.get("summary", ""))
         ranked["score"] = str(score_item(item, now))
-        key = cluster_key(item["title"])
+        key = cluster_key(item["title"], item.get("summary", ""))
         previous = best.get(key)
         if previous is None or int(ranked["score"]) > int(previous["score"]):
             best[key] = ranked
@@ -298,7 +357,7 @@ def select_daily(items: list[dict[str, str]], count: int = DAILY_COUNT) -> list[
     used: set[str] = set()
 
     def take(item: dict[str, str], *, cap: bool) -> bool:
-        key = cluster_key(item["title"])
+        key = cluster_key(item["title"], item.get("summary", ""))
         if key in used:
             return False
         source = item.get("source") or ""
@@ -335,7 +394,7 @@ def clip_summary(text: str, title: str) -> str:
     cleaned = clean_fragment(text)
     if not cleaned or cleaned == title or cleaned.startswith("http"):
         return ""
-    if BOILERPLATE_RE.search(cleaned):
+    if BOILERPLATE_RE.search(cleaned) or cleaned.startswith("#"):
         return ""
     if title and cleaned.startswith(title):
         cleaned = cleaned[len(title) :].strip(" -|:：")
@@ -361,16 +420,18 @@ def localize_item(item: dict[str, str]) -> dict[str, str]:
     title = item.get("title") or ""
     summary = clip_summary(item.get("summary") or "", title)
     try:
-        copied["title"] = _translate(title) or title
+        copied["title"] = polish_zh(split_headline(_translate(title) or title, item.get("source") or "")[0])
     except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
-        copied["title"] = title
+        copied["title"] = polish_zh(title)
     if summary:
         try:
-            copied["summary"] = _translate(summary) or summary
+            copied["summary"] = polish_zh(_translate(summary) or summary)
         except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
-            copied["summary"] = summary
+            copied["summary"] = polish_zh(summary)
     else:
         copied["summary"] = ""
+    if not copied["summary"]:
+        copied["summary"] = f"来源报道：{copied['title']}"
     copied["angle"] = angle_of(copied.get("title") or title, copied.get("summary") or summary)
     copied["angleLabel"] = ANGLE_LABEL.get(copied["angle"], "产业变化")
     copied.pop("score", None)

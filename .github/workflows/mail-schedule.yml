@@ -2,12 +2,15 @@ name: Site schedule
 
 on:
   schedule:
-    # Shanghai is UTC+8. Refresh every tab at 08:00 and 17:00 Shanghai.
-    - cron: "0 0,9 * * *"
-    # GitHub often starts late or drops a tick. Keep checking while an
-    # edition is still open: 08:00 through 24:00 Shanghai (UTC 0–15).
-    # UTC 16–23 is 00:00–08:00 Shanghai. Do not run then.
-    - cron: "7,22,37,52 0-15 * * *"
+    # Shanghai is UTC+8. Aim at 08:00 and 17:00 Shanghai, but do not use
+    # minute 0: GitHub often delays or drops top-of-hour schedules.
+    - cron: "3 0,9 * * *"
+    # Catch-up while an edition is still open: 08:00 through 24:00 Shanghai
+    # (UTC 0–15). UTC 16–23 is 00:00–08:00 Shanghai. Do not run then.
+    - cron: "8,18,28,38,48,58 0-15 * * *"
+    # Extra ticks in the first hours after each slot, on different minutes,
+    # so one dropped GitHub tick does not leave the morning blank.
+    - cron: "13,23,33,43,53 0-2,9-11 * * *"
   workflow_dispatch:
 
 permissions:
