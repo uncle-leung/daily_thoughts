@@ -11,11 +11,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from ai_digest import (  # noqa: E402
     angle_of,
+    cluster_key,
+    localize_item,
     parse_feed,
+    polish_zh,
     prepare_items,
     refresh_brief,
     save_snapshot,
     select_daily,
+    clip_summary,
+    split_headline,
 )
 from ai_pages import ai_board_markup  # noqa: E402
 from site_page import rebuild_site  # noqa: E402
@@ -119,6 +124,12 @@ class AiDigestTest(unittest.TestCase):
         self.assertEqual(len(short), 3)
         self.assertEqual(angle_of("怎样用提示词做每周复盘"), "tools")
         self.assertEqual(angle_of("研究者讨论人工智能对齐还缺哪一块判断"), "ideas")
+        self.assertEqual(angle_of("Meta 将监视 Muse 用户的会话"), "ideas")
+        self.assertEqual(angle_of("OpenAI 要求推理研究先审后做"), "ideas")
+        self.assertEqual(
+            split_headline("OpenAI智能体集体失控#Ope_财富号_东方财富网", "Google 新闻")[0],
+            "OpenAI智能体集体失控",
+        )
 
     def test_page_lists_sourced_items_and_does_not_invent_the_rest(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -226,6 +237,42 @@ class AiDigestTest(unittest.TestCase):
             for item in snapshot["items"]:
                 self.assertTrue(item["link"].startswith("http"))
                 self.assertTrue(item["title"])
+                self.assertTrue(item["summary"])
+
+    def test_same_anthropic_story_is_kept_once_and_awkward_titles_are_polished(self) -> None:
+        verge = "Anthropic 推出新模型，对人工智能研究有争议的限制 Claude Opus 5.6"
+        solidot = "Anthropic 对模型的安全限制引发广泛争议 Claude 5.6 Sonnet 和 Opus"
+        self.assertEqual(cluster_key(verge), cluster_key(solidot))
+        self.assertEqual(polish_zh("当然AI无法制作GTA VI"), "AI 做不出 GTA VI")
+        self.assertEqual(
+            polish_zh("为什么生物学家感觉到人工智能正在前方思考"),
+            "为什么生物学家意识到人工智能变革已经逼近",
+        )
+        empty = localize_item(
+            {
+                "title": "为什么生物学家感觉到人工智能正在前方思考",
+                "summary": "",
+                "source": "MIT Technology Review",
+                "link": "https://example.com/biology",
+                "published": "Mon, 21 Dec 2026 19:26:41 +0000",
+            }
+        )
+        self.assertTrue(empty["summary"])
+        self.assertIn("来源报道", empty["summary"])
+        clipped = clip_summary(
+            "该大模型每秒生成 100 个 token 仅需 2.5 瓦。后面还有一句补充。",
+            "研究人员开发出最节能的大模型",
+        )
+        self.assertIn("2.5", clipped)
+        self.assertNotRegex(clipped, r"\d\.$")
+        conference = {
+            "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
+            "summary": "第九届全球人工智能与机器人大会（GAIR）在深圳前海开幕。这场年度盛会汇聚百余位院士专家。",
+            "source": "雷锋网",
+            "link": "https://example.com/gair",
+            "published": "Tue, 22 Dec 2026 14:01:00 +0800",
+        }
+        self.assertFalse(prepare_items([conference], NOW))
 
 
 if __name__ == "__main__":
