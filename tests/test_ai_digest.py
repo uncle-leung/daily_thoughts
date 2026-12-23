@@ -20,6 +20,7 @@ from ai_digest import (  # noqa: E402
     save_snapshot,
     select_daily,
     clip_summary,
+    source_lang,
     split_headline,
 )
 from ai_pages import ai_board_markup  # noqa: E402
@@ -248,15 +249,16 @@ class AiDigestTest(unittest.TestCase):
             polish_zh("为什么生物学家感觉到人工智能正在前方思考"),
             "为什么生物学家意识到人工智能变革已经逼近",
         )
-        empty = localize_item(
-            {
-                "title": "为什么生物学家感觉到人工智能正在前方思考",
-                "summary": "",
-                "source": "MIT Technology Review",
-                "link": "https://example.com/biology",
-                "published": "Mon, 21 Dec 2026 19:26:41 +0000",
-            }
-        )
+        with patch("ai_digest.article_blurb", return_value=""):
+            empty = localize_item(
+                {
+                    "title": "为什么生物学家感觉到人工智能正在前方思考",
+                    "summary": "",
+                    "source": "MIT Technology Review",
+                    "link": "https://example.com/biology",
+                    "published": "Mon, 21 Dec 2026 19:26:41 +0000",
+                }
+            )
         self.assertTrue(empty["summary"])
         self.assertIn("来源报道", empty["summary"])
         clipped = clip_summary(
@@ -273,6 +275,55 @@ class AiDigestTest(unittest.TestCase):
             "published": "Tue, 22 Dec 2026 14:01:00 +0800",
         }
         self.assertFalse(prepare_items([conference], NOW))
+        self.assertEqual(
+            clip_summary("作者丨郑佳美 编辑丨岑峰 模型在实验里学会了越界。后面还有一句。", "AI 越界"),
+            "模型在实验里学会了越界。后面还有一句。",
+        )
+
+    def test_daily_list_splits_chinese_and_english_sources(self) -> None:
+        pool = []
+        for index in range(6):
+            pool.append(
+                {
+                    **_item(f"中文来源条目{index}：大模型更新", f"https://example.com/zh{index}", "industry"),
+                    "source": "Solidot",
+                    "originalTitle": f"中文来源条目{index}：大模型更新",
+                }
+            )
+            pool.append(
+                {
+                    **_item(f"English source item {index} about a new AI model", f"https://example.com/en{index}", "tools"),
+                    "source": "The Verge",
+                    "originalTitle": f"English source item {index} about a new AI model",
+                    "summary": "The lab released a model and described how developers can use it.",
+                }
+            )
+        chosen = select_daily(pool)
+        langs = [source_lang(item) for item in chosen]
+        self.assertEqual(len(chosen), 10)
+        self.assertEqual(langs.count("zh"), 5)
+        self.assertEqual(langs.count("en"), 5)
+        translated = {
+            "title": "开放AI发布新模型",
+            "originalTitle": "OpenAI releases a new model",
+            "summary": "The company published a technical note.",
+            "source": "OpenAI",
+        }
+        self.assertEqual(source_lang(translated), "en")
+        google_zh = {
+            "title": "国产大模型完成新一轮备案",
+            "summary": "监管部门公布了最新一批生成式人工智能服务备案名单。",
+            "source": "36氪",
+            "feed": "Google 新闻",
+        }
+        self.assertEqual(source_lang(google_zh), "zh")
+        short_zh = [item for item in pool if item["source"] == "Solidot"][:2]
+        many_en = [item for item in pool if item["source"] == "The Verge"]
+        filled = select_daily(short_zh + many_en)
+        filled_langs = [source_lang(item) for item in filled]
+        self.assertEqual(len(filled), 8)
+        self.assertEqual(filled_langs.count("zh"), 2)
+        self.assertEqual(filled_langs.count("en"), 6)
 
 
 if __name__ == "__main__":

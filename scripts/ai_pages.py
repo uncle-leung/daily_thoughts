@@ -50,12 +50,14 @@ def ai_board_markup(today: date, root: Path | None = None) -> str:
         source = html.escape(item.get("source") or "来源")
         link = html.escape(item.get("link") or "", quote=True)
         angle = html.escape(item.get("angleLabel") or "产业变化")
+        lang = html.escape(item.get("langLabel") or "")
+        meta = f"{angle} · {source}" + (f" · {lang}" if lang else "")
         summary_html = f'<span class="ai-summary">{summary}</span>' if summary else ""
         cards.append(
             "<li>"
             f'<a href="{link}" target="_blank" rel="noopener noreferrer">'
             f'<span class="ai-no">{NUMERALS[number - 1]}</span>'
-            f'<span class="ai-meta">{angle} · {source}</span>'
+            f'<span class="ai-meta">{meta}</span>'
             f"<strong>{title}</strong>"
             f"{summary_html}"
             '<span class="ai-open">打开来源</span>'
