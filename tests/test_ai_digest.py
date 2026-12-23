@@ -19,6 +19,7 @@ from ai_digest import (  # noqa: E402
     refresh_brief,
     save_snapshot,
     select_daily,
+    clip_summary,
     split_headline,
 )
 from ai_pages import ai_board_markup  # noqa: E402
@@ -258,6 +259,20 @@ class AiDigestTest(unittest.TestCase):
         )
         self.assertTrue(empty["summary"])
         self.assertIn("来源报道", empty["summary"])
+        clipped = clip_summary(
+            "该大模型每秒生成 100 个 token 仅需 2.5 瓦。后面还有一句补充。",
+            "研究人员开发出最节能的大模型",
+        )
+        self.assertIn("2.5", clipped)
+        self.assertNotRegex(clipped, r"\d\.$")
+        conference = {
+            "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
+            "summary": "第九届全球人工智能与机器人大会（GAIR）在深圳前海开幕。这场年度盛会汇聚百余位院士专家。",
+            "source": "雷锋网",
+            "link": "https://example.com/gair",
+            "published": "Tue, 22 Dec 2026 14:01:00 +0800",
+        }
+        self.assertFalse(prepare_items([conference], NOW))
 
 
 if __name__ == "__main__":

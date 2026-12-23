@@ -83,6 +83,8 @@ BOILERPLATE_RE = re.compile(
     r"每周通讯|点击 Activate",
     re.I,
 )
+CONFERENCE_RE = re.compile(r"GAIR|丨GAIR|大会开幕|年度盛会|联合主办", re.I)
+EVENT_BLURB_RE = re.compile(r"开幕|盛会|汇聚百余位|联合主办|年度盛会", re.I)
 SOURCE_CAP = 3
 ANGLE_LABEL = {
     "industry": "产业变化",
@@ -283,6 +285,9 @@ def accept_item(item: dict[str, str], now: datetime, max_age: timedelta) -> bool
         return False
     if SKIP_RE.search(title) or SKIP_RE.search(item.get("summary") or "") or "/podcast/" in link:
         return False
+    summary = item.get("summary") or ""
+    if CONFERENCE_RE.search(title) and EVENT_BLURB_RE.search(summary) and not _summary_has_point(title, summary):
+        return False
     if not looks_ai(item):
         return False
     published = _published_at(item.get("published", ""))
@@ -390,6 +395,33 @@ def select_daily(items: list[dict[str, str]], count: int = DAILY_COUNT) -> list[
     return chosen[:count]
 
 
+def _summary_has_point(title: str, summary: str) -> bool:
+    point = title.split("：", 1)[-1] if "：" in title else title
+    point = re.sub(r"[丨|].*$", "", point)
+    keys = [part for part in re.split(r"[，。、“”\s]+", point) if len(part) >= 2]
+    return any(key in summary for key in keys[:4])
+
+
+def _split_sentences(text: str) -> list[str]:
+    parts: list[str] = []
+    buf: list[str] = []
+    chars = list(text)
+    for index, char in enumerate(chars):
+        buf.append(char)
+        nxt = chars[index + 1] if index + 1 < len(chars) else ""
+        prev = chars[index - 1] if index else ""
+        decimal = char == "." and prev.isdigit() and nxt.isdigit()
+        if char in "。！？!?" or (char == "." and not decimal):
+            piece = "".join(buf).strip()
+            if piece:
+                parts.append(piece)
+            buf = []
+    tail = "".join(buf).strip()
+    if tail:
+        parts.append(tail)
+    return parts
+
+
 def clip_summary(text: str, title: str) -> str:
     cleaned = clean_fragment(text)
     if not cleaned or cleaned == title or cleaned.startswith("http"):
@@ -400,10 +432,14 @@ def clip_summary(text: str, title: str) -> str:
         cleaned = cleaned[len(title) :].strip(" -|:：")
     if len(cleaned) < 12:
         return ""
-    parts = [part.strip() for part in re.split(r"(?<=[。！？.!?])", cleaned) if part.strip()]
+    parts = _split_sentences(cleaned)
     clipped = "".join(parts[:2]) if parts else cleaned
     if len(clipped) > 160:
-        clipped = clipped[:157].rstrip() + "…"
+        clipped = clipped[:157].rstrip()
+        clipped = re.sub(r"\d+\.$", "", clipped).rstrip(" ，,;；") + "…"
+    clipped = re.sub(r"\d+\.$", "", clipped).rstrip()
+    if clipped and clipped[-1] not in "。！？…":
+        clipped += "。"
     return clipped
 
 

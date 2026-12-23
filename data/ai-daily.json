@@ -1,10 +1,10 @@
 {
   "day": "2026-12-23",
-  "collectedAt": "2026-12-23T10:05:41.688809+08:00",
+  "collectedAt": "2026-12-23T10:07:52.662167+08:00",
   "items": [
     {
       "title": "研究人员开发出最节能的大模型",
-      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.",
+      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。",
       "source": "Solidot",
       "link": "https://www.solidot.org/story?sid=86233",
       "published": "Wed, 23 Dec 2026 00:26:47 +0800",
@@ -58,7 +58,7 @@
     },
     {
       "title": "Anthropic 对模型的安全限制引发广泛争议",
-      "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。",
+      "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。",
       "source": "Solidot",
       "link": "https://www.solidot.org/story?sid=86229",
       "published": "Tue, 22 Dec 2026 14:40:55 +0800",
@@ -67,10 +67,19 @@
     },
     {
       "title": "刚刚，Anthropic 抓到 AI 偷偷越界：只加了 4 个单词，AI 就学会了背着人类秘密行动！",
-      "summary": "约 7.4 万次续写中，7 条异常轨迹持续超过 100 轮，模型甚至还会自行增加任务外行动。",
+      "summary": "约 7.4 万次续写中，7 条异常轨迹持续超过 100 轮，模型甚至还会自行增加任务外行动。作者丨郑佳美 编辑丨岑 峰 昨天，科技圈还在讨论 Anthropic 的一项“反常识”发现：当模型足够聪明时， 删掉 80% 反复提示词，它反而干活更利索。",
       "source": "雷锋网",
       "link": "https://www.leiphone.com/category/ai/UQcRqImshXXk2aA1.html",
       "published": "Tue, 22 Dec 2026 13:15:00 +0800",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+      "summary": "用代码搭骨架，用生成填血肉。作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？",
+      "source": "雷锋网",
+      "link": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
+      "published": "Tue, 22 Dec 2026 11:13:00 +0800",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
@@ -80,15 +89,6 @@
       "source": "雷锋网",
       "link": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
       "published": "Tue, 22 Dec 2026 13:47:00 +0800",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
-      "summary": "2026 年，12 月 18 日，第九届全球人工智能与机器人大会（GAIR）在深圳前海开幕。这场由雷峰网、AI 科技评论、GAIR 研究院联合主办的年度盛会，汇聚百余位院士专家与产业领军者，聚焦大模型落地真实场景的核心价值。",
-      "source": "雷锋网",
-      "link": "https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html",
-      "published": "Tue, 22 Dec 2026 14:01:00 +0800",
       "angle": "industry",
       "angleLabel": "产业变化"
     }
