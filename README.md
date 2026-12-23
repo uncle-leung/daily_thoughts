@@ -81,6 +81,6 @@ GitHub Free 只给公开仓库提供 Pages。仓库改为公开后，在 **Setti
 
 GitHub 热门项目直接抓取 trending 页面，不走模型。每条排名用仓库简介和 README 整理成两三句中文说明。
 
-人工智能一栏不走模型，也不需要新的密钥。定时任务从公开 RSS / Atom 取当天条目：Google 新闻中文检索、量子位、IT之家、雷锋网、Solidot、OpenAI、Hugging Face、Google AI、MIT Technology Review、The Verge。优先保留中文来源。英文标题和摘要用已有的公开翻译接口转成中文，并修正明显不通的译法。同一件事的中英文报道只留一条。每条都带一句摘要。取不到十条时，有几条列几条，不补编造的内容。
+人工智能一栏不走模型，也不需要新的密钥。定时任务从公开 RSS / Atom 取当天条目：Google 新闻中文检索、量子位、IT之家、雷锋网、Solidot、OpenAI、Hugging Face、Google AI、MIT Technology Review、The Verge。每天十条按来源语言各取一半：五条中文来源、五条英文来源。语言按原文判断，不按翻译后的标题判断。某一边不够五条时，用另一边的真实条目补上，不编造。英文标题和摘要用已有的公开翻译接口转成中文，并修正明显不通的译法。同一件事的中英文报道只留一条。每条都带一句摘要。取不到十条时，有几条列几条，不补编造的内容。
 
 页面更新只走这一套 GitHub Actions。不要再并行开一套会改同一页的 Cursor Automation。

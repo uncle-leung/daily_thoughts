@@ -48,9 +48,9 @@ SKIP_RE = re.compile(
     re.I,
 )
 TOOL_RE = re.compile(
-    r"用法|提示词|提示和|prompts?|教程|怎么用|如何用|插件|"
+    r"用法|提示词|提示和|从提示到|prompts?|教程|怎么用|如何用|插件|"
     r"工作流|技巧|tips?|Notebook|怎么写|如何写|办公助手|实用技巧|"
-    r"自动登录|加载项|浏览器扩展|输密码|聊天记录",
+    r"自动登录|加载项|浏览器扩展|输密码|聊天记录|智能体控制",
     re.I,
 )
 IDEA_RE = re.compile(
@@ -76,8 +76,27 @@ TITLE_POLISH = (
     (re.compile(r"感觉到人工智能正在前方思考"), "意识到人工智能变革已经逼近"),
     (re.compile(r"声称已经解决了另一个享有盛誉的数学千年奖问题"), "称又解决了一道数学千禧年大奖难题"),
     (re.compile(r"推出新模型，对人工智能研究有争议的限制"), "发布新模型，并对 AI 研究加上有争议的限制"),
+    (re.compile(r"存在主义问题"), "根本问题"),
+    (re.compile(r"最有用的提示和提示"), "最有用的实用技巧"),
+    (re.compile(r"代理控制"), "智能体控制"),
+    (re.compile(r"评估一致性"), "评估对齐"),
+    (re.compile(r"安全案例"), "安全论证"),
 )
 CHINESE_SOURCES = {"量子位", "IT之家", "雷锋网", "Solidot", "Google 新闻"}
+ENGLISH_SOURCES = {
+    "OpenAI",
+    "Hugging Face",
+    "Google AI",
+    "MIT Technology Review",
+    "The Verge",
+}
+LANG_LABEL = {"zh": "中文来源", "en": "英文来源"}
+# U+4E28 is the byline separator 丨, which also sits inside the CJK range.
+_BYLINE_NAME = (
+    r"[\u4e00-\u4e27\u4e29-\u9fff]{1,4}"
+    r"(?:\s[\u4e00-\u4e27\u4e29-\u9fff](?![\u4e00-\u9fff]))?"
+)
+BYLINE_RE = re.compile(rf"(?:作者|编辑)\s*[丨|：:]\s*{_BYLINE_NAME}")
 BOILERPLATE_RE = re.compile(
     r"newsletter|收件箱|在此处注册|sign up|subscribe|最初出现在我们|"
     r"每周通讯|点击 Activate",
@@ -209,6 +228,7 @@ def parse_feed(xml_bytes: bytes, default_source: str) -> list[dict[str, str]]:
                 "title": title,
                 "summary": summary,
                 "source": source,
+                "feed": default_source,
                 "link": _item_link(item),
                 "published": (item.findtext("pubDate") or item.findtext("updated") or "").strip(),
             }
@@ -233,6 +253,7 @@ def parse_feed(xml_bytes: bytes, default_source: str) -> list[dict[str, str]]:
                 "title": title,
                 "summary": summary,
                 "source": source,
+                "feed": default_source,
                 "link": _item_link(item),
                 "published": published,
             }
@@ -323,8 +344,6 @@ def score_item(item: dict[str, str], now: datetime) -> int:
             score += 2
     if item.get("source") in DEDICATED_SOURCES | {"量子位", "Solidot", "雷锋网"}:
         score += 2
-    if item.get("source") in CHINESE_SOURCES or cjk_ratio(item.get("title") or "") >= 0.35:
-        score += 4
     if len(summary) >= 12 and not summary.startswith("来源报道："):
         score += 3
     link = item.get("link") or ""
@@ -342,6 +361,8 @@ def prepare_items(
             continue
         ranked = dict(item)
         ranked["angle"] = angle_of(item["title"], item.get("summary", ""))
+        ranked["lang"] = source_lang(item)
+        ranked["langLabel"] = LANG_LABEL[ranked["lang"]]
         ranked["score"] = str(score_item(item, now))
         key = cluster_key(item["title"], item.get("summary", ""))
         previous = best.get(key)
@@ -356,7 +377,24 @@ def _source_count(chosen: list[dict[str, str]], source: str) -> int:
     return sum(1 for row in chosen if (row.get("source") or "") == source)
 
 
-def select_daily(items: list[dict[str, str]], count: int = DAILY_COUNT) -> list[dict[str, str]]:
+def source_lang(item: dict[str, str]) -> str:
+    """Classify by the original source or article language, not the translated title."""
+    source = item.get("source") or ""
+    feed = item.get("feed") or ""
+    if source in ENGLISH_SOURCES or feed in ENGLISH_SOURCES:
+        return "en"
+    if source in CHINESE_SOURCES or feed in CHINESE_SOURCES:
+        return "zh"
+    original = (
+        f"{item.get('originalTitle') or item.get('title') or ''} "
+        f"{item.get('originalSummary') or item.get('summary') or ''}"
+    )
+    if cjk_ratio(original) >= 0.35:
+        return "zh"
+    return "en"
+
+
+def _select_pool(items: list[dict[str, str]], count: int) -> list[dict[str, str]]:
     """Pick up to `count` real items, covering the three angles when they exist."""
     chosen: list[dict[str, str]] = []
     used: set[str] = set()
@@ -375,13 +413,18 @@ def select_daily(items: list[dict[str, str]], count: int = DAILY_COUNT) -> list[
     by_angle: dict[str, list[dict[str, str]]] = {key: [] for key, _quota in ANGLE_QUOTA}
     for item in items:
         by_angle.setdefault(item.get("angle") or "industry", []).append(item)
-    for angle, quota in ANGLE_QUOTA:
+    quotas = ANGLE_QUOTA if count >= DAILY_COUNT else (("industry", 2), ("tools", 2), ("ideas", 1))
+    for angle, quota in quotas:
         taken = 0
         for item in by_angle.get(angle, []):
+            if len(chosen) >= count:
+                break
             if take(item, cap=False):
                 taken += 1
             if taken >= quota:
                 break
+        if len(chosen) >= count:
+            break
     if len(chosen) < count:
         for item in items:
             take(item, cap=True)
@@ -392,6 +435,46 @@ def select_daily(items: list[dict[str, str]], count: int = DAILY_COUNT) -> list[
             take(item, cap=False)
             if len(chosen) >= count:
                 break
+    return chosen[:count]
+
+
+def select_daily(items: list[dict[str, str]], count: int = DAILY_COUNT) -> list[dict[str, str]]:
+    """Take half Chinese-source items and half English-source items when both exist."""
+    for item in items:
+        if not item.get("lang"):
+            item["lang"] = source_lang(item)
+            item["langLabel"] = LANG_LABEL[item["lang"]]
+    half = count // 2
+    chinese = [item for item in items if item.get("lang") == "zh"]
+    english = [item for item in items if item.get("lang") == "en"]
+    zh_n = min(half, len(chinese))
+    en_n = min(half, len(english))
+    if zh_n < half:
+        en_n = min(len(english), count - zh_n)
+    if en_n < half:
+        zh_n = min(len(chinese), count - en_n)
+    chosen = _select_pool(chinese, zh_n) + _select_pool(english, en_n)
+    if len(chosen) < count:
+        used = {cluster_key(item["title"], item.get("summary", "")) for item in chosen}
+
+        def fill(pool: list[dict[str, str]]) -> None:
+            for item in pool:
+                key = cluster_key(item["title"], item.get("summary", ""))
+                if key in used:
+                    continue
+                chosen.append(item)
+                used.add(key)
+                if len(chosen) >= count:
+                    return
+
+        zh_have = sum(1 for item in chosen if item.get("lang") == "zh")
+        en_have = sum(1 for item in chosen if item.get("lang") == "en")
+        if zh_have < half:
+            fill(chinese)
+        if len(chosen) < count and en_have < half:
+            fill(english)
+        if len(chosen) < count:
+            fill(items)
     return chosen[:count]
 
 
@@ -422,8 +505,9 @@ def _split_sentences(text: str) -> list[str]:
     return parts
 
 
-def clip_summary(text: str, title: str) -> str:
-    cleaned = clean_fragment(text)
+def clip_summary(text: str, title: str, limit: int = 160) -> str:
+    cleaned = BYLINE_RE.sub(" ", text or "")
+    cleaned = clean_fragment(cleaned)
     if not cleaned or cleaned == title or cleaned.startswith("http"):
         return ""
     if BOILERPLATE_RE.search(cleaned) or cleaned.startswith("#"):
@@ -434,41 +518,123 @@ def clip_summary(text: str, title: str) -> str:
         return ""
     parts = _split_sentences(cleaned)
     clipped = "".join(parts[:2]) if parts else cleaned
-    if len(clipped) > 160:
-        clipped = clipped[:157].rstrip()
+    if len(clipped) > limit:
+        cut = clipped[:limit]
+        boundary = max(cut.rfind(mark) for mark in "。！？；，, ")
+        if boundary >= int(limit * 0.55):
+            clipped = cut[: boundary + 1].rstrip()
+        else:
+            clipped = cut.rstrip()
         clipped = re.sub(r"\d+\.$", "", clipped).rstrip(" ，,;；") + "…"
     clipped = re.sub(r"\d+\.$", "", clipped).rstrip()
-    if clipped and clipped[-1] not in "。！？…":
+    if clipped and clipped[-1] not in "。！？….!?":
         clipped += "。"
     return clipped
+
+
+_TRANSLATE_PAUSED = False
+
+
+def _clients5_translate(text: str) -> str:
+    url = "https://clients5.google.com/translate_a/t?" + urllib.parse.urlencode(
+        {"client": "dict-chrome-ex", "sl": "auto", "tl": "zh-CN", "q": text}
+    )
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        payload = json.loads(response.read().decode("utf-8", errors="replace"))
+    if isinstance(payload, list) and payload:
+        first = payload[0]
+        if isinstance(first, list) and first and isinstance(first[0], str):
+            return first[0].strip()
+        if isinstance(first, str):
+            return first.strip()
+    return ""
 
 
 def _translate(text: str) -> str:
     from github_trending_digest import translate_to_zh
 
+    global _TRANSLATE_PAUSED
     prepared = re.sub(r"\btips and prompts\b", "practical tips", text, flags=re.I)
     prepared = re.sub(r"\bprompts\b", "prompt examples", prepared, flags=re.I)
-    return translate_to_zh(prepared)
+    if cjk_ratio(prepared) >= 0.35:
+        return prepared
+    if not _TRANSLATE_PAUSED:
+        try:
+            translated = translate_to_zh(prepared)
+            if translated and cjk_ratio(translated) >= 0.2:
+                return translated
+        except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
+            _TRANSLATE_PAUSED = True
+    try:
+        translated = _clients5_translate(prepared)
+    except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
+        translated = ""
+    return translated or prepared
+
+
+def article_blurb(url: str) -> str:
+    if not url.startswith("http") or "example.com" in url:
+        return ""
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            body = response.read(240000).decode("utf-8", errors="replace")
+    except OSError:
+        return ""
+    for pattern in (
+        r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:description["\']',
+        r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)',
+    ):
+        match = re.search(pattern, body, re.I)
+        if match:
+            text = clean_fragment(html.unescape(match.group(1)))
+            if len(text) >= 80 and not re.search(r"blog post by|huggingface", text, re.I):
+                return text
+    nav = re.compile(
+        r"search models|huggingchat|log in|sign up|ctrl k|datasets spaces|"
+        r"blog posts|daily papers|github solutions",
+        re.I,
+    )
+    for raw in re.findall(r"<p[^>]*>(.*?)</p>", body, flags=re.I | re.S):
+        text = clean_fragment(raw)
+        if text.lower().startswith("tl;dr"):
+            text = text.split(" ", 1)[-1].strip()
+        if len(text) >= 60 and not nav.search(text):
+            return text
+    return ""
 
 
 def localize_item(item: dict[str, str]) -> dict[str, str]:
     copied = dict(item)
     title = item.get("title") or ""
-    summary = clip_summary(item.get("summary") or "", title)
+    copied["originalTitle"] = item.get("originalTitle") or title
+    copied["originalSummary"] = item.get("originalSummary") or item.get("summary") or ""
+    copied["lang"] = item.get("lang") or source_lang(copied)
+    copied["langLabel"] = LANG_LABEL.get(copied["lang"], "英文来源")
+    summary = clip_summary(item.get("summary") or "", title, limit=420)
+    english = copied["lang"] == "en"
+    if english or not summary or summary.endswith("...") or summary.endswith("…"):
+        blurb = clip_summary(article_blurb(item.get("link") or ""), title, limit=420)
+        if blurb:
+            summary = blurb
     try:
         copied["title"] = polish_zh(split_headline(_translate(title) or title, item.get("source") or "")[0])
     except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
         copied["title"] = polish_zh(title)
     if summary:
         try:
-            copied["summary"] = polish_zh(_translate(summary) or summary)
+            translated = polish_zh(_translate(summary) or summary)
         except (OSError, RuntimeError, ValueError, json.JSONDecodeError):
-            copied["summary"] = polish_zh(summary)
+            translated = polish_zh(summary)
+        translated = re.sub(r"\s+", " ", BYLINE_RE.sub(" ", translated)).strip()
+        copied["summary"] = clip_summary(translated, copied["title"]) or translated
     else:
         copied["summary"] = ""
     if not copied["summary"]:
         copied["summary"] = f"来源报道：{copied['title']}"
-    copied["angle"] = angle_of(copied.get("title") or title, copied.get("summary") or summary)
+    copied["angle"] = angle_of(copied["title"], copied["summary"])
     copied["angleLabel"] = ANGLE_LABEL.get(copied["angle"], "产业变化")
     copied.pop("score", None)
     return copied
@@ -545,6 +711,8 @@ def load_snapshot(root: Path | None = None) -> dict:
                 "published": str(row.get("published") or "").strip(),
                 "angle": str(row.get("angle") or "industry"),
                 "angleLabel": str(row.get("angleLabel") or ANGLE_LABEL.get(str(row.get("angle") or ""), "产业变化")),
+                "lang": str(row.get("lang") or ""),
+                "langLabel": str(row.get("langLabel") or LANG_LABEL.get(str(row.get("lang") or ""), "")),
             }
         )
     return {
@@ -574,6 +742,11 @@ def collect_snapshot(now: datetime | None = None, fetcher=fetch_feed) -> dict:
     prepared = load_feeds(current, fetcher=fetcher)
     localized = [localize_item(item) for item in select_daily(prepared, count=16)]
     items = select_daily(localized)
+    for item in items:
+        item.pop("originalTitle", None)
+        item.pop("originalSummary", None)
+        item.pop("feed", None)
+        item.pop("score", None)
     return {
         "day": current.date().isoformat(),
         "collectedAt": current.isoformat(),
