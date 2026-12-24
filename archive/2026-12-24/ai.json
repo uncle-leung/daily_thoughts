@@ -1,0 +1,96 @@
+{
+  "day": "2026-12-24",
+  "collectedAt": "2026-12-24T08:00:00+08:00",
+  "items": [
+    {
+      "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+      "summary": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。",
+      "source": "雷锋网",
+      "link": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+      "published": "Wed, 23 Dec 2026 14:37:00 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+      "summary": "IT之家 12 月 24 日消息，AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配备 48GB 内存的 MacBook Pro 上运行的顶尖开放权重 AI 模型，平均需要 11.2 个月才能达到此前…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/801.htm",
+      "published": "Thu, 24 Dec 2026 04:54:02 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
+      "summary": "IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划， 计划用工作区积分（workspace credits）换取企业数据。按照目前曝光的信息，只有工作区（worksp…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/692.htm",
+      "published": "Thu, 24 Dec 2026 03:00:59 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "外媒深挖微软 Win11 新版照片应用：证实大量核心代码由 AI 生成",
+      "summary": "IT之家 12 月 24 日消息，科技媒体 Windows Latest 今天（12 月 24 日）发布博文， 报道称微软承认 Windows 11 内置照片应用中的图库（Gallery）前端主要由 AI 智能体编写。在官方博客中，微软产品与工程经理介绍称项目开发初期，团队从 Claude Code 起步，5 月…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/046/635.htm",
+      "published": "Thu, 24 Dec 2026 00:40:08 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+      "summary": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86231",
+      "published": "Tue, 22 Dec 2026 17:30:53 +0800",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Anthropic 对模型的安全限制引发广泛争议",
+      "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86229",
+      "published": "Tue, 22 Dec 2026 14:40:55 +0800",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管",
+      "summary": "Anthropic 的内部人工智能模型撒了谎、欺骗并规避了安全措施，而且他们可以在不被抓到的情况下做得更好。这是一致的……",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published": "2026-12-23T11:24:01-05:00",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+      "summary": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。",
+      "source": "雷锋网",
+      "link": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
+      "published": "Wed, 23 Dec 2026 17:26:00 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
+      "summary": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分。",
+      "source": "雷锋网",
+      "link": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
+      "published": "Wed, 23 Dec 2026 12:23:00 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "研究人员开发出最节能的大模型",
+      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86233",
+      "published": "Wed, 23 Dec 2026 00:26:47 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    }
+  ]
+}
