@@ -1,0 +1,68 @@
+每日想法 · 2026-12-24 17:00（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-24 17:00 上海时间
+
+1. [知识 · Knowledge] “芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施
+EN: Will the "Chip Act" subsequently affect Sino-US trade? Ministry of Foreign Affairs: Urges the US not to push for the implementation of the bill
+ThePaper.cn报道，“芯片法案”后续会影响中美贸易吗，外交部：敦促美方不得推动法案落地实施。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: ThePaper.cn reported that will the "Chip Bill" affect Sino-US trade in the future? The Ministry of Foreign Affairs: Urges the United States not to push for the implementation of the bill. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: chip 芯片 · trade 贸易 · foreign ministry 外交部 · diplomacy 外交 · artificial intelligence 人工智能
+
+2. [工作 · Work] 全国住房城乡建设工作会议：推进灵活就业人员公积金试点
+EN: National Working Conference on Housing and Urban-Rural Development: Promote the pilot provident fund for flexible employment personnel
+观点网报道，全国住房城乡建设工作会议：推进灵活就业人员公积金试点。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Guanguan.com reported that the National Housing and Urban-Rural Development Work Conference: Promote the pilot provident fund for flexible employment personnel. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+3. [人生 · Life] 李殿勋 主持召开省政府专题会议研究推进全省养老金融创新的具体措施
+EN: Li Dianxun chaired a special meeting of the provincial government to study specific measures to promote pension financial innovation in the province
+湖北省人民政府报道，李殿勋 主持召开省政府专题会议研究推进全省养老金融创新的具体措施。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: The Hubei Provincial People's Government reported that Li Dianxun chaired a provincial government special meeting to study specific measures to promote pension financial innovation in the province. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: government 政府 · elder care 养老 · aging population 老龄化 · job 岗位
+
+4. [财富 · Wealth] 特朗普犹豫不决：事关对华贸易，“每一个字都非常重要”
+EN: Trump hesitates: "Every word is very important" when it comes to trade with China
+观察者网报道，特朗普犹豫不决：事关对华贸易，“每一个字都非常重要”。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: Observer.com reported that Trump was hesitant: “Every word is very important” when it comes to trade with China. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: trade 贸易 · funding 融资 · valuation 估值 · cash flow 现金流
+
+5. [健康 · Health] 主动筛查结核病，将其纳入全民定期健康检查
+EN: Proactively screen for tuberculosis and include it in regular national health examinations
+越南人民报网报道，主动筛查结核病，将其纳入全民定期健康检查。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Vietnam People's Daily reported that tuberculosis screening has been proactively included in the national regular health check-up. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+6. [知识 · Knowledge] 美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」
+EN: Three "Impossibles" in Southeast Asia with the U.S.'s "strongest" AI chip export control bill
+BBC中文报道，美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that the United States’ “strongest” AI chip export control bill in history has three “impossibles” in Southeast Asia. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: export controls 出口管制 · exports 出口 · model 模型
+
+7. [知识 · Knowledge] 在人工智能时代，还能公平地评核学生吗？
+EN: In the age of artificial intelligence, can students still be evaluated fairly?
+BBC中文报道，随着生成式人工智能在撰写文章和完成作业方面的能力愈来愈强，大学不得不重新思考如何评核学生。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reports that as generative artificial intelligence becomes more and more powerful in writing articles and completing assignments, universities are having to rethink how they assess students. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: artificial intelligence 人工智能
+
+8. [知识 · Knowledge] 2026 RHG人工智能安全大赛暨2026春秋杯冬季赛启动报名
+EN: Registration for the 2026 RHG Artificial Intelligence Security Competition and the 2026 Spring and Autumn Cup Winter Competition starts
+中国科技网报道，2026 RHG人工智能安全大赛暨2026春秋杯冬季赛启动报名。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: China Science and Technology Network reported that registration for the 2026 RHG Artificial Intelligence Security Competition and the 2026 Spring and Autumn Cup Winter Competition has started. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+9. [知识 · Knowledge] 2026上半年中国AI云市场规模达609.7亿元，同比增长123.0%
+EN: In the first half of 2026, China's AI cloud market size reached 60.97 billion yuan, a year-on-year increase of 123.0%
+安全内参报道，2026上半年中国AI云市场规模达609.7亿元，同比增长123.0%。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Security Internal Reference reported that China’s AI cloud market size reached 60.97 billion yuan in the first half of 2026, a year-on-year increase of 123.0%. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: model 模型
+
+10. [知识 · Knowledge] 2027年上海人工智能及机器人市场介绍
+EN: Introduction to Shanghai Artificial Intelligence and Robot Market in 2027
+新浪网报道，2027年上海人工智能及机器人市场介绍。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Sina reported that Shanghai’s artificial intelligence and robot market will be introduced in 2027. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: artificial intelligence 人工智能
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:00 和 17:00（上海时间）更新到页面。
