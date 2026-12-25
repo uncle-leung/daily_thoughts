@@ -1,16 +1,7 @@
 {
   "day": "2026-12-25",
-  "collectedAt": "2026-12-25T08:00:00+08:00",
+  "collectedAt": "2026-12-25T17:00:00+08:00",
   "items": [
-    {
-      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
-      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86246",
-      "published": "Thu, 24 Dec 2026 17:38:18 +0800",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
     {
       "title": "Anthropic 新模型拒绝回答数学问题",
       "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫…",
@@ -21,20 +12,29 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
-      "summary": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。IT之家援引推文内容介绍，新版为了更快、更高质…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/305.htm",
-      "published": "Fri, 25 Dec 2026 02:12:54 GMT",
+      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
+      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86246",
+      "published": "Thu, 24 Dec 2026 17:38:18 +0800",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
-      "summary": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却…",
+      "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
+      "summary": "IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些战略调整，以聚焦长期发展、优化资源配置； 关于“Plaud 已全面退出中国市场”…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/376.htm",
-      "published": "Fri, 25 Dec 2026 03:40:04 GMT",
+      "link": "https://www.ithome.com/1/047/633.htm",
+      "published": "Fri, 25 Dec 2026 09:43:53 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+      "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。小鹏集团副总裁于涛（微博昵称 @托马斯电火车…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/551.htm",
+      "published": "Fri, 25 Dec 2026 07:59:07 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -48,49 +48,49 @@
       "angleLabel": "工具用法"
     },
     {
-      "title": "Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
-      "summary": "来源报道：Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
-      "source": "cnBeta.COM",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yS2I4aHAzRXNkcUY0clUzLW16Mm5telpNMXZIaUhKTk9rYWRuekhNN3pmbWlIZWltY09IRk5LREdDaUxiWlR6aHNkUk95VnJwWEQ5c3Rxb1RzS2NTTHRCYw?oc=5",
-      "published": "Thu, 24 Dec 2026 06:05:00 GMT",
+      "title": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施",
+      "summary": "来源报道：ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IMjZiUE14amhNd3BReTY2NmpmSnNMWE1JYVM1aWVHSDVyQURIMWxCN3B5NGp4QVhFd2JMUm9wS2wzR3FPLUhrZ0ZqcGoxTjBNOTRfVA?oc=5",
+      "published": "Fri, 25 Dec 2026 06:08:01 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
     {
-      "title": "Claude Code现在得这么用！创造者Boris亲授最新工作流",
-      "summary": "来源报道：Claude Code现在得这么用！创造者Boris亲授最新工作流",
-      "source": "搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80TzIyWGpWQmZfdlZjZVNBVm5rNzBWSjJBTnRIZVR1ZlBzaWkwb2c5Z2o1NFRlSzFiN2pEb1hxazUzVlAyMWZfU190WnhRUWN4UG1VMUF2NjVpWHgxWkF5Q1EzeWtGeFk?oc=5",
-      "published": "Thu, 24 Dec 2026 09:29:46 GMT",
+      "title": "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界",
+      "summary": "来源报道：ChatGPT排名无秘密提示词三大平台文档口径一致- 业界",
+      "source": "亿邦动力网",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoeDMxVHFXbDFMV3kxMFNxd19oZ2ttNjZmTlcxY1ZUbjJGTVhvRlFJdUhlUmZGWVh5UXYtdTBBNmg3QVNZd1lPQ3lnQjhFenFTRFFFRDdB?oc=5",
+      "published": "Fri, 25 Dec 2026 07:16:00 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
     {
-      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
-      "summary": "IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/302.htm",
-      "published": "Fri, 25 Dec 2026 02:07:01 GMT",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "summary": "模型、MCP、Agent三大网关合一。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519436.html",
+      "published": "Fri, 25 Dec 2026 06:04:38 +0000",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
-      "summary": "IT之家 12 月 25 日消息，当地时间 23 日，据美媒 Semafor 报道，一批支持开源 AI 的研究人员、企业和非营利组织 尝试在华盛顿组建联盟，为即将到来的 AI 政策博弈做准备 。他们预计，围绕 AI 监管的政治较量可能持续相当长时间。",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/275.htm",
-      "published": "Fri, 25 Dec 2026 01:20:04 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
-    },
-    {
-      "title": "Claude真把职场宫斗学会了 A社和独立安全评估机构METR先后发布报告，曝光了A社内部AI的一系列越权操作和监管漏洞：偷偷外包、糊弄KPI、冒名顶替层出不穷。",
-      "summary": "#Claude #Anthropic #AI安全 #人工智能 #METR 搜狐网。",
+      "title": "机构斥资1亿美元“卧底调查”：AI已学会伪装！，发现被监控时藏起真实意图，智能体集群每日交流数百万次，研究员已无法完全理解，人类面临棘手问题：如何验证AI安全？（记者：吕倩 编辑：许欣然）",
+      "summary": "来源报道：机构斥资1亿美元“卧底调查”：AI已学会伪装！，发现被监控时藏起真实意图，智能体集群每日交流数百万次，研究员已无法完全理解，人类面临棘手问题：如何验证AI安全？（记者：吕倩 编辑：许欣然）",
       "source": "搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDh4M0JRUTJUNUFDUU16dWFpZndmR3NfYTlSeGNld1JmWTFtM2R0NldyN0t6cVNQODhsVkxTOGR6QUo3Z2NUNDhZeXJnNFUxdFlIbFZGZjEtT3k3MWRnaUVQc3ZyS2dEb2Vobko3bFVsdGJFQkwxTS1KOVRNbk5EUUxhWTVrU0dRU0VFQQ?oc=5",
-      "published": "Fri, 25 Dec 2026 03:38:46 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUtOSkZzSllzM0d4a2x2cWJWY3FmUUNXV2UxSmRwcl9QMVdWMFlHSUhKX1pYOGdjRmx3N1g3NHlYXy1fcDhOcXk4VmRiMWtobDloTlV0MU81TkxlMEhVdVBVUEQ0N2ljejdfU2NSWXJGMVg2OXozcWE1MTlGS3pILV9VMXNta21Z?oc=5",
+      "published": "Thu, 24 Dec 2026 09:11:06 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
+    },
+    {
+      "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+      "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/681.htm",
+      "published": "Fri, 25 Dec 2026 11:13:48 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
     }
   ]
 }
