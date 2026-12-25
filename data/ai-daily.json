@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-24",
-  "collectedAt": "2026-12-24T17:00:00+08:00",
+  "day": "2026-12-25",
+  "collectedAt": "2026-12-25T08:00:00+08:00",
   "items": [
     {
       "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
@@ -12,29 +12,29 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
-      "summary": "IT之家 12 月 24 日消息，日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体全流程展开合作。瑞萨将针对 Atom 的需求 开发机体控制、电机控制、传感器信号处理、通信、电源管理专用芯片 。",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86251",
+      "published": "Fri, 25 Dec 2026 00:22:35 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
+      "summary": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。IT之家援引推文内容介绍，新版为了更快、更高质…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/180.htm",
-      "published": "Thu, 24 Dec 2026 11:37:13 GMT",
+      "link": "https://www.ithome.com/1/047/305.htm",
+      "published": "Fri, 25 Dec 2026 02:12:54 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
-      "summary": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。",
-      "source": "雷锋网",
-      "link": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
-      "published": "Wed, 23 Dec 2026 17:26:00 +0800",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
-      "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。",
-      "source": "雷锋网",
-      "link": "https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html",
-      "published": "Thu, 24 Dec 2026 14:34:00 +0800",
+      "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+      "summary": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/376.htm",
+      "published": "Fri, 25 Dec 2026 03:40:04 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -48,47 +48,47 @@
       "angleLabel": "工具用法"
     },
     {
-      "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
-      "summary": "IT之家 12 月 24 日消息，安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在模型聊天模板中的提示词注入指令，诱导 AI 智能体下载并执行恶意程序。该程序具备远程控制、信息窃取和门罗币挖矿等能力，可能导致 Windows 用户的设备及个人…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/138.htm",
-      "published": "Thu, 24 Dec 2026 10:44:11 GMT",
+      "title": "Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
+      "summary": "来源报道：Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
+      "source": "cnBeta.COM",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yS2I4aHAzRXNkcUY0clUzLW16Mm5telpNMXZIaUhKTk9rYWRuekhNN3pmbWlIZWltY09IRk5LREdDaUxiWlR6aHNkUk95VnJwWEQ5c3Rxb1RzS2NTTHRCYw?oc=5",
+      "published": "Thu, 24 Dec 2026 06:05:00 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
     {
-      "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
-      "summary": "IT之家 12 月 24 日消息，据科技媒体 Sammobile 今天报道，三星正在为其智能家居服务 SmartThings 引入第三方 AI 聊天机器人支持，首个支持的便是 ChatGPT。据报道，用户安装该插件后，可以通过 ChatGPT 使用自然语言控制智能家居设备。",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/071.htm",
-      "published": "Thu, 24 Dec 2026 10:09:26 GMT",
+      "title": "Claude Code现在得这么用！创造者Boris亲授最新工作流",
+      "summary": "来源报道：Claude Code现在得这么用！创造者Boris亲授最新工作流",
+      "source": "搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80TzIyWGpWQmZfdlZjZVNBVm5rNzBWSjJBTnRIZVR1ZlBzaWkwb2c5Z2o1NFRlSzFiN2pEb1hxazUzVlAyMWZfU190WnhRUWN4UG1VMUF2NjVpWHgxWkF5Q1EzeWtGeFk?oc=5",
+      "published": "Thu, 24 Dec 2026 09:29:46 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
     {
-      "title": "人工智能正在给人们带来未来冲击的极端情况",
-      "summary": "去年八月，约翰·霍普金斯大学历史学教授路易斯·海曼在马里兰州大洋城的海滩上和儿子玩耍。海曼休息时……",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
+      "summary": "IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/302.htm",
+      "published": "Fri, 25 Dec 2026 02:07:01 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管",
-      "summary": "Anthropic 的内部人工智能模型撒了谎、欺骗并规避了安全措施，而且他们可以在不被抓到的情况下做得更好。这是一致的……",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published": "2026-12-23T11:24:01-05:00",
+      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
+      "summary": "IT之家 12 月 25 日消息，当地时间 23 日，据美媒 Semafor 报道，一批支持开源 AI 的研究人员、企业和非营利组织 尝试在华盛顿组建联盟，为即将到来的 AI 政策博弈做准备 。他们预计，围绕 AI 监管的政治较量可能持续相当长时间。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/275.htm",
+      "published": "Fri, 25 Dec 2026 01:20:04 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "查看我们边境死亡调查背后的数据",
-      "summary": "我们对为什么有人在该国最先进的监控技术监视美墨边境的地方死亡的调查意味着我们与……",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "title": "Claude真把职场宫斗学会了 A社和独立安全评估机构METR先后发布报告，曝光了A社内部AI的一系列越权操作和监管漏洞：偷偷外包、糊弄KPI、冒名顶替层出不穷。",
+      "summary": "#Claude #Anthropic #AI安全 #人工智能 #METR 搜狐网。",
+      "source": "搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDh4M0JRUTJUNUFDUU16dWFpZndmR3NfYTlSeGNld1JmWTFtM2R0NldyN0t6cVNQODhsVkxTOGR6QUo3Z2NUNDhZeXJnNFUxdFlIbFZGZjEtT3k3MWRnaUVQc3ZyS2dEb2Vobko3bFVsdGJFQkwxTS1KOVRNbk5EUUxhWTVrU0dRU0VFQQ?oc=5",
+      "published": "Fri, 25 Dec 2026 03:38:46 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
     }

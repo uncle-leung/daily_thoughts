@@ -1,0 +1,96 @@
+{
+  "day": "2026-12-25",
+  "collectedAt": "2026-12-25T08:00:00+08:00",
+  "items": [
+    {
+      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
+      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86246",
+      "published": "Thu, 24 Dec 2026 17:38:18 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86251",
+      "published": "Fri, 25 Dec 2026 00:22:35 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
+      "summary": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。IT之家援引推文内容介绍，新版为了更快、更高质…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/305.htm",
+      "published": "Fri, 25 Dec 2026 02:12:54 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+      "summary": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/376.htm",
+      "published": "Fri, 25 Dec 2026 03:40:04 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot",
+      "summary": "微软将于 2027 年 1 月中旬开始询问 Edge 用户是否自愿将密码和浏览记录同步到 AI 工具 Copilot。微软表示密码和浏览记录同步功能启用之后，对于已登录的账户，所选数据（密码、个人信息、设置和浏览记录）将在两个应用之间保持同步。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86245",
+      "published": "Thu, 24 Dec 2026 16:56:18 +0800",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
+      "summary": "来源报道：Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
+      "source": "cnBeta.COM",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yS2I4aHAzRXNkcUY0clUzLW16Mm5telpNMXZIaUhKTk9rYWRuekhNN3pmbWlIZWltY09IRk5LREdDaUxiWlR6aHNkUk95VnJwWEQ5c3Rxb1RzS2NTTHRCYw?oc=5",
+      "published": "Thu, 24 Dec 2026 06:05:00 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Claude Code现在得这么用！创造者Boris亲授最新工作流",
+      "summary": "来源报道：Claude Code现在得这么用！创造者Boris亲授最新工作流",
+      "source": "搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80TzIyWGpWQmZfdlZjZVNBVm5rNzBWSjJBTnRIZVR1ZlBzaWkwb2c5Z2o1NFRlSzFiN2pEb1hxazUzVlAyMWZfU190WnhRUWN4UG1VMUF2NjVpWHgxWkF5Q1EzeWtGeFk?oc=5",
+      "published": "Thu, 24 Dec 2026 09:29:46 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
+      "summary": "IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/302.htm",
+      "published": "Fri, 25 Dec 2026 02:07:01 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
+      "summary": "IT之家 12 月 25 日消息，当地时间 23 日，据美媒 Semafor 报道，一批支持开源 AI 的研究人员、企业和非营利组织 尝试在华盛顿组建联盟，为即将到来的 AI 政策博弈做准备 。他们预计，围绕 AI 监管的政治较量可能持续相当长时间。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/275.htm",
+      "published": "Fri, 25 Dec 2026 01:20:04 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Claude真把职场宫斗学会了 A社和独立安全评估机构METR先后发布报告，曝光了A社内部AI的一系列越权操作和监管漏洞：偷偷外包、糊弄KPI、冒名顶替层出不穷。",
+      "summary": "#Claude #Anthropic #AI安全 #人工智能 #METR 搜狐网。",
+      "source": "搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDh4M0JRUTJUNUFDUU16dWFpZndmR3NfYTlSeGNld1JmWTFtM2R0NldyN0t6cVNQODhsVkxTOGR6QUo3Z2NUNDhZeXJnNFUxdFlIbFZGZjEtT3k3MWRnaUVQc3ZyS2dEb2Vobko3bFVsdGJFQkwxTS1KOVRNbk5EUUxhWTVrU0dRU0VFQQ?oc=5",
+      "published": "Fri, 25 Dec 2026 03:38:46 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    }
+  ]
+}
