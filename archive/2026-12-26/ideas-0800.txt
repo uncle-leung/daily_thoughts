@@ -1,0 +1,67 @@
+每日想法 · 2026-12-26 08:00（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-26 08:00 上海时间
+
+1. [世间 · World] 「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕
+EN: "We remain on high alert at all times": A tense Christmas on the Ukrainian front lines under the ceasefire agreement
+BBC中文报道，烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: BBC Chinese reported that Ukrainian troops near Sumy told the BBC that if Russian forces show signs of preparing to launch an attack, they will not hesitate to take action. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: ceasefire 停火 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] AI 公司高管雇佣女巫提供商业指导和魔法服务
+EN: AI company executives hire witches to provide business guidance and magical services
+Solidot报道，Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that, according to Business Insider, executives at AI companies are willing to use any means necessary to gain an edge in the highly competitive AI industry. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] 卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究
+EN: Kapasi was reprimanded by the creator of Hermes, and Anthropic was exposed for restricting employees from participating in open AI research.
+36Kr报道，卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: 36Kr reported that Capase was criticized by the creator of Hermes, and Anthropic was exposed for restricting employees from participating in open AI research. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 一天罚70万后，Meta智能眼镜遭荷兰禁售与全球隐私围剿
+EN: After a daily fine of 700,000, Meta's smart glasses are banned from sale in the Netherlands and face a global privacy crackdown.
+凤凰网报道，一天罚70万后，Meta智能眼镜遭荷兰禁售与全球隐私围剿。人口、养老、消费和平台规则，正在改写普通人的日程和账单。读的时候找一个具体的人，而不是只记住一个大词；具体了，才知道它离你有多远。
+EN: According to a report by IFeng.com, after being fined 700,000 euros per day, Meta's smart glasses have been banned from sale in the Netherlands and are facing a global privacy crackdown. Population, elder care, spending, and platform rules are rewriting ordinary schedules and bills. While you read, look for one specific person, not only a big word. Once it is specific, you can tell how far it is from you.
+生词: privacy 隐私 · elder care 养老
+
+5. [财富 · Wealth] 美中同意貿易休戰期再延六個月
+EN: The United States and China agree to extend the trade truce for another six months
+BBC中文报道，美國與中國同意延長貿易休戰半年至明年7月，暫避關稅升級，白宮同時權衡國會晶片出口限制法案。融资、贸易和价格的数字很大，不会自动变成你的机会或损失。先分清它改变的是公司的估值，还是你自己的现金流；只有后一种，才需要你这周行动。
+EN: According to a BBC Chinese report, the United States and China have agreed to extend their trade truce by six months until July of next year, temporarily avoiding an escalation of tariffs. Meanwhile, the White House is considering a congressional bill on chip export restrictions. The numbers in funding, trade, and prices are large, and they do not automatically become your opportunity or your loss. First tell whether they change a company's valuation or your own cash flow. Only the second one needs an action from you this week.
+生词: exports 出口 · funding 融资 · trade 贸易 · valuation 估值 · cash flow 现金流
+
+6. [健康 · Health] 在布基纳法索镰状细胞病儿童中将23价肺炎球菌多糖疫苗（PPSV23）加入13价肺炎球菌结合疫苗（PCV13）常规免疫的成本效果分析
+EN: Cost-effectiveness analysis of adding 23-valent pneumococcal polysaccharide vaccine (PPSV23) to the routine immunization schedule of 13-valent pneumococcal conjugate vaccine (PCV13) in children with sickle cell disease in Burkina Faso
+生物通报道，在布基纳法索镰状细胞病儿童中将23价肺炎球菌多糖疫苗（PPSV23）加入13价肺炎球菌结合疫苗（PCV13）常规免疫的成本效果分析。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Bioon reported on a cost-effectiveness analysis of adding the 23-valent pneumococcal polysaccharide vaccine (PPSV23) to the routine immunization with the 13-valent pneumococcal conjugate vaccine (PCV13) in children with sickle cell disease in Burkina Faso. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: vaccine 疫苗 · public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+7. [世间 · World] 俄乌48小时耶诞节停火落幕 和平谈判仍陷僵局
+EN: The 48-hour Christmas ceasefire between Russia and Ukraine has ended, and peace negotiations remain at an impasse.
+RFI报道，俄乌48小时耶诞节停火落幕 和平谈判仍陷僵局。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: RFI reports that the 48-hour Christmas ceasefire between Russia and Ukraine has ended, and peace negotiations remain at an impasse. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: ceasefire 停火 · election 选举 · conflict 冲突 · sanctions 制裁
+
+8. [知识 · Knowledge] Anthropic 新模型拒绝回答数学问题
+EN: Anthropic's new model refuses to answer math questions
+Solidot报道，Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Solidot reported that Anthropic released its latest models, Claude Opus 5.6 and Sonnet 5.6, on Monday. Users immediately noticed that Anthropic had set extremely strict safety guardrails, and Claude refused to answer a large number of questions related to biology and mathematics. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: model 模型
+
+9. [世间 · World] 招商银行否认客户信息泄漏
+EN: China Merchants Bank denies customer information leak
+Solidot报道，财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。极端天气和旧的环境事故都在提醒，稳定比一条新闻看起来更脆。个人改变不了那一季热浪或那次泄漏，但可以把这周的作息、出行和身体留出余量。
+EN: According to Solidot and Caixin, the dark web monitoring account DarkWebInformer revealed that a seller listed a database containing 230 million records from China Merchants Bank on the dark web on December 23, with a price tag of $780. Extreme weather and older environmental accidents both remind you that stability is more fragile than a headline looks. One person cannot undo that season's heat wave or that leak, but you can leave slack this week in your schedule, your travel, and your body.
+生词: heat wave 热浪
+
+10. [知识 · Knowledge] 我们开始像 AI 聊天机器人那样说话？
+EN: Do we start talking like AI chatbots?
+Solidot报道，马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Solidot reports that researchers at the Max Planck Institute for Human Development want to know whether the language preferred by AI chatbots has penetrated into daily human communication. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:00 和 17:00（上海时间）更新到页面。

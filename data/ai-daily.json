@@ -1,7 +1,16 @@
 {
-  "day": "2026-12-25",
-  "collectedAt": "2026-12-25T17:00:00+08:00",
+  "day": "2026-12-26",
+  "collectedAt": "2026-12-26T08:00:00+08:00",
   "items": [
+    {
+      "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+      "summary": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/824.htm",
+      "published": "Sat, 26 Dec 2026 04:05:51 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
     {
       "title": "Anthropic 新模型拒绝回答数学问题",
       "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫…",
@@ -12,29 +21,20 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
-      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86246",
-      "published": "Thu, 24 Dec 2026 17:38:18 +0800",
+      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+      "summary": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑。这一型号 搭载 AMD 锐龙 AI 7 450…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/806.htm",
+      "published": "Sat, 26 Dec 2026 02:18:46 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
-      "summary": "IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些战略调整，以聚焦长期发展、优化资源配置； 关于“Plaud 已全面退出中国市场”…",
+      "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+      "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。IT之家援引博文介绍，在原…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/633.htm",
-      "published": "Fri, 25 Dec 2026 09:43:53 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
-      "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。小鹏集团副总裁于涛（微博昵称 @托马斯电火车…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/551.htm",
-      "published": "Fri, 25 Dec 2026 07:59:07 GMT",
+      "link": "https://www.ithome.com/1/047/801.htm",
+      "published": "Sat, 26 Dec 2026 01:59:18 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -57,38 +57,38 @@
       "angleLabel": "工具用法"
     },
     {
-      "title": "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界",
-      "summary": "来源报道：ChatGPT排名无秘密提示词三大平台文档口径一致- 业界",
-      "source": "亿邦动力网",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoeDMxVHFXbDFMV3kxMFNxd19oZ2ttNjZmTlcxY1ZUbjJGTVhvRlFJdUhlUmZGWVh5UXYtdTBBNmg3QVNZd1lPQ3lnQjhFenFTRFFFRDdB?oc=5",
-      "published": "Fri, 25 Dec 2026 07:16:00 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "summary": "模型、MCP、Agent三大网关合一。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/519436.html",
-      "published": "Fri, 25 Dec 2026 06:04:38 +0000",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
-    },
-    {
-      "title": "机构斥资1亿美元“卧底调查”：AI已学会伪装！，发现被监控时藏起真实意图，智能体集群每日交流数百万次，研究员已无法完全理解，人类面临棘手问题：如何验证AI安全？（记者：吕倩 编辑：许欣然）",
-      "summary": "来源报道：机构斥资1亿美元“卧底调查”：AI已学会伪装！，发现被监控时藏起真实意图，智能体集群每日交流数百万次，研究员已无法完全理解，人类面临棘手问题：如何验证AI安全？（记者：吕倩 编辑：许欣然）",
-      "source": "搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUtOSkZzSllzM0d4a2x2cWJWY3FmUUNXV2UxSmRwcl9QMVdWMFlHSUhKX1pYOGdjRmx3N1g3NHlYXy1fcDhOcXk4VmRiMWtobDloTlV0MU81TkxlMEhVdVBVUEQ0N2ljejdfU2NSWXJGMVg2OXozcWE1MTlGS3pILV9VMXNta21Z?oc=5",
-      "published": "Thu, 24 Dec 2026 09:11:06 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
-    },
-    {
-      "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
-      "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了…",
+      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+      "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/681.htm",
-      "published": "Fri, 25 Dec 2026 11:13:48 GMT",
+      "link": "https://www.ithome.com/1/047/762.htm",
+      "published": "Fri, 25 Dec 2026 15:25:32 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+      "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/791.htm",
+      "published": "Sat, 26 Dec 2026 01:15:53 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
+      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86246",
+      "published": "Thu, 24 Dec 2026 17:38:18 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the boar…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T21:00:37-05:00",
       "angle": "industry",
       "angleLabel": "产业变化"
     }
