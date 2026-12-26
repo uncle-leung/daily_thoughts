@@ -1,76 +1,67 @@
 {
   "day": "2026-12-26",
-  "collectedAt": "2026-12-26T08:00:00+08:00",
+  "collectedAt": "2026-12-26T17:00:00+08:00",
   "items": [
     {
-      "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
-      "summary": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。",
+      "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+      "summary": "IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高， 出货量占到全球九成以上 。中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/824.htm",
-      "published": "Sat, 26 Dec 2026 04:05:51 GMT",
+      "link": "https://www.ithome.com/1/047/869.htm",
+      "published": "Sat, 26 Dec 2026 06:02:19 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "Anthropic 新模型拒绝回答数学问题",
-      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫…",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86251",
-      "published": "Fri, 25 Dec 2026 00:22:35 +0800",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
-      "summary": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑。这一型号 搭载 AMD 锐龙 AI 7 450…",
+      "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/806.htm",
-      "published": "Sat, 26 Dec 2026 02:18:46 GMT",
+      "link": "https://www.ithome.com/1/047/920.htm",
+      "published": "Sat, 26 Dec 2026 08:38:22 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
-      "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。IT之家援引博文介绍，在原…",
+      "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+      "summary": "IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。据业内人士透露，三星正筹备在 CES 2027 上进行一场演示：多台人形机器人将伴随韩国偶像团体…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/801.htm",
-      "published": "Sat, 26 Dec 2026 01:59:18 GMT",
+      "link": "https://www.ithome.com/1/047/960.htm",
+      "published": "Sat, 26 Dec 2026 10:32:20 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot",
-      "summary": "微软将于 2027 年 1 月中旬开始询问 Edge 用户是否自愿将密码和浏览记录同步到 AI 工具 Copilot。微软表示密码和浏览记录同步功能启用之后，对于已登录的账户，所选数据（密码、个人信息、设置和浏览记录）将在两个应用之间保持同步。",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86245",
-      "published": "Thu, 24 Dec 2026 16:56:18 +0800",
+      "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
+      "summary": "IT之家 12 月 26 日消息，据新华社今日报道，英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度大气环流形势能力的同时，能更好呈现狭窄雨带等小尺度天气现象的细节。该局与英国艾伦 · 图灵研究所联合开发的新版天气预报模型 FastNet v2.0 采用 间距…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/897.htm",
+      "published": "Sat, 26 Dec 2026 07:35:54 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "Claude Code之父公开12条AI使用技巧，进入2027之前先抄作业",
+      "summary": "来源报道：Claude Code之父公开12条AI使用技巧，进入2027之前先抄作业",
+      "source": "凤凰网科技",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QT2hUOHBBQWJvUWt3SC1sSXZQbF9wV0JTUXN0dU1KajlhV0IxamlmN3NUaFA4MXFGbDBtZ0NGU3A2cU5uRVFFRU9yMk8?oc=5",
+      "published": "Fri, 25 Dec 2026 23:36:12 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
     {
-      "title": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施",
-      "summary": "来源报道：ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施",
-      "source": "虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IMjZiUE14amhNd3BReTY2NmpmSnNMWE1JYVM1aWVHSDVyQURIMWxCN3B5NGp4QVhFd2JMUm9wS2wzR3FPLUhrZ0ZqcGoxTjBNOTRfVA?oc=5",
-      "published": "Fri, 25 Dec 2026 06:08:01 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-      "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。",
+      "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+      "summary": "IT之家 12 月 26 日消息，据央视新闻报道，全国数据工作会议于本月 25 日举行，会议提出，2027 年我国将深化全国一体化数据市场建设。据国家数据局负责人介绍：面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引；加快出台关于完善数据规则赋能人工智能创新发…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/762.htm",
-      "published": "Fri, 25 Dec 2026 15:25:32 GMT",
+      "link": "https://www.ithome.com/1/047/894.htm",
+      "published": "Sat, 26 Dec 2026 07:28:06 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
-      "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已…",
+      "title": "微信鸿蒙版 App 获 8.0.25.33 尝鲜升级，电话界面图标对齐其他端",
+      "summary": "IT之家 12 月 26 日消息，继昨日邀测升级后，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本尝鲜升级，测试时间为 2026/12/26-2027/1/25。微信鸿蒙版 App 尝鲜可能量少，有需要的用户可通过应用市场-我的-应用尝鲜-点击…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/791.htm",
-      "published": "Sat, 26 Dec 2026 01:15:53 GMT",
+      "link": "https://www.ithome.com/1/047/965.htm",
+      "published": "Sat, 26 Dec 2026 11:12:24 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
@@ -84,8 +75,17 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the boar…",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86251",
+      "published": "Fri, 25 Dec 2026 00:22:35 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "黄仁勋和创始人神话的阴暗面",
+      "summary": "让黄仁勋重新掌管英伟达显然是一个糟糕的主意，以至于我很高兴有人会支持它，也让野猪感到惊讶……",
       "source": "The Verge",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "published": "2026-12-25T21:00:37-05:00",

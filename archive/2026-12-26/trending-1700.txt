@@ -1,0 +1,310 @@
+GitHub 热门项目 · 2026-12-26 17:00（上海）
+
+排名来自 GitHub Trending 官方榜，按该时段新增 Star 排序。每条用两三句话说明这个项目是做什么的。
+整理时间：2026-12-26 17:00 上海时间
+
+## 今日热门
+
+1. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 18,761 Star · 2,636 Fork · 今日 +950 Star
+   https://github.com/Thysrael/Horizon
+
+2. 0x0funky/agent-sprite-forge
+   代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。
+   Python · 7,690 Star · 749 Fork · 今日 +142 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+3. nextlevelbuilder/ui-ux-pro-max-skill
+   一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。v2.0 的旗舰功能是设计系统生成器 - 一种人工智能驱动的推理引擎，可以分析您的项目需求并在几秒钟内生成完整的定制设计系统。
+   Python · 172,314 Star · 17,915 Fork · 今日 +1,962 Star
+   https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+4. google/or-tools
+   谷歌的运筹学工具：。Google Optimization Tools（又名 OR-Tools）是一款开源、快速且可移植的软件套件，用于解决组合优化问题。
+   C++ · 15,020 Star · 2,659 Fork · 今日 +127 Star
+   https://github.com/google/or-tools
+
+5. kalil0321/reverse-api-engineer
+   将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。Ollama 的云模型被拒绝，另一台计算机上的 ollama_base_url 也被拒绝。
+   Python · 12,143 Star · 1,116 Fork · 今日 +1,504 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+6. anthropics/claude-code-action
+   人类/克劳德-代码-动作。
+   TypeScript · 10,849 Star · 2,406 Fork · 今日 +251 Star
+   https://github.com/anthropics/claude-code-action
+
+7. thesysdev/openui
+   生成式 UI 的开放标准。OpenUI 是一个全栈、与框架无关的生成式 UI 框架，围绕紧凑的流优先语言构建。
+   TypeScript · 26,390 Star · 1,734 Fork · 今日 +354 Star
+   https://github.com/thesysdev/openui
+
+8. alibaba/open-code-review
+   安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+大型语言模型Agent，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。Open Code Review 是一款基于 AI 的代码审查 CLI 工具。
+   Go · 61,499 Star · 4,756 Fork · 今日 +469 Star
+   https://github.com/alibaba/open-code-review
+
+9. google-gemini/demolab
+   用于构建和重现 Gemini 模型演示的技能、提示和脚本。
+   JavaScript · 10,521 Star · 647 Fork · 今日 +870 Star
+   https://github.com/google-gemini/demolab
+
+10. future-agi/future-agi
+   用于评估、观察和改进大型语言模型和智能体应用程序的开源端到端平台。追踪·评估·模拟·数据集·网关·护栏。可自行托管。
+   Python · 6,128 Star · 790 Fork · 今日 +1,180 Star
+   https://github.com/future-agi/future-agi
+
+11. sergebulaev/linkedin-skills
+   克劳德的 LinkedIn 技能。12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。Creative Content Crafts 的内容工程。
+   Python · 6,916 Star · 1,100 Fork · 今日 +33 Star
+   https://github.com/sergebulaev/linkedin-skills
+
+12. meta/astryx
+   一个完全可定制且可供代理使用的开源设计系统。Astryx 是一个开源设计系统，在过去八年里在 Meta 内部发展，成为公司中使用最广泛、最大的设计系统 — 为 13,000 多个应用程序提供支持，并由工程师塑造。
+   TypeScript · 37,622 Star · 2,859 Fork · 今日 +271 Star
+   https://github.com/meta/astryx
+
+13. RxinnotRstar/Rxinns-video-museum
+   收录某些奇怪的视频。
+   JavaScript · 5,980 Star · 377 Fork · 今日 +1,526 Star
+   https://github.com/RxinnotRstar/Rxinns-video-museum
+
+14. opendatalab/MinerU
+   将 PDF 和 Office 文档等复杂文档转换为适用于 Agentic 工作流程的大型语言模型就绪的 Markdown/JSON。
+   Python · 85,798 Star · 7,040 Fork · 今日 +51 Star
+   https://github.com/opendatalab/MinerU
+
+## 本周热门
+
+1. google/GNM
+   从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。
+   Python · 10,002 Star · 915 Fork · 本周 +7,767 Star
+   https://github.com/google/GNM
+
+2. Leonxlnx/cinetic
+   在您的编程智能体的指导下，通过代码进行电影放映和动作设计。Cinematic v3 是一种用于编程智能体的运动设计技能。
+   TypeScript · 13,354 Star · 828 Fork · 本周 +9,306 Star
+   https://github.com/Leonxlnx/cinetic
+
+3. kalil0321/reverse-api-engineer
+   将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。Ollama 的云模型被拒绝，另一台计算机上的 ollama_base_url 也被拒绝。
+   Python · 12,143 Star · 1,116 Fork · 本周 +4,978 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+4. deepseek-ai/3FS
+   高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。KVCache 是一种用于优化大型语言模型推理过程的技术。
+   C++ · 12,845 Star · 1,345 Fork · 本周 +2,137 Star
+   https://github.com/deepseek-ai/3FS
+
+5. fastrepl/anarlog
+   用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。anarlog 是 Granola 的开源替代品。
+   Rust · 14,578 Star · 1,071 Fork · 本周 +4,169 Star
+   https://github.com/fastrepl/anarlog
+
+6. NVIDIA/garak
+   大型语言模型漏洞扫描器。garak 是一个命令行工具。
+   Python · 13,300 Star · 1,947 Fork · 本周 +2,675 Star
+   https://github.com/NVIDIA/garak
+
+7. HKUDS/Vibe-Trading
+   “Vibe-Trading：您的个人交易代理”。
+   Python · 43,825 Star · 6,884 Fork · 本周 +3,482 Star
+   https://github.com/HKUDS/Vibe-Trading
+
+8. sickn33/agentic-awesome-skills
+   超过 3,967 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。CLI、MCP 和插件。
+   Python · 55,135 Star · 7,890 Fork · 本周 +3,351 Star
+   https://github.com/sickn33/agentic-awesome-skills
+
+9. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 18,761 Star · 2,636 Fork · 本周 +2,685 Star
+   https://github.com/Thysrael/Horizon
+
+10. immich-app/immich
+   高性能自托管照片和视频管理解决方案。
+   TypeScript · 124,193 Star · 8,095 Fork · 本周 +2,295 Star
+   https://github.com/immich-app/immich
+
+11. shanraisshan/claude-code-best-practice
+   从氛围编码到代理工程 - 实践使克劳德变得完美。
+   HTML · 76,009 Star · 7,343 Fork · 本周 +2,788 Star
+   https://github.com/shanraisshan/claude-code-best-practice
+
+12. Ray-lea/Argus
+   现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit。
+   Rust · 38,046 Star · 1,240 Fork · 本周 +11,506 Star
+   https://github.com/Ray-lea/Argus
+
+13. hacksider/Deep-Live-Cam
+   实时换脸和一键视频深度换脸，只需一张图像。
+   Python · 102,345 Star · 14,875 Fork · 本周 +2,749 Star
+   https://github.com/hacksider/Deep-Live-Cam
+
+14. mlflow/mlflow
+   适用于代理、大型语言模型和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。MLflow 是最大的面向代理、大型语言模型和 ML 模型的开源 AI 工程平台。
+   Python · 30,468 Star · 6,857 Fork · 本周 +934 Star
+   https://github.com/mlflow/mlflow
+
+15. Jakubantalik/transitions.dev
+   UI 动作代理，包含 66 多个精心制作的过渡和适合您工作流程的技能的库。Transitions.dev 是可重用 CSS 过渡的交互式集合。
+   HTML · 8,115 Star · 377 Fork · 本周 +1,047 Star
+   https://github.com/Jakubantalik/transitions.dev
+
+## 本月热门
+
+1. BaaRai/ARTEX
+   ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。Autumn-27/ARTEX、AGPL-3.0 的社区延续。
+   Go · 53,247 Star · 19,152 Fork · 本月 +32,473 Star
+   https://github.com/BaaRai/ARTEX
+
+2. jesdga95/basalt
+   针对 NVIDIA Blackwell 优化的本地推理引擎。Basalt 是适用于大型语言模型的本地推理引擎：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27B、Qwen4-35B-A3B、Qwen3.6-35B-A3B（选择加入）、Hy4.1-flash、Hy4-flash、Inkling 2 Mini、ERNIE-5.5-Flash、Gemma。
+   C++ · 10,124 Star · 1,753 Fork · 本月 +7,891 Star
+   https://github.com/jesdga95/basalt
+
+3. p-e-w/heretic
+   免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等。Heretic 是一款独特的工具，可让您执行只有拥有大量计算能力的公司通常才会执行的操作：*修改*而不仅仅是运行语言模型。
+   Python · 49,967 Star · 11,409 Fork · 本月 +6,998 Star
+   https://github.com/p-e-w/heretic
+
+4. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 27,208 Star · 2,568 Fork · 本月 +7,999 Star
+   https://github.com/langbot-app/LangBot
+
+5. openai/plugins
+   OpenAI 插件。
+   JavaScript · 13,221 Star · 1,537 Fork · 本月 +4,910 Star
+   https://github.com/openai/plugins
+
+6. stablyai/orca
+   Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+   TypeScript · 214,399 Star · 13,967 Fork · 本月 +76,589 Star
+   https://github.com/stablyai/orca
+
+7. VoltAgent/awesome-design-md
+   流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编程智能体生成匹配的 UI。DESIGN.md 是一个纯文本设计系统文档，AI 代理可以读取该文档来生成一致的 UI。
+   未标注语言 · 146,546 Star · 15,633 Fork · 本月 +17,655 Star
+   https://github.com/VoltAgent/awesome-design-md
+
+8. google-gemini/gemini-skills
+   Gemini API、SDK 和模型/代理交互的技能。
+   Python · 8,258 Star · 813 Fork · 本月 +3,447 Star
+   https://github.com/google-gemini/gemini-skills
+
+9. mksglu/context-mode
+   免费的本地插件，可将工具输出保留在编程智能体的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。
+   JavaScript · 44,590 Star · 2,934 Fork · 本月 +10,252 Star
+   https://github.com/mksglu/context-mode
+
+10. MengTo/Skills
+   使用 Codex、Claude、Cursor 和其他 AI 编程智能体的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。
+   HTML · 14,107 Star · 1,464 Fork · 本月 +5,758 Star
+   https://github.com/MengTo/Skills
+
+11. mvanhorn/last30days-skill
+   排名第一的代理社交搜索引擎。AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。运行时技能规范位于 Skills/last30days/SKILL.md 中，它是最新命令和设置行为的事实来源。
+   Python · 87,731 Star · 7,801 Fork · 本月 +13,118 Star
+   https://github.com/mvanhorn/last30days-skill
+
+12. ccch1mneyyy/dsh-Go
+   dsh-go — DeepSeek framework Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。DSH Go 是一个基于 DeepSeek 框架构建的免费开源社区客户端。
+   Dart · 79,024 Star · 3,287 Fork · 本月 +47,045 Star
+   https://github.com/ccch1mneyyy/dsh-Go
+
+13. cursor/plugins
+   光标插件规范和官方插件。
+   TypeScript · 27,863 Star · 3,049 Fork · 本月 +8,439 Star
+   https://github.com/cursor/plugins
+
+14. thesysdev/openui
+   生成式 UI 的开放标准。OpenUI 是一个全栈、与框架无关的生成式 UI 框架，围绕紧凑的流优先语言构建。
+   TypeScript · 26,390 Star · 1,734 Fork · 本月 +10,163 Star
+   https://github.com/thesysdev/openui
+
+15. wondelai/skills
+   用知名书籍的方法解决业务、设计和代码问题。67 个代理技能，其中 14 个指导项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。plugins/ 中的每个文件夹都是开放 Agent Plugins 格式的独立插件，plugins/wondelai-skills/ 包含所有 67 种技能。
+   Shell · 4,059 Star · 396 Fork · 本月 +1,155 Star
+   https://github.com/wondelai/skills
+
+## 中文社区今日热门
+
+1. 521xueweihan/HelloGitHub
+   分享 GitHub 上有趣、入门级的开源项目。
+   Python · 198,360 Star · 13,623 Fork · 今日 +369 Star
+   https://github.com/521xueweihan/HelloGitHub
+
+2. tw93/Pake
+   在 macOS、Windows 和 Linux 上，通过一个命令将任何网站变成轻量级桌面应用程序。
+   Rust · 64,778 Star · 13,191 Fork · 今日 +41 Star
+   https://github.com/tw93/Pake
+
+3. immersive-translate/immersive-translate
+   沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension。在适用的官方翻译服务范围内，翻译内容不用于 AI 模型训练。
+   未标注语言 · 20,200 Star · 1,189 Fork · 今日 +36 Star
+   https://github.com/immersive-translate/immersive-translate
+
+4. ruanyf/weekly
+   科技爱好者周刊，每周五发布。第 411 期：OpenClaw 2.0 是一个缩影。
+   未标注语言 · 111,378 Star · 4,636 Fork · 今日 +142 Star
+   https://github.com/ruanyf/weekly
+
+5. maotoumao/MusicFree
+   插件化、定制化、无广告的免费音乐播放器。插件化：本软件仅仅是一个播放器，本身并不集成任何平台的任何音源。
+   TypeScript · 30,499 Star · 2,164 Fork · 今日 +76 Star
+   https://github.com/maotoumao/MusicFree
+
+6. AstrBotDevs/AstrBot
+   在聊天工具中打造你想要的 AI Agent。
+   Python · 48,842 Star · 3,884 Fork · 今日 +42 Star
+   https://github.com/AstrBotDevs/AstrBot
+
+7. wangrongding/wechat-bot
+   适用于 Telegram、WhatsApp、Lark 和微信的多平台 IM AI 代理。连接 ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi 进行自动回复、社区分析、联系人管理和不活跃好友检测。Tongyi Qianwen is an AI service from Alibaba Cloud。
+   JavaScript · 11,705 Star · 1,327 Fork · 今日 +48 Star
+   https://github.com/wangrongding/wechat-bot
+
+8. coolsnowwolf/lede
+   Lean 的 LEDE 来源。支持 OpenWrt、Debian、Armbian 等多种系统，可应用于网关、轻量服务器或开发板等领域。
+   C · 31,623 Star · 18,894 Fork · 新增 Star 未标注
+   https://github.com/coolsnowwolf/lede
+
+9. hugo2046/QuantsPlaybook
+   量化研究-券商金工研报复现。
+   Jupyter Notebook · 7,077 Star · 1,571 Fork · 今日 +22 Star
+   https://github.com/hugo2046/QuantsPlaybook
+
+10. sngyai/Sequoia-X
+   A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书。
+   Python · 9,586 Star · 1,836 Fork · 今日 +45 Star
+   https://github.com/sngyai/Sequoia-X
+
+11. timqian/chinese-independent-blogs
+   中文独立博客列表。这个工具可能是一个带个性化推荐系统的 RSS 客户端，可能是一个类似微博、twitter 但是主要内容是独立博客的新东西，读者可以点赞，评论。
+   JavaScript · 24,848 Star · 2,859 Fork · 今日 +9 Star
+   https://github.com/timqian/chinese-independent-blogs
+
+12. zhayujie/CowAgent
+   开源个人人工智能助手和智能体框架。计划任务，运行工具和技能，利用记忆和知识进行自我进化。多智能体、多模式、多渠道。
+   Python · 48,518 Star · 10,503 Fork · 今日 +16 Star
+   https://github.com/zhayujie/CowAgent
+
+13. Semporia/TikTok-Unlock
+   TikTok 無需拔卡解鎖最新支援 iPhone &iPad 、TikTok&TikTok TestFlight，地區切換 、視頻發佈 、 live 直播 、點贊 評論、私信聊天等。
+   JavaScript · 12,340 Star · 835 Fork · 今日 +16 Star
+   https://github.com/Semporia/TikTok-Unlock
+
+14. Moriafly/SaltPlayerSource
+   2020年以来持续发展的多平台本地音乐播放器，服务超过百万用户。该存储库用于问题跟踪和官方 Android 软件包发布。Salt Player是一款本地音乐播放应用。
+   未标注语言 · 7,920 Star · 235 Fork · 今日 +20 Star
+   https://github.com/Moriafly/SaltPlayerSource
+
+15. RapidAI/RapidOCR
+   基于 ONNX Runtime、OpenVINO、MNN、PaddlePaddle、TensorRT 和 PyTorch 的出色 OCR 多种编程语言工具包。RapidOCR是一款完全开源、免费的OCR工具，支持多平台、多语言操作和快速离线部署。
+   Python · 8,925 Star · 813 Fork · 今日 +12 Star
+   https://github.com/RapidAI/RapidOCR
+
+每天 08:00 和 17:00（上海时间）更新到页面。
+来源：https://github.com/trending
