@@ -1,31 +1,67 @@
 {
   "day": "2026-12-27",
-  "collectedAt": "2026-12-27T08:00:00+08:00",
+  "collectedAt": "2026-12-27T17:00:00+08:00",
   "items": [
     {
-      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-      "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。从第 1000 台到第 5000 台，恰好一年 。",
+      "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
+      "summary": "IT之家 12 月 27 日消息，据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示， 为减少面向公众推出的 AI 服务“全民 AI”自上线以来接连暴露的推理错误，SK 电讯（SKT）、KT 和 Kakao 三大参与企业已通过追加模型训练等方式展开全面整改。该服务于韩国当地时间 12 月 1…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/097.htm",
-      "published": "Sun, 27 Dec 2026 04:01:00 GMT",
+      "link": "https://www.ithome.com/1/048/223.htm",
+      "published": "Sun, 27 Dec 2026 11:33:15 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
-      "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。事实上，微…",
+      "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+      "summary": "IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道， 随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更新策略也正被迫调整。报道统计的 2025 年与 2026 年修复漏洞数量及更新节…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/993.htm",
-      "published": "Sat, 26 Dec 2026 22:44:39 GMT",
+      "link": "https://www.ithome.com/1/048/200.htm",
+      "published": "Sun, 27 Dec 2026 08:58:16 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造",
-      "summary": "IT之家 12 月 27 日消息，微软设计副总裁 Diego Baca 发文，披露 微软 Windows XP 经典壁纸“Bliss”的现代化致敬版本 制作过程并没有使用 AI，完全是由团队成员利用业余时间手工制作。团队希望在延续微软当前壁纸视觉风格的基础上，重新诠释这张 Windows XP 经典壁纸，作为年末…",
+      "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
+      "summary": "IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。Omdia 认为， 近期英伟达高管出现的变动 ， 加剧了市场对 AI 产业增长的不确定性 。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/015.htm",
-      "published": "Sun, 27 Dec 2026 01:03:04 GMT",
+      "link": "https://www.ithome.com/1/048/124.htm",
+      "published": "Sun, 27 Dec 2026 06:38:02 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+      "summary": "IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。研究机构数据显示，2026 年 1—11 月，海外短剧 App 内购收入约 27.22 亿美元 （I…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/119.htm",
+      "published": "Sun, 27 Dec 2026 06:36:35 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "summary": "神经网络只是通向AGI的「脚手架」吗？",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519778.html",
+      "published": "Sun, 27 Dec 2026 04:32:38 +0000",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "summary": "终极目标是亲手下架Claude Code。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519770.html",
+      "published": "Sun, 27 Dec 2026 02:20:08 +0000",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the boar…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T21:00:37-05:00",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -39,58 +75,22 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "AI安全开发实战：智能编程工具部署与安全测试技巧全解析",
-      "summary": "百度人工智能云。",
-      "source": "Baidu AI Cloud",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BUV8wQXZwbHkwNWFEM3pzZVV3cWtpUUZwTGlSTDVCR2ZtdnMyaHRzeGRHYmlwTHNXb1A2YkVaS3NCYllJS21LUG1IUU5FcVlhUUYyTXdqSGgxcHM?oc=5",
-      "published": "Sat, 26 Dec 2026 09:54:49 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "中国队重磅开源，DeepSeek和Claude全支持！「读脑」神器BrainToken来了",
-      "summary": "来源报道：中国队重磅开源，DeepSeek和Claude全支持！「读脑」神器BrainToken来了",
-      "source": "智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NbVBnT1ZueVJxS3JaaklDMG10c0NabC16MVdyS0pCQmJGRFFXa3JGRkw4U1duanhpeWtiV1JCQlhXVy16S0tjRQ?oc=5",
-      "published": "Sat, 26 Dec 2026 06:30:00 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
-      "summary": "来源报道：刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
-      "source": "36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xVms4dzFkaTZ3a0VzZ0JNRmtjLUIzbHV4WVBtUG1Jck9yZEhoaTVQeEJlSEo4dlBSTkVGTDhGT00tekRfbUpqSXVsYjBVQQ?oc=5",
-      "published": "Sat, 26 Dec 2026 12:11:37 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
-      "summary": "IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。",
+      "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/027.htm",
-      "published": "Sun, 27 Dec 2026 02:09:05 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
+      "link": "https://www.ithome.com/1/048/139.htm",
+      "published": "Sun, 27 Dec 2026 06:47:24 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
     },
     {
-      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
-      "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。",
+      "title": "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要",
+      "summary": "IT之家 12 月 27 日消息，据 Business Insider 今日报道，美国音响设备厂商 Bose 首席执行官莉拉 · 斯奈德（Lila Snyder）表示，人工智能的普及已经改变了她与人初次见面时所看重的特质。几年前，斯奈德认为，充分准备是给她留下良好第一印象最可靠的方式。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/047/989.htm",
-      "published": "Sat, 26 Dec 2026 15:04:11 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
-    },
-    {
-      "title": "$SpaceX (SPCX.US)$预计未来四年其人工智能算力将增长逾10倍，达到约30吉瓦。 更令人震惊的是，仅在2...",
-      "summary": "来源报道：$SpaceX (SPCX.US)$预计未来四年其人工智能算力将增长逾10倍，达到约30吉瓦。 更令人震惊的是，仅在2...",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWdXb1ZMRFJDVWh6NHRHOFpNRGpza05URnYwb2ltMmY1VDRBaGhZVTN6OExKX2Vma005SmFmcU1RcWhyTzUybksxX0Uzd0RfQ2kyTWhweW5ET3ppa3NtcEJ4dXFvbzl6QzdUSnFvbEE2eDlMODd6eFJOb1owanVFLTNaZ2cwRXNnSm9McS1hTXpzSVgzOUxBQWx2OHRVMWJDV2hFY1dEUkg3SzBU?oc=5",
-      "published": "Sat, 26 Dec 2026 16:21:00 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
+      "link": "https://www.ithome.com/1/048/218.htm",
+      "published": "Sun, 27 Dec 2026 10:54:23 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
     }
   ]
 }
