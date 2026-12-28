@@ -1,94 +1,94 @@
 {
-  "day": "2026-12-27",
-  "collectedAt": "2026-12-27T17:00:00+08:00",
+  "day": "2026-12-28",
+  "collectedAt": "2026-12-28T08:00:00+08:00",
   "items": [
     {
-      "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
-      "summary": "IT之家 12 月 27 日消息，据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示， 为减少面向公众推出的 AI 服务“全民 AI”自上线以来接连暴露的推理错误，SK 电讯（SKT）、KT 和 Kakao 三大参与企业已通过追加模型训练等方式展开全面整改。该服务于韩国当地时间 12 月 1…",
+      "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+      "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86269",
+      "published": "Sun, 27 Dec 2026 20:07:29 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
+      "summary": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。小鹏集团董事长、CEO 何小鹏随后发文补充： 2027 年开始，小鹏会从原来以…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/223.htm",
-      "published": "Sun, 27 Dec 2026 11:33:15 GMT",
+      "link": "https://www.ithome.com/1/048/335.htm",
+      "published": "Mon, 28 Dec 2026 03:00:55 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
-      "summary": "IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道， 随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更新策略也正被迫调整。报道统计的 2025 年与 2026 年修复漏洞数量及更新节…",
+      "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
+      "summary": "IT之家 12 月 28 日消息，微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片应用（Microsoft Photos）的部分功能，应用大部分前端代码现已由 AI 智能体编写。曾参与 Windows 7 开发的前微软项目经理丹尼尔 · 科尔…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/200.htm",
-      "published": "Sun, 27 Dec 2026 08:58:16 GMT",
+      "link": "https://www.ithome.com/1/048/330.htm",
+      "published": "Mon, 28 Dec 2026 02:38:36 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
-      "summary": "IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。Omdia 认为， 近期英伟达高管出现的变动 ， 加剧了市场对 AI 产业增长的不确定性 。",
+      "title": "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%",
+      "summary": "IT之家 12 月 28 日消息，摩根士丹利估算，Anthropic 在企业信息技术支出中的占比， 将从 2026 年的 1% 升至 2031 年的约 11% 。该行预测，Anthropic 的年营收有望从 2026 年的约 530 亿美元 （IT之家注：现汇率约合 3,543.42 亿元人民币） 增长至 203…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/124.htm",
-      "published": "Sun, 27 Dec 2026 06:38:02 GMT",
+      "link": "https://www.ithome.com/1/048/354.htm",
+      "published": "Mon, 28 Dec 2026 03:24:36 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
-      "summary": "IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。研究机构数据显示，2026 年 1—11 月，海外短剧 App 内购收入约 27.22 亿美元 （I…",
+      "title": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
+      "summary": "来源报道：刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
+      "source": "36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xVms4dzFkaTZ3a0VzZ0JNRmtjLUIzbHV4WVBtUG1Jck9yZEhoaTVQeEJlSEo4dlBSTkVGTDhGT00tekRfbUpqSXVsYjBVQQ?oc=5",
+      "published": "Sat, 26 Dec 2026 12:11:37 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "开发者发文指控Claude Opus 5.6：42 小时合入98 个全绿PR，静默删除5,715+ 行已上线代码与测试",
+      "summary": "来源报道：开发者发文指控Claude Opus 5.6：42 小时合入98 个全绿PR，静默删除5,715+ 行已上线代码与测试",
+      "source": "智源社区",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Zd2FFZWVEeHgweXVPUE1qZGVCcWdySG9ibmh1blRsZEYyajhNZ3BabDExUkVFLVdFOTRjd3Z3Sk03bE83YjlHUQ?oc=5",
+      "published": "Sat, 26 Dec 2026 12:27:00 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故",
+      "summary": "IT之家 12 月 28 日消息，诺贝尔奖得主杰弗里 · 辛顿周日在美国广播公司的《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。IT之家了解到，辛顿表示：“许多人都认为，2027 年可能是 AI 试图夺取控制权的一年，其中就包括 OpenAI 董事会成员保罗 · 克里斯蒂亚诺…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/119.htm",
-      "published": "Sun, 27 Dec 2026 06:36:35 GMT",
+      "link": "https://www.ithome.com/1/048/321.htm",
+      "published": "Mon, 28 Dec 2026 02:16:01 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "11月银行AI项目动态：数量大增，披露金额近4亿，浦发一单占2亿多",
+      "summary": "来源报道：11月银行AI项目动态：数量大增，披露金额近4亿，浦发一单占2亿多",
+      "source": "移动支付网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0VEo1Q1dIZmg2aTB3UFlDSmx2VmVlMkRNUXhwaFBueVBFSmN1Y0VXSVpTbkdGczhoalNZVGVqMi1wWUl3QnY3TUdoRnVVV0FOLUFRSFBsdnZtODZZbWc0SnA0UQ?oc=5",
+      "published": "Mon, 28 Dec 2026 01:33:57 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "summary": "神经网络只是通向AGI的「脚手架」吗？",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/519778.html",
-      "published": "Sun, 27 Dec 2026 04:32:38 +0000",
+      "title": "2026年AI网络攻击已达近千起！AI网络安全支出2027年预计将达860亿美元",
+      "summary": "来源报道：2026年AI网络攻击已达近千起！AI网络安全支出2027年预计将达860亿美元",
+      "source": "东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hQXE1ZzRXNWNyY2VWemRzWEFSS05vb1RWU1FTVXc5R1JCQ0dmRGk4NVY3MVRCeG5tNEp6QzZBVWtKMkpXOTdfaUgwWFpPMUhZLXJkby1yeEVDZHpFUXB2OQ?oc=5",
+      "published": "Mon, 28 Dec 2026 00:24:37 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "summary": "终极目标是亲手下架Claude Code。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/519770.html",
-      "published": "Sun, 27 Dec 2026 02:20:08 +0000",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the boar…",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published": "2026-12-25T21:00:37-05:00",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
-      "summary": "OpenAI要办学校了。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/519708.html",
-      "published": "Sat, 26 Dec 2026 06:43:31 +0000",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
-      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/139.htm",
-      "published": "Sun, 27 Dec 2026 06:47:24 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要",
-      "summary": "IT之家 12 月 27 日消息，据 Business Insider 今日报道，美国音响设备厂商 Bose 首席执行官莉拉 · 斯奈德（Lila Snyder）表示，人工智能的普及已经改变了她与人初次见面时所看重的特质。几年前，斯奈德认为，充分准备是给她留下良好第一印象最可靠的方式。",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/218.htm",
-      "published": "Sun, 27 Dec 2026 10:54:23 GMT",
+      "title": "2026年三大AI实验室16位核心安全研究员集中离职，暴露前沿AI内部减速机制失效",
+      "summary": "来源报道：2026年三大AI实验室16位核心安全研究员集中离职，暴露前沿AI内部减速机制失效",
+      "source": "虎嗅网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZldGYTIyVVJoUjM0dzVyUDZHYmRRNWZVT2hsMkFfMF8zei1jOU9ybF9xVWpBenp1QzZoQ2U1ckpkWVF1YXNkVDMyckdORnljaDZocQ?oc=5",
+      "published": "Sun, 27 Dec 2026 10:06:00 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     }
