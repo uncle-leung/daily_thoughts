@@ -1,0 +1,96 @@
+{
+  "day": "2026-12-29",
+  "collectedAt": "2026-12-29T08:00:00+08:00",
+  "items": [
+    {
+      "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+      "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86278",
+      "published": "Mon, 28 Dec 2026 21:18:23 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "3000 万定制 4 英寸柔性 AMOLED 小方屏，魅族 AI 小方块官宣支持原生 10bit 色深、120Hz 多档高刷",
+      "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已开启预约， 新机定档 1 月 6 日 14:30 发布 。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏， 支持原生 10bit 色深、120Hz 多档高刷 。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/025.htm",
+      "published": "Tue, 29 Dec 2026 05:59:23 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点， 该产品主打 10 万亿参数模型训推 ，是 AI 工厂的算力底座。据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/933.htm",
+      "published": "Tue, 29 Dec 2026 03:09:46 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+      "summary": "IT之家 12 月 29 日消息，消息源 @i冰宇宙 今天（12 月 29 日）在 X 平台发布推文， 对三星 Galaxy S27 Ultra 的 3 倍成像表现表达不满，称其“令人失望”。他指出，这款手机的 3 倍画面由 HP6 主摄通过数码变焦实现，成像出现涂抹感、过度锐化和明显噪点。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/977.htm",
+      "published": "Tue, 29 Dec 2026 03:58:09 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "谁能看到你的ChatGPT聊天记录，如何退出模型训练",
+      "summary": "Pasquale Pillitteri。",
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVVZX2NTZnhFN1puMEtENDBDQ1BCMklrdkNESFpIVzBsc25hWWE0Wmp6LUFNVFN6eVN2d1V2UlR4b0pXS3F4MG95Q2NjVGRiWUVTU29kaXdpWFdxb2VNc0VHZ0pMbFZmUm1NLUV2Vmh6TFRlNERrNzA0UFQ5bzBDeDBSczdVTXFhb19wWThhWTlkZVY1MzFibFNjOGZ2QzM5eXlfWGNjclo4TXZDWnYtNjFn?oc=5",
+      "published": "Mon, 28 Dec 2026 23:45:36 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "published": "Mon, 28 Dec 2026 02:58:09 +0000",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86281",
+      "published": "Tue, 29 Dec 2026 13:37:33 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+      "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86269",
+      "published": "Sun, 27 Dec 2026 20:07:29 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in。",
+      "source": "Google AI",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "Mon, 28 Dec 2026 16:00:00 +0000",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "来源报道：I’m ready to hand my inbox over to AI",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T11:33:04-05:00",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    }
+  ]
+}

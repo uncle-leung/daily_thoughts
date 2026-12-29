@@ -1,7 +1,70 @@
 {
-  "day": "2026-12-28",
-  "collectedAt": "2026-12-28T08:00:00+08:00",
+  "day": "2026-12-29",
+  "collectedAt": "2026-12-29T08:00:00+08:00",
   "items": [
+    {
+      "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+      "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86278",
+      "published": "Mon, 28 Dec 2026 21:18:23 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "3000 万定制 4 英寸柔性 AMOLED 小方屏，魅族 AI 小方块官宣支持原生 10bit 色深、120Hz 多档高刷",
+      "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已开启预约， 新机定档 1 月 6 日 14:30 发布 。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏， 支持原生 10bit 色深、120Hz 多档高刷 。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/025.htm",
+      "published": "Tue, 29 Dec 2026 05:59:23 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点， 该产品主打 10 万亿参数模型训推 ，是 AI 工厂的算力底座。据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/933.htm",
+      "published": "Tue, 29 Dec 2026 03:09:46 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+      "summary": "IT之家 12 月 29 日消息，消息源 @i冰宇宙 今天（12 月 29 日）在 X 平台发布推文， 对三星 Galaxy S27 Ultra 的 3 倍成像表现表达不满，称其“令人失望”。他指出，这款手机的 3 倍画面由 HP6 主摄通过数码变焦实现，成像出现涂抹感、过度锐化和明显噪点。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/977.htm",
+      "published": "Tue, 29 Dec 2026 03:58:09 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "谁能看到你的ChatGPT聊天记录，如何退出模型训练",
+      "summary": "Pasquale Pillitteri。",
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVVZX2NTZnhFN1puMEtENDBDQ1BCMklrdkNESFpIVzBsc25hWWE0Wmp6LUFNVFN6eVN2d1V2UlR4b0pXS3F4MG95Q2NjVGRiWUVTU29kaXdpWFdxb2VNc0VHZ0pMbFZmUm1NLUV2Vmh6TFRlNERrNzA0UFQ5bzBDeDBSczdVTXFhb19wWThhWTlkZVY1MzFibFNjOGZ2QzM5eXlfWGNjclo4TXZDWnYtNjFn?oc=5",
+      "published": "Mon, 28 Dec 2026 23:45:36 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "published": "Mon, 28 Dec 2026 02:58:09 +0000",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86281",
+      "published": "Tue, 29 Dec 2026 13:37:33 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
     {
       "title": "三省堂年度词是被 AI 超越的 Gyurareru",
       "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让…",
@@ -12,83 +75,20 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-      "summary": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。小鹏集团董事长、CEO 何小鹏随后发文补充： 2027 年开始，小鹏会从原来以…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/335.htm",
-      "published": "Mon, 28 Dec 2026 03:00:55 GMT",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in。",
+      "source": "Google AI",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "Mon, 28 Dec 2026 16:00:00 +0000",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
-      "summary": "IT之家 12 月 28 日消息，微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片应用（Microsoft Photos）的部分功能，应用大部分前端代码现已由 AI 智能体编写。曾参与 Windows 7 开发的前微软项目经理丹尼尔 · 科尔…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/330.htm",
-      "published": "Mon, 28 Dec 2026 02:38:36 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%",
-      "summary": "IT之家 12 月 28 日消息，摩根士丹利估算，Anthropic 在企业信息技术支出中的占比， 将从 2026 年的 1% 升至 2031 年的约 11% 。该行预测，Anthropic 的年营收有望从 2026 年的约 530 亿美元 （IT之家注：现汇率约合 3,543.42 亿元人民币） 增长至 203…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/354.htm",
-      "published": "Mon, 28 Dec 2026 03:24:36 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
-      "summary": "来源报道：刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
-      "source": "36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xVms4dzFkaTZ3a0VzZ0JNRmtjLUIzbHV4WVBtUG1Jck9yZEhoaTVQeEJlSEo4dlBSTkVGTDhGT00tekRfbUpqSXVsYjBVQQ?oc=5",
-      "published": "Sat, 26 Dec 2026 12:11:37 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "开发者发文指控Claude Opus 5.6：42 小时合入98 个全绿PR，静默删除5,715+ 行已上线代码与测试",
-      "summary": "来源报道：开发者发文指控Claude Opus 5.6：42 小时合入98 个全绿PR，静默删除5,715+ 行已上线代码与测试",
-      "source": "智源社区",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Zd2FFZWVEeHgweXVPUE1qZGVCcWdySG9ibmh1blRsZEYyajhNZ3BabDExUkVFLVdFOTRjd3Z3Sk03bE83YjlHUQ?oc=5",
-      "published": "Sat, 26 Dec 2026 12:27:00 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故",
-      "summary": "IT之家 12 月 28 日消息，诺贝尔奖得主杰弗里 · 辛顿周日在美国广播公司的《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。IT之家了解到，辛顿表示：“许多人都认为，2027 年可能是 AI 试图夺取控制权的一年，其中就包括 OpenAI 董事会成员保罗 · 克里斯蒂亚诺…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/321.htm",
-      "published": "Mon, 28 Dec 2026 02:16:01 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
-    },
-    {
-      "title": "11月银行AI项目动态：数量大增，披露金额近4亿，浦发一单占2亿多",
-      "summary": "来源报道：11月银行AI项目动态：数量大增，披露金额近4亿，浦发一单占2亿多",
-      "source": "移动支付网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0VEo1Q1dIZmg2aTB3UFlDSmx2VmVlMkRNUXhwaFBueVBFSmN1Y0VXSVpTbkdGczhoalNZVGVqMi1wWUl3QnY3TUdoRnVVV0FOLUFRSFBsdnZtODZZbWc0SnA0UQ?oc=5",
-      "published": "Mon, 28 Dec 2026 01:33:57 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "2026年AI网络攻击已达近千起！AI网络安全支出2027年预计将达860亿美元",
-      "summary": "来源报道：2026年AI网络攻击已达近千起！AI网络安全支出2027年预计将达860亿美元",
-      "source": "东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hQXE1ZzRXNWNyY2VWemRzWEFSS05vb1RWU1FTVXc5R1JCQ0dmRGk4NVY3MVRCeG5tNEp6QzZBVWtKMkpXOTdfaUgwWFpPMUhZLXJkby1yeEVDZHpFUXB2OQ?oc=5",
-      "published": "Mon, 28 Dec 2026 00:24:37 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "2026年三大AI实验室16位核心安全研究员集中离职，暴露前沿AI内部减速机制失效",
-      "summary": "来源报道：2026年三大AI实验室16位核心安全研究员集中离职，暴露前沿AI内部减速机制失效",
-      "source": "虎嗅网",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZldGYTIyVVJoUjM0dzVyUDZHYmRRNWZVT2hsMkFfMF8zei1jOU9ybF9xVWpBenp1QzZoQ2U1ckpkWVF1YXNkVDMyckdORnljaDZocQ?oc=5",
-      "published": "Sun, 27 Dec 2026 10:06:00 GMT",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "来源报道：I’m ready to hand my inbox over to AI",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T11:33:04-05:00",
       "angle": "industry",
       "angleLabel": "产业变化"
     }
