@@ -1,0 +1,68 @@
+每日想法 · 2026-12-29 17:00（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-29 17:00 上海时间
+
+1. [世间 · World] 特朗普：俄乌将交换1400名战俘 31日开始新年停火
+EN: Trump: Russia and Ukraine will exchange 1,400 prisoners of war and start a New Year’s ceasefire on the 31st
+观察者网报道，特朗普：俄乌将交换1400名战俘 31日开始新年停火。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: Observer.com reported that Trump: Russia and Ukraine will exchange 1,400 prisoners of war and start a New Year's ceasefire on the 31st. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: ceasefire 停火 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 微软将 AI 辅助开发的照片应用称之为 VibePhotos
+EN: Microsoft calls its AI-assisted photo app VibePhotos
+Solidot报道，微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reported that Microsoft's official blog recently admitted that the Gallery function of the built-in photo application in Windows 11 was restructured using AI. It initially used Claude Code and later switched to GitHub Copilot. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] 好莱坞拍了部电影讽刺奥尔特曼！片方点名邀请OpenAI员工来看
+EN: Hollywood made a movie that satirized Altman! The film crew invited OpenAI employees to watch by name
+驱动之家报道，好莱坞拍了部电影讽刺奥尔特曼，片方点名邀请OpenAI员工来看。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Drive Home reported that Hollywood made a movie to satirize Altman, and the film crew invited OpenAI employees to watch it by name. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [人生 · Life] 粤港澳联合发布大湾区养老服务消费需求调查报告
+EN: Guangdong, Hong Kong and Macao jointly release a survey report on consumer demand for elderly care services in the Greater Bay Area
+国务院港澳事务办公室报道，粤港澳联合发布大湾区养老服务消费需求调查报告。老龄化不是一个远处的统计，它会变成照护、岗位和公共支出的安排。家里若有老人，把一次体检或一次陪诊写进这个月，比把这组数字再看一遍更有用。
+EN: The Hong Kong and Macao Affairs Office of the State Council reported that Guangdong, Hong Kong and Macao jointly released a survey report on consumer demand for elderly care services in the Greater Bay Area. An aging population is not a statistic in the distance. It becomes arrangements for care, jobs, and public spending. If there is an older person at home, put one checkup or one visit with them on this month's calendar. That is more useful than reading the numbers again.
+生词: elder care 养老 · investigation 调查 · aging population 老龄化 · job 岗位
+
+5. [世间 · World] 伊朗讽刺美国直接谈判提议：不谈制裁和封锁，算什么外交？
+EN: Iran mocks the U.S. proposal for direct negotiations: What is diplomacy if we don’t talk about sanctions and blockades?
+21财经报道，伊朗讽刺美国直接谈判提议：不谈制裁和封锁，算什么外交。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: 21 Finance reported that Iran satirized the U.S. proposal for direct negotiations: What is diplomacy if we don’t talk about sanctions and blockades. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: sanctions 制裁 · diplomacy 外交 · election 选举 · conflict 冲突
+
+6. [知识 · Knowledge] Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人
+EN: Generation Z, AI and tarot cards: young people seeking connections through chatbots
+BBC中文报道，使用人工智能进行塔罗牌占卜，是否已过于偏离这项活动所依循的传统，甚至构成对传统的不敬。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that the use of artificial intelligence for tarot card divination has deviated too far from the tradition of this activity and even constitutes disrespect for tradition. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+7. [知识 · Knowledge] 特朗普称不会签署晶片出口管制法案「免损中美关系」
+EN: Trump says he won't sign chip export control bill 'without damaging Sino-U.S. relations'
+BBC中文报道，唐纳德·特朗普表示，这项法案将损害美国与中国的关系，但他仍会允许法案在没有他签署的情况下继续推进。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that Donald Trump said the bill would harm U.S. relations with China, but he would still allow the bill to move forward without his signature. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: export controls 出口管制
+
+8. [知识 · Knowledge] 香港资料外泄事故激增，AI如何改变网络攻击？
+EN: Data breach incidents surge in Hong Kong. How does AI change cyber attacks?
+BBC中文报道，有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: BBC Chinese reported that some experts warned that the current wave of data leaks is only the first wave of cyber attacks, and there may be a second wave of attacks targeting financial institutions in the future. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+9. [知识 · Knowledge] 2026台湾年终回顾：安全压力持续、AI热潮带动经济、九合一选举
+EN: 2026 Taiwan year-end review: Security pressure continues, AI boom drives economy, 9-in-1 election
+BBC报道，2026台湾年终回顾：安全压力持续、AI热潮带动经济、九合一选举。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC reported that Taiwan’s year-end review of 2026: continued security pressure, AI boom driving the economy, and nine-in-one elections. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: election 选举 · model 模型
+
+10. [知识 · Knowledge] 2026品区·年度词｜“开源”徐汇，从人工智能发展路径到城区治理模式创新
+EN: 2026 Pinqu·Word of the Year | "Open Source" Xuhui, from the development path of artificial intelligence to the innovation of urban governance model
+上观报道，2026品区·年度词｜“开源”徐汇，从人工智能发展路径到城区治理模式创新。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: Shangguan reported that 2026 Pinqu·Word of the Year | "Open Source" Xuhui, from the development path of artificial intelligence to the innovation of urban governance model. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: open source 开源 · artificial intelligence 人工智能
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:00 和 17:00（上海时间）更新到页面。

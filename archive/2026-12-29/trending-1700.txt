@@ -1,0 +1,295 @@
+GitHub 热门项目 · 2026-12-29 17:00（上海）
+
+排名来自 GitHub Trending 官方榜，按该时段新增 Star 排序。每条用两三句话说明这个项目是做什么的。
+整理时间：2026-12-29 17:00 上海时间
+
+## 今日热门
+
+1. 0x0funky/agent-sprite-forge
+   代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。
+   Python · 12,443 Star · 1,034 Fork · 今日 +2,028 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+2. BitterSecurity/Decepticon
+   红队自主黑客代理。状态是公共源状态，而不是发布日期。
+   Python · 29,651 Star · 5,229 Fork · 今日 +2,514 Star
+   https://github.com/BitterSecurity/Decepticon
+
+3. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 23,441 Star · 3,041 Fork · 今日 +1,223 Star
+   https://github.com/Thysrael/Horizon
+
+4. thisnick/agent-wechat
+   Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端。代理微信是一个独立的项目。
+   Rust · 4,942 Star · 2,059 Fork · 今日 +1,875 Star
+   https://github.com/thisnick/agent-wechat
+
+5. shinyobjectz/raea
+   渲染任何引擎：告诉你的人工智能要做什么。视频、动态图形、3D 和游戏（如 React 和 TypeScript）在您自己的 GPU 上渲染。Rust + Bevy、macOS、Linux 和 Windows。
+   TypeScript · 7,294 Star · 575 Fork · 今日 +222 Star
+   https://github.com/shinyobjectz/raea
+
+6. infiniflow/ragflow
+   RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。RAGFlow 是一款领先的开源检索增强生成 (RAG) 引擎，它将尖端的 RAG 与 Agent 功能相融合，为大型语言模型创建卓越的上下文层。
+   Go · 96,483 Star · 11,833 Fork · 今日 +273 Star
+   https://github.com/infiniflow/ragflow
+
+7. Panniantong/Agent-Reach
+   让您的智能体有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。
+   Python · 129,827 Star · 11,668 Fork · 今日 +1,682 Star
+   https://github.com/Panniantong/Agent-Reach
+
+8. mattpocock/skills
+   真正工程师的技能，直接来自我的 .agents 目录。您和代理之间存在沟通鸿沟。
+   Shell · 360,364 Star · 30,502 Fork · 今日 +1,073 Star
+   https://github.com/mattpocock/skills
+
+9. pbakaus/impeccable
+   编程智能体的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。评论 |批评是评分的用户体验审查。
+   Rust · 132,662 Star · 8,139 Fork · 今日 +528 Star
+   https://github.com/pbakaus/impeccable
+
+10. HeyPuter/everything
+   我们正在从头开始重建和开源世界软件。Everything Project 是从头开始重建和开源世界软件的努力。
+   JavaScript · 16,775 Star · 1,641 Fork · 今日 +865 Star
+   https://github.com/HeyPuter/everything
+
+11. NousResearch/hermes-agent
+   与您一起成长的智能体。如果您的防病毒软件（Bitdefender、Windows Defender 等）从 Hermes bin 文件夹 (%LOCALAPPDATA%\hermes\bin\uv.exe) 隔离 uv.exe，则这是误报。
+   Python · 277,258 Star · 63,776 Fork · 今日 +365 Star
+   https://github.com/NousResearch/hermes-agent
+
+## 本周热门
+
+1. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 23,441 Star · 3,041 Fork · 本周 +6,163 Star
+   https://github.com/Thysrael/Horizon
+
+2. NVIDIA/NOCA
+   NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。NOCA 是一个实验工具包，供研究人员研究智能体跨桌面应用程序、浏览器和终端的安全计算机使用。
+   Python · 14,330 Star · 1,291 Fork · 本周 +7,304 Star
+   https://github.com/NVIDIA/NOCA
+
+3. kalil0321/reverse-api-engineer
+   将任何网站逆向工程转换为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。
+   Python · 15,191 Star · 1,427 Fork · 本周 +7,825 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+4. 0x0funky/agent-sprite-forge
+   代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。
+   Python · 12,443 Star · 1,034 Fork · 本周 +3,153 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+5. hacksider/Deep-Live-Cam
+   实时换脸和一键视频深度换脸，只需一张图像。
+   Python · 103,161 Star · 14,964 Fork · 本周 +2,978 Star
+   https://github.com/hacksider/Deep-Live-Cam
+
+6. Leonxlnx/cinetic
+   在您的编程智能体的指导下，通过代码进行电影放映和动作设计。Cinematic Studio 是一种针对编程智能体的动作设计技能。
+   TypeScript · 15,621 Star · 997 Fork · 本周 +6,968 Star
+   https://github.com/Leonxlnx/cinetic
+
+7. google/GNM
+   从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。
+   Python · 11,310 Star · 1,042 Fork · 本周 +5,340 Star
+   https://github.com/google/GNM
+
+8. nextlevelbuilder/ui-ux-pro-max-skill
+   一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。v2.0 的旗舰功能是设计系统生成器 - 一种人工智能驱动的推理引擎，可以分析您的项目需求并在几秒钟内生成完整的定制设计系统。
+   Python · 175,550 Star · 18,175 Fork · 本周 +8,272 Star
+   https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+9. mlflow/mlflow
+   适用于代理、大型语言模型和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。MLflow 是最大的面向代理、大型语言模型和 ML 模型的开源 AI 工程平台。
+   Python · 30,844 Star · 6,878 Fork · 本周 +1,426 Star
+   https://github.com/mlflow/mlflow
+
+10. fastrepl/anarlog
+   用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。anarlog 是 Granola 的开源替代品。
+   Rust · 15,294 Star · 1,109 Fork · 本周 +2,923 Star
+   https://github.com/fastrepl/anarlog
+
+11. Panniantong/Agent-Reach
+   让您的智能体有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。
+   Python · 129,827 Star · 11,668 Fork · 本周 +5,726 Star
+   https://github.com/Panniantong/Agent-Reach
+
+12. Gamer92000/echo-dot-assist
+   将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个讲 ESPHome 或怀俄明州的小型 C 守护进程取代 Alexa。通过音乐助手、蓝牙扬声器和代理进行多房间音乐，无需云。
+   C · 4,499 Star · 402 Fork · 本周 +1,556 Star
+   https://github.com/Gamer92000/echo-dot-assist
+
+13. sergebulaev/linkedin-skills
+   克劳德的 LinkedIn 技能。12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。Creative Content Crafts 的内容工程。
+   Python · 9,322 Star · 1,209 Fork · 本周 +1,953 Star
+   https://github.com/sergebulaev/linkedin-skills
+
+14. HKUDS/Vibe-Trading
+   “Vibe-Trading：您的个人交易代理”。
+   Python · 44,792 Star · 6,993 Fork · 本周 +3,228 Star
+   https://github.com/HKUDS/Vibe-Trading
+
+15. BitterSecurity/Decepticon
+   红队自主黑客代理。状态是公共源状态，而不是发布日期。
+   Python · 29,651 Star · 5,229 Fork · 本周 +5,795 Star
+   https://github.com/BitterSecurity/Decepticon
+
+## 本月热门
+
+1. BitterSecurity/Decepticon
+   红队自主黑客代理。状态是公共源状态，而不是发布日期。
+   Python · 29,651 Star · 5,229 Fork · 本月 +20,027 Star
+   https://github.com/BitterSecurity/Decepticon
+
+2. google-gemini/demolab
+   用于构建和重现 Gemini 模型演示的技能、提示和脚本。
+   JavaScript · 11,821 Star · 734 Fork · 本月 +9,950 Star
+   https://github.com/google-gemini/demolab
+
+3. jesdga95/basalt
+   针对 NVIDIA Blackwell 优化的本地推理引擎。Basalt 是适用于大型语言模型的本地推理引擎：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27B、Qwen4-35B-A3B、Qwen3.6-35B-A3B（选择加入）、Hy4.1-flash、Hy4-flash、Inkling 2 Mini、ERNIE-5.5-Flash、Gemma。
+   C++ · 10,933 Star · 1,902 Fork · 本月 +8,430 Star
+   https://github.com/jesdga95/basalt
+
+4. BaaRai/ARTEX
+   ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。Autumn-27/ARTEX、AGPL-3.0 的社区延续。
+   Go · 57,621 Star · 20,636 Fork · 本月 +32,080 Star
+   https://github.com/BaaRai/ARTEX
+
+5. stablyai/orca
+   Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+   TypeScript · 222,417 Star · 14,523 Fork · 本月 +76,969 Star
+   https://github.com/stablyai/orca
+
+6. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 27,847 Star · 2,624 Fork · 本月 +8,515 Star
+   https://github.com/langbot-app/LangBot
+
+7. openai/plugins
+   OpenAI 插件。
+   JavaScript · 13,527 Star · 1,569 Fork · 本月 +5,116 Star
+   https://github.com/openai/plugins
+
+8. VoltAgent/awesome-design-md
+   流行品牌设计系统的 DESIGN.md 文件分析集合。将一个放入您的项目中，让编程智能体生成匹配的 UI。DESIGN.md 是一个纯文本设计系统文档，AI 代理可以读取该文档来生成一致的 UI。
+   未标注语言 · 148,564 Star · 15,751 Fork · 本月 +18,612 Star
+   https://github.com/VoltAgent/awesome-design-md
+
+9. google-gemini/gemini-skills
+   Gemini API、SDK 和模型/代理交互的技能。
+   Python · 8,629 Star · 842 Fork · 本月 +3,743 Star
+   https://github.com/google-gemini/gemini-skills
+
+10. mksglu/context-mode
+   免费的本地插件，可将工具输出保留在编程智能体的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。
+   JavaScript · 45,143 Star · 2,969 Fork · 本月 +10,685 Star
+   https://github.com/mksglu/context-mode
+
+11. p-e-w/heretic
+   免训练语言模型修改：消除审查、抑制言论、减少阿谀奉承等。Heretic 是一款独特的工具，可让您执行只有拥有大量计算能力的公司通常才会执行的操作：*修改*而不仅仅是运行语言模型。
+   Python · 50,319 Star · 11,565 Fork · 本月 +6,892 Star
+   https://github.com/p-e-w/heretic
+
+12. ccch1mneyyy/dsh-Go
+   dsh-go — DeepSeek framework Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。DSH Go 是一个基于 DeepSeek 框架构建的免费开源社区客户端。
+   Dart · 84,455 Star · 3,496 Fork · 本月 +51,425 Star
+   https://github.com/ccch1mneyyy/dsh-Go
+
+13. MengTo/Skills
+   使用 Codex、Claude、Cursor 和其他 AI 编程智能体的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。
+   HTML · 14,581 Star · 1,487 Fork · 本月 +5,983 Star
+   https://github.com/MengTo/Skills
+
+14. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 23,441 Star · 3,041 Fork · 本月 +7,322 Star
+   https://github.com/Thysrael/Horizon
+
+15. thesysdev/openui
+   生成式 UI 的开放标准。OpenUI 是一个全栈、与框架无关的生成式 UI 框架，围绕紧凑的流优先语言构建。
+   TypeScript · 28,356 Star · 1,835 Fork · 本月 +12,373 Star
+   https://github.com/thesysdev/openui
+
+## 中文社区今日热门
+
+1. zhayujie/CowAgent
+   Open-source personal AI assistant & Agent framework.计划任务，运行工具和技能，利用记忆和知识进行自我进化。多智能体、多模式、多渠道。轻量级、可扩展、单行安装。
+   Python · 48,585 Star · 10,524 Fork · 今日 +29 Star
+   https://github.com/zhayujie/CowAgent
+
+2. ProletRevDicta/Prolet
+   关于GPCR的历史文献（中文）（感谢RC MR HR等同志）。
+   HTML · 2,033 Star · 505 Fork · 今日 +20 Star
+   https://github.com/ProletRevDicta/Prolet
+
+3. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 27,847 Star · 2,624 Fork · 今日 +248 Star
+   https://github.com/langbot-app/LangBot
+
+4. 521xueweihan/HelloGitHub
+   分享 GitHub 上有趣、入门级的开源项目。
+   Python · 199,321 Star · 13,635 Fork · 今日 +319 Star
+   https://github.com/521xueweihan/HelloGitHub
+
+5. jeecgboot/JeecgBoot
+   一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座。权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。JeecgBoot 是一款免费开源的 AI 低代码开发平台，以 低代码开发、AI 应用平台和 AI 知识库 为核心能力。
+   Java · 48,926 Star · 16,209 Fork · 今日 +29 Star
+   https://github.com/jeecgboot/JeecgBoot
+
+6. AstrBotDevs/AstrBot
+   在聊天工具中打造你想要的 AI Agent。
+   Python · 48,980 Star · 3,919 Fork · 今日 +55 Star
+   https://github.com/AstrBotDevs/AstrBot
+
+7. cxasm/notepad--
+   一个支持windows/linux/mac的文本编辑器，目标是做中国人自己的编辑器，来自中国。Notepad--是一个轻量级文本编辑器软件,可以支持Win/Linux/Mac平台。
+   C++ · 10,867 Star · 429 Fork · 今日 +6 Star
+   https://github.com/cxasm/notepad--
+
+8. wangrongding/wechat-bot
+   适用于 Telegram、WhatsApp、Lark 和微信的多平台 IM AI 代理。连接 ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi 进行自动回复、社区分析、联系人管理和不活跃好友检测。Tongyi Qianwen is an AI service from Alibaba Cloud。
+   JavaScript · 11,801 Star · 1,336 Fork · 今日 +18 Star
+   https://github.com/wangrongding/wechat-bot
+
+9. YunaiV/ruoyi-vue-pro
+   官方推荐 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。
+   Java · 41,215 Star · 8,795 Fork · 今日 +20 Star
+   https://github.com/YunaiV/ruoyi-vue-pro
+
+10. LorisYounger/VPet
+   虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序。虚拟桌宠模拟器是一款桌宠软件,支持各种互动投喂等。
+   C# · 7,427 Star · 718 Fork · 今日 +10 Star
+   https://github.com/LorisYounger/VPet
+
+11. hugo2046/QuantsPlaybook
+   量化研究-券商金工研报复现。
+   Jupyter Notebook · 7,122 Star · 1,576 Fork · 今日 +17 Star
+   https://github.com/hugo2046/QuantsPlaybook
+
+12. higress-group/higress
+   人工智能网关| AI原生API网关。Higress 是一个基于 Istio 和 Envoy 的云原生 API 网关，可以使用 Go/Rust/JS 编写的 Wasm 插件进行扩展。
+   Go · 10,049 Star · 1,450 Fork · 今日 +5 Star
+   https://github.com/higress-group/higress
+
+13. JoeanAmier/TikTokDownloader
+   抖音 / TikTok 平台作品下载/数据采集工具。
+   JavaScript · 18,427 Star · 2,945 Fork · 今日 +31 Star
+   https://github.com/JoeanAmier/TikTokDownloader
+
+14. lxgw/LxgwWenKai
+   一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。这是一款有着日本教科书体风格的字体，兼有仿宋和楷体的特点。
+   Python · 27,729 Star · 681 Fork · 今日 +23 Star
+   https://github.com/lxgw/LxgwWenKai
+
+15. smartdns/smartdns
+   一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验。SmartDNS 是一个运行在本地的 DNS 服务器。它接受来自本地客户端的 DNS 查询请求。
+   C · 11,583 Star · 1,257 Fork · 今日 +15 Star
+   https://github.com/smartdns/smartdns
+
+每天 08:00 和 17:00（上海时间）更新到页面。
+来源：https://github.com/trending
