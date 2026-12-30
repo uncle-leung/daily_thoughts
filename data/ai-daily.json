@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-29",
-  "collectedAt": "2026-12-29T17:00:00+08:00",
+  "day": "2026-12-30",
+  "collectedAt": "2026-12-30T08:00:00+08:00",
   "items": [
     {
       "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
@@ -12,20 +12,11 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
-      "summary": "IT之家 12 月 29 日消息，乐享科技旗下 Zeroth 元点机器人今日在苏州举行 5,000 台人形机器人量产下线交付仪式。官方表示，这一节点标志着 元点 M1 成为全球首款达成这一量产规模的消费级人形机器人 。",
+      "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
+      "summary": "IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章， 称 AI 冲击传统软件行业，“软件时代”正走向终结。IT之家查询公开资料，史密斯是来自爱尔兰的独立苹果平台开发者，有超过 25 年的开发经验，在苹…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/049/430.htm",
-      "published": "Tue, 29 Dec 2026 14:56:05 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起",
-      "summary": "IT之家 12 月 29 日消息，影驰 (GALAX) 今日宣布两款基于 AMD 锐龙 AI Max+ 395 处理器的同德 (Palit) 桌面 AI 工作站上市。XTR Station 395：64GB LPDDR5X-8000 + 1TB SSD， 首发价 13,999 元 ； XTR Station 39…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/049/372.htm",
-      "published": "Tue, 29 Dec 2026 11:44:41 GMT",
+      "link": "https://www.ithome.com/1/049/498.htm",
+      "published": "Wed, 30 Dec 2026 02:36:33 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -39,11 +30,20 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
-      "summary": "来源报道：刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
-      "source": "36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xVms4dzFkaTZ3a0VzZ0JNRmtjLUIzbHV4WVBtUG1Jck9yZEhoaTVQeEJlSEo4dlBSTkVGTDhGT00tekRfbUpqSXVsYjBVQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 06:07:32 GMT",
+      "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+      "summary": "IT之家 12 月 30 日消息，消息源 @jaykihn0 昨日（12 月 29 日）在 X 平台发布推文，爆料称英特尔 Nova Lake（即酷睿 Ultra 4000 系列）的第六代 NPU（NPU 6）有望将支持超频， 频率可按 50 MHz 步长逐级调整。IT之家援引推文介绍，NPU 6 配备 4 个计…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/461.htm",
+      "published": "Wed, 30 Dec 2026 00:55:54 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
+      "summary": "IT之家 12 月 30 日消息，月之暗面今天（12 月 30 日）发布“Kimi 生命科学”套件，已在 Kimi Work 和 Kimi.com 同步上线。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/575.htm",
+      "published": "Wed, 30 Dec 2026 03:28:49 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
@@ -57,40 +57,40 @@
       "angleLabel": "工具用法"
     },
     {
-      "title": "国会大型科技计划指南",
-      "summary": "民主党人在 2026 年中期选举中谈论了一场关于大型科技和人工智能监管的重大游戏。到 1 月 3 日，他们将有机会将这些计划付诸实施……",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "published": "2026-12-29T09:17:59-05:00",
+      "title": "曾骗过 ChatGPT 的加密货币挖矿行动，如今盯上 Claude Code 和 Cursor 的登录凭据",
+      "summary": "来源报道：曾骗过 ChatGPT 的加密货币挖矿行动，如今盯上 Claude Code 和 Cursor 的登录凭据",
+      "source": "CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW5iclpsSGhQMUptMl96QTNDcGN5ejYxMDhPTzRsbVFmMVNvOVdMbnNtVjVCX0Vzc0N3cHoyS3ZHWExSWHk0dlhSMHdYT2VjTU5Jcm4tM25PTTFMODY3VGhEQlpmaEtCQUVWNE5UOG4zNVFfUGc3YWtLV3hDaVo1STRpN3pYZ19ObE92RlZ6SWtpS3B3eVprSTY4SUt2SkJJV1llMmVSX1gxRk5NcTlpTXI5WjlWQXAxem5MNmRrTVF6VmJpZ1RB?oc=5",
+      "published": "Tue, 29 Dec 2026 07:05:23 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86291",
+      "published": "Tue, 29 Dec 2026 23:02:49 +0800",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
-      "summary": "IT之家 12 月 29 日消息，据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡部分 AI 算力限制，现在可以启用 Ada Lovelace 架构 GPU 上原本被屏蔽的流式多处理器（SM），使部分用户获得更多 CU…",
+      "title": "AI 降本增效已烧到最高管理层：澳洲一公司宣布 CEO 离职，AI 顶上",
+      "summary": "IT之家 12 月 30 日消息，科技媒体 Business Insider 昨日（12 月 29 日）发布博文，报道称澳大利亚投资机构 Scalare Partners 在 CEO 离职后决定暂不补位， 交由 AI 辅助 4 位合伙人分担其职责。根据 Scalare 向监管部门提交的文件，其首席执行官卡罗琳 ·…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/049/406.htm",
-      "published": "Tue, 29 Dec 2026 13:15:25 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
+      "link": "https://www.ithome.com/1/049/468.htm",
+      "published": "Wed, 30 Dec 2026 01:25:47 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
     },
     {
-      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy…",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86281",
-      "published": "Tue, 29 Dec 2026 13:37:33 +0800",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "通过搜索坚持 2027 年决心的 6 种方法",
-      "summary": "了解 AI 模式、实时搜索、个人智能和 Google Flights 如何帮助您解决新年决心。",
-      "source": "Google AI",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "published": "Mon, 28 Dec 2026 16:00:00 +0000",
-      "angle": "industry",
-      "angleLabel": "产业变化"
+      "title": "AI 魔法对轰：企业用 AI 折磨消费者，人类客服被用户 AI 逼疯",
+      "summary": "IT之家 12 月 30 日消息，彭博社 12 月 28 日发布博文，报道称伴随着 AI 智能体普及， 越来越多的客服人员发现，电话或聊天窗口另一端的“客户”其实是机器人，这让客服工作增加了新的难题。报道称过去一年，能执行现实操作的智能体（Agent）从概念走向落地。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/472.htm",
+      "published": "Wed, 30 Dec 2026 01:40:57 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
     }
   ]
 }
