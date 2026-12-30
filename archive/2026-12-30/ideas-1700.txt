@@ -1,0 +1,68 @@
+每日想法 · 2026-12-30 17:00（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-30 17:00 上海时间
+
+1. [知识 · Knowledge] 主流媒体的评论版面出现越来越多的 AI 生成内容
+EN: Increasingly more AI-generated content is appearing in the opinion sections of mainstream media outlets.
+Solidot报道，美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容，今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Solidot reports that an increasing amount of AI-generated content is appearing in the opinion and commentary sections (Op-Ed) of U.S. media. This summer, billionaire and former hedge fund manager Stanley Druckenmiller refused to apologize for an AI-generated commentary titled "Let the Bond Market Speak," which he submitted to The Wall Street Journal. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+2. [工作 · Work] Anthropic前员工杰弗里·拉迪什称AI不会淘汰人但会用AI的人将取代你
+EN: Former Anthropic employee Jeffrey Radish said that AI will not eliminate people, but people who can use AI will replace you.
+新浪网报道，Anthropic前员工杰弗里·拉迪什称AI不会淘汰人但会用AI的人将取代你。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: Sina reported that former Anthropic employee Jeffrey Radish said that AI will not eliminate people but people who can use AI will replace you. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+3. [人生 · Life] 平台经济领域首个强制性国家标准发布：平台须严核“幽灵店铺”
+EN: The first mandatory national standard in the platform economy is released: Platforms must strictly review “ghost stores”
+新京报报道，平台经济领域首个强制性国家标准发布：平台须严核“幽灵店铺”。人口、养老、消费和平台规则，正在改写普通人的日程和账单。读的时候找一个具体的人，而不是只记住一个大词；具体了，才知道它离你有多远。
+EN: The Beijing News reported that the first mandatory national standard in the platform economy was released: Platforms must strictly inspect “ghost shops”. Population, elder care, spending, and platform rules are rewriting ordinary schedules and bills. While you read, look for one specific person, not only a big word. Once it is specific, you can tell how far it is from you.
+生词: elder care 养老
+
+4. [健康 · Health] 62岁肠癌晚期肝转移！新型癌症疫苗仅四周期起效，手术发现活癌细胞已“清零”！
+EN: 62-year-old with advanced liver metastasis from intestinal cancer! The new cancer vaccine is effective in only four cycles, and surgery found that viable cancer cells have been "cleared"!
+ByDrug报道，62岁肠癌晚期肝转移，新型癌症疫苗仅四周期起效，手术发现活癌细胞已“清零”。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: ByDrug reported that the 62-year-old had advanced liver metastasis from intestinal cancer. The new cancer vaccine only took effect in four cycles. Surgery found that the viable cancer cells had been "cleared". Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: vaccine 疫苗 · public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+5. [知识 · Knowledge] AI产业强劲拉动全球投资贸易
+EN: AI industry strongly drives global investment and trade
+新华网报道，AI产业强劲拉动全球投资贸易。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: Xinhuanet reported that the AI ​​industry has strongly boosted global investment and trade. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: investment 投资 · trade 贸易 · model 模型
+
+6. [知识 · Knowledge] 特朗普拒签晶片管制法案：对北京示好，还是把台湾当筹码？
+EN: Trump refuses to sign chip control bill: Showing favor to Beijing, or using Taiwan as a bargaining chip?
+BBC中文报道，特朗普（川普）拒绝签署国会通过的晶片出口管制法案，却又不愿否决，并把台湾晶片说成「中国（台湾。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that Trump (Trump) refused to sign the chip export control bill passed by Congress, but was unwilling to veto it, and referred to Taiwanese chips as "China (Taiwan). Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: export controls 出口管制
+
+7. [知识 · Knowledge] 美国战争部广泛使用生成式人工智能，实际成效仍待评估
+EN: Generative AI is widely used by the U.S. War Department, but its actual effectiveness remains to be evaluated
+安全内参报道，美国战争部广泛使用生成式人工智能，实际成效仍待评估。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: Security Insider reported that the U.S. Department of War has made extensive use of generative artificial intelligence, and its actual effectiveness has yet to be evaluated. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+8. [知识 · Knowledge] Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人
+EN: Generation Z, AI and tarot cards: young people seeking connections through chatbots
+BBC中文报道，使用人工智能进行塔罗牌占卜，是否已过于偏离这项活动所依循的传统，甚至构成对传统的不敬。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that the use of artificial intelligence for tarot card divination has deviated too far from the tradition of this activity and even constitutes disrespect for tradition. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · model 模型
+
+9. [知识 · Knowledge] 特朗普称不会签署晶片出口管制法案「免损中美关系」
+EN: Trump says he won't sign chip export control bill 'without damaging Sino-U.S. relations'
+BBC中文报道，唐纳德·特朗普表示，这项法案将损害美国与中国的关系，但他仍会允许法案在没有他签署的情况下继续推进。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that Donald Trump said the bill would harm U.S. relations with China, but he would still allow the bill to move forward without his signature. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: export controls 出口管制
+
+10. [知识 · Knowledge] 香港资料外泄事故激增，AI如何改变网络攻击？
+EN: Data breach incidents surge in Hong Kong. How does AI change cyber attacks?
+BBC中文报道，有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: BBC Chinese reported that some experts warned that the current wave of data leaks is only the first wave of cyber attacks, and there may be a second wave of attacks targeting financial institutions in the future. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:00 和 17:00（上海时间）更新到页面。
