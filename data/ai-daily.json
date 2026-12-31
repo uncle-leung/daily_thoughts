@@ -1,22 +1,22 @@
 {
-  "day": "2026-12-30",
-  "collectedAt": "2026-12-30T17:00:00+08:00",
+  "day": "2026-12-31",
+  "collectedAt": "2026-12-31T08:00:00+08:00",
   "items": [
     {
-      "title": "AI 挑战“数学大统一理论”：约 1800 万行代码、近 100GB 的“神级证明”空降开源社区",
-      "summary": "IT之家 12 月 30 日消息，《科学美国人》12 月 29 日报道，一名匿名 GitHub 用户借助人工智能（AI）， 公开了一份包含约 1,800 万行代码的数学研究成果，声称证明朗兰兹纲领（Langlands program）的大部分内容。IT之家注：朗兰兹纲领也称“数学大统一理论”由数学家罗伯特 · 朗…",
+      "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上， 开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。IT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/049/914.htm",
-      "published": "Wed, 30 Dec 2026 09:20:02 GMT",
+      "link": "https://www.ithome.com/1/050/175.htm",
+      "published": "Thu, 31 Dec 2026 03:13:18 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题",
-      "summary": "IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。中国科学院软件研究所约束求解与决策智能研究中心蔡少伟团队与晞德求索公司联合研发了这一系统。",
+      "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
+      "summary": "IT之家 12 月 31 日消息，散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作， 为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板 。博通与 Frore 合作设计了一款面向 3000W 超…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/049/998.htm",
-      "published": "Wed, 30 Dec 2026 11:10:31 GMT",
+      "link": "https://www.ithome.com/1/050/094.htm",
+      "published": "Thu, 31 Dec 2026 01:19:33 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -30,40 +30,22 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜",
-      "summary": "IT之家 12 月 30 日消息，地平线今日在官方微博发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片单月装机量达到 282002 颗，市场份额达 29.6%，跃居当月中国高阶智驾域控芯片市场首位。地平线表示，在连续 10 个月保持增长后， 该公司首次在这一榜单中拿…",
+      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+      "summary": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并 ，统一推进下一代预训练基座与多平台交付演进。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/007.htm",
-      "published": "Wed, 30 Dec 2026 11:59:05 GMT",
+      "link": "https://www.ithome.com/1/050/217.htm",
+      "published": "Thu, 31 Dec 2026 03:57:32 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "曾利用ChatGPT传播的加密挖矿恶意软件，现瞄准Claude Code和Cursor登录凭证",
-      "summary": "来源报道：曾利用ChatGPT传播的加密挖矿恶意软件，现瞄准Claude Code和Cursor登录凭证",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3YUNnUER4cVlnTVFOcS1OSjBoQTBIbzIxQmtieUJ0TGhqYXQ2WFBIYzBDd0VoQXpaRDdwMlBHLU9QVW5yVk1wRjQyeXBnQVpCOUJNTVZ2OEYwajdpV2EtOG1ZeEtkQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 07:13:40 GMT",
+      "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
+      "summary": "IT之家 12 月 31 日消息，当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 Anthropic 的 Claude Opus 等工具代写代码，做什么软件都不过是一句提示词的事。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/078.htm",
+      "published": "Wed, 30 Dec 2026 23:54:19 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
-    },
-    {
-      "title": "曾骗过 ChatGPT 的加密货币挖矿行动，如今盯上 Claude Code 和 Cursor 的登录凭据",
-      "summary": "来源报道：曾骗过 ChatGPT 的加密货币挖矿行动，如今盯上 Claude Code 和 Cursor 的登录凭据",
-      "source": "CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW5iclpsSGhQMUptMl96QTNDcGN5ejYxMDhPTzRsbVFmMVNvOVdMbnNtVjVCX0Vzc0N3cHoyS3ZHWExSWHk0dlhSMHdYT2VjTU5Jcm4tM25PTTFMODY3VGhEQlpmaEtCQUVWNE5UOG4zNVFfUGc3YWtLV3hDaVo1STRpN3pYZ19ObE92RlZ6SWtpS3B3eVprSTY4SUt2SkJJV1llMmVSX1gxRk5NcTlpTXI5WjlWQXAxem5MNmRrTVF6VmJpZ1RB?oc=5",
-      "published": "Tue, 29 Dec 2026 07:05:23 GMT",
-      "angle": "tools",
-      "angleLabel": "工具用法"
-    },
-    {
-      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人…",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86291",
-      "published": "Tue, 29 Dec 2026 23:02:49 +0800",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
     },
     {
       "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
@@ -75,13 +57,22 @@
       "angleLabel": "思想判断"
     },
     {
-      "title": "Meta 的人工智能负责人称人类“愚蠢”，并预测后人工智能社会将出现人类无法工作的情况",
-      "summary": "Meta 29 岁的人工智能主管 Alexandr Wang 在今年的一次私人活动中对一屋子初创公司创始人表示，他的公司和其他公司正在开发的人工智能......",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "published": "2026-12-29T18:02:50-05:00",
+      "title": "AI用4分钟破解马航MH370之谜？；Grok“蒸馏”Claude 引争议，马斯克炮轰《纽约时报》；Anthropic数据收集门引发信任危机｜AI早班车",
+      "summary": "来源报道：AI用4分钟破解马航MH370之谜？；Grok“蒸馏”Claude 引争议，马斯克炮轰《纽约时报》；Anthropic数据收集门引发信任危机｜AI早班车",
+      "source": "东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOYTJPVy1zXzBDemo2dzBqSHNybzZ3UU0yQ1Eyb241OW9nZ2g1aDBOTEh5dHF6QVlMdWdwanVBcEt0OGI2X1FvUUFNR3otbmdwUExFT09KRnJ3aG9LRU5hTENUV1Bwdw?oc=5",
+      "published": "Thu, 31 Dec 2026 00:55:30 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
+    },
+    {
+      "title": "AI 音乐人在 Spotify 上大量流失听众",
+      "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86295",
+      "published": "Wed, 30 Dec 2026 15:43:47 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
     },
     {
       "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
@@ -89,6 +80,15 @@
       "source": "量子位",
       "link": "https://www.qbitai.com/2026/12/520088.html",
       "published": "Wed, 30 Dec 2026 06:13:28 +0000",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/520116.html",
+      "published": "Wed, 30 Dec 2026 10:13:28 +0000",
       "angle": "industry",
       "angleLabel": "产业变化"
     }

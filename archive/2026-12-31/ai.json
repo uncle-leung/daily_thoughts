@@ -1,0 +1,96 @@
+{
+  "day": "2026-12-31",
+  "collectedAt": "2026-12-31T08:00:00+08:00",
+  "items": [
+    {
+      "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上， 开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。IT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/175.htm",
+      "published": "Thu, 31 Dec 2026 03:13:18 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
+      "summary": "IT之家 12 月 31 日消息，散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作， 为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板 。博通与 Frore 合作设计了一款面向 3000W 超…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/094.htm",
+      "published": "Thu, 31 Dec 2026 01:19:33 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Drucke…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86289",
+      "published": "Tue, 29 Dec 2026 21:16:11 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+      "summary": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并 ，统一推进下一代预训练基座与多平台交付演进。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/217.htm",
+      "published": "Thu, 31 Dec 2026 03:57:32 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
+      "summary": "IT之家 12 月 31 日消息，当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 Anthropic 的 Claude Opus 等工具代写代码，做什么软件都不过是一句提示词的事。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/078.htm",
+      "published": "Wed, 30 Dec 2026 23:54:19 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+      "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86297",
+      "published": "Wed, 30 Dec 2026 18:01:12 +0800",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "AI用4分钟破解马航MH370之谜？；Grok“蒸馏”Claude 引争议，马斯克炮轰《纽约时报》；Anthropic数据收集门引发信任危机｜AI早班车",
+      "summary": "来源报道：AI用4分钟破解马航MH370之谜？；Grok“蒸馏”Claude 引争议，马斯克炮轰《纽约时报》；Anthropic数据收集门引发信任危机｜AI早班车",
+      "source": "东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOYTJPVy1zXzBDemo2dzBqSHNybzZ3UU0yQ1Eyb241OW9nZ2g1aDBOTEh5dHF6QVlMdWdwanVBcEt0OGI2X1FvUUFNR3otbmdwUExFT09KRnJ3aG9LRU5hTENUV1Bwdw?oc=5",
+      "published": "Thu, 31 Dec 2026 00:55:30 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "AI 音乐人在 Spotify 上大量流失听众",
+      "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86295",
+      "published": "Wed, 30 Dec 2026 15:43:47 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/520088.html",
+      "published": "Wed, 30 Dec 2026 06:13:28 +0000",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/520116.html",
+      "published": "Wed, 30 Dec 2026 10:13:28 +0000",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    }
+  ]
+}
