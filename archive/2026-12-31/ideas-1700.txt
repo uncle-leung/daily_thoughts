@@ -1,0 +1,67 @@
+每日想法 · 2026-12-31 17:00（上海）
+
+十条想法，对照今天的时事。每条先给中文，再给学习用英文。
+EN: Ten thoughts. Read the Chinese first, then the English in the green box. The English is a study translation.
+整理时间：2026-12-31 17:00 上海时间
+
+1. [世间 · World] 俄国防部称停火期间乌方违规420次
+EN: The Russian Defense Ministry said that Ukraine violated the rules 420 times during the ceasefire
+Jiemian.com报道，俄国防部称停火期间乌方违规420次。这是远处的局势，不是你今晚要做的决定。值得留下的是一件具体事实：谁在改规则，以及它会不会顺着物价、供应链或你的行业传过来。
+EN: Jiemian.com reported that the Russian Ministry of Defense said that Ukraine violated the rules 420 times during the ceasefire. This is a situation far away, not a decision you have to make tonight. What is worth keeping is one concrete fact: who is changing the rules, and whether that change will reach you through prices, the supply chain, or your own industry.
+生词: ceasefire 停火 · prices 物价 · supply chain 供应链
+
+2. [知识 · Knowledge] 洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI 主管致歉
+EN: Meta AI chief apologizes for leaked recording calling humans 'stupid' and using insulting language
+BBC中文报道，Meta首席AI主管汪滔在私下场合称人类「愚蠢」并使用侮辱性词汇，录音外泄后道歉但他表示言论被断章取义，原意是在探讨AI未来的挑衅性情景。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: BBC Chinese reported that Meta's chief AI director Wang Tao called humans "stupid" and used insulting words in private. After the recording was leaked, he apologized but said his remarks were taken out of context and were intended to discuss provocative scenarios for the future of AI. This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: artificial intelligence 人工智能 · model 模型 · funding 融资
+
+3. [工作 · Work] 曝 Grok 偷偷蒸馏 Claude！SpaceX 员工账号被封禁，马斯克怒怼后放狠话
+EN: Grok is revealed to have secretly distilled Claude! SpaceX employee account banned, Musk made harsh words after being angry
+IT之家报道，曝 Grok 偷偷蒸馏 Claude，SpaceX 员工账号被封禁，马斯克怒怼后放狠话。人手、奖金和岗位都在被重新谈，公司想用更少的人加上工具完成原来的产出。你能准备的，是看清哪一段工作必须由人收尾，而不是跟着每一条裁员消息改一次心情。
+EN: IT House reported that it was revealed that Grok secretly distilled Claude, SpaceX employee accounts were banned, and Musk said harsh words after being angry. Headcount, bonuses, and jobs are all being renegotiated, as companies try to finish the same work with fewer people plus tools. What you can prepare is to see which stretch of the work a person must close, rather than changing your mood with every layoff story.
+生词: job 岗位 · layoffs 裁员
+
+4. [健康 · Health] STTT｜2型糖尿病如何影响结直肠癌进展？多组学揭示肿瘤代谢重编程与免疫微环境重塑- 良医汇
+EN: STTT｜How does type 2 diabetes affect the progression of colorectal cancer? Multi-omics reveals tumor metabolic reprogramming and immune microenvironment remodeling - Good Doctors Collection
+肿瘤资讯报道，STTT｜2型糖尿病如何影响结直肠癌进展，多组学揭示肿瘤代谢重编程与免疫微环境重塑- 良医汇。把它当成研究和公共卫生信息，而不是给你的处方。能带走的仍是已经靠得住的做法：睡眠、走路，以及该问医生的事不要问评论区。
+EN: Cancer Information Report, STTT｜How type 2 diabetes affects the progression of colorectal cancer, multi-omics reveals tumor metabolic reprogramming and immune microenvironment remodeling - Good Doctors Collection. Treat it as research and public-health information, not as a prescription written for you. What you can take away is still the practice that already holds: sleep, walking, and not asking the comments what you should ask a doctor.
+生词: public health 公共卫生 · prescription 处方 · sleep 睡眠
+
+5. [世间 · World] 特朗普签署法案：禁止预测市场押注战争与死亡
+EN: Trump signs bill banning prediction markets from betting on war and death
+国际金融报报道，特朗普签署法案：禁止预测市场押注战争与死亡。选举、冲突和制裁很少按标题的音量进入家里，它们先改变运费、零件和人们说话的口气。碰得到你的生活，就调整一个安排；碰不到，看完就可以停。
+EN: International Finance News reported that Trump signed a bill banning prediction markets for betting on war and death. Elections, conflicts, and sanctions rarely enter a home at the volume of the headline. They first change freight costs, parts, and the way people talk. If one of them can reach your life, adjust one plan. If it cannot, you can stop after reading.
+生词: election 选举 · conflict 冲突 · sanctions 制裁
+
+6. [知识 · Knowledge] 印尼人工智能发展：数据中心以外的商机| 香港贸易发展局经贸研究
+EN: Artificial Intelligence Development in Indonesia: Business Opportunities Beyond Data Centers | Hong Kong Trade Development Council Economic and Trade Research
+HKTDC Research报道，印尼人工智能发展：数据中心以外的商机| 香港贸易发展局经贸研究。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: HKTDC Research reported that Indonesia’s artificial intelligence development: business opportunities beyond data centers | Hong Kong Trade Development Council Economic and Trade Research. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: artificial intelligence 人工智能 · trade 贸易 · model 模型
+
+7. [知识 · Knowledge] Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人
+EN: Generation Z, AI and tarot cards: young people seeking connections through chatbots
+BBC中文报道，使用人工智能进行塔罗牌占卜，是否已过于偏离这项活动所依循的传统，甚至构成对传统的不敬。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that the use of artificial intelligence for tarot card divination has deviated too far from the tradition of this activity and even constitutes disrespect for tradition. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+生词: artificial intelligence 人工智能
+
+8. [知识 · Knowledge] 特朗普拒签晶片管制法案：对北京示好，还是把台湾当筹码？
+EN: Trump refuses to sign chip control bill: Showing favor to Beijing, or using Taiwan as a bargaining chip?
+BBC中文报道，特朗普（川普）拒绝签署国会通过的晶片出口管制法案，却又不愿否决，并把台湾晶片说成「中国（台湾。这说明人工智能正在从发布会走进日常工具，能力变便宜，判断变得更贵。不必追每一轮模型和融资，挑你这周已经在重复的一件事试一次，最后是否采用仍由你负责。
+EN: BBC Chinese reported that Trump (Trump) refused to sign the chip export control bill passed by Congress, but was unwilling to veto it, and referred to Taiwanese chips as "China (Taiwan). This shows artificial intelligence moving from product launches into everyday tools: the capability is getting cheaper, and judgment is getting more expensive. Do not chase every new model or funding round — pick one task you already repeat this week, try the tool once, and keep the final decision yourself.
+生词: export controls 出口管制 · artificial intelligence 人工智能 · model 模型 · funding 融资
+
+9. [知识 · Knowledge] 特朗普称不会签署晶片出口管制法案「免损中美关系」
+EN: Trump says he won't sign chip export control bill 'without damaging Sino-U.S. relations'
+BBC中文报道，唐纳德·特朗普表示，这项法案将损害美国与中国的关系，但他仍会允许法案在没有他签署的情况下继续推进。模型之间的差距在缩小，人和人的差距会留在选题、品味和肯不肯认账。今天可以很小：让工具出一版草稿，你只改其中需要负责的判断。
+EN: BBC Chinese reported that Donald Trump said the bill would harm U.S. relations with China, but he would still allow the bill to move forward without his signature. The gap between models is shrinking, and the gap between people will remain in the topic they choose, their taste, and whether they own the result. Today can stay small: let the tool produce a draft, and change only the judgment you are responsible for.
+生词: export controls 出口管制 · model 模型
+
+10. [知识 · Knowledge] 香港资料外泄事故激增，AI如何改变网络攻击？
+EN: Data breach incidents surge in Hong Kong. How does AI change cyber attacks?
+BBC中文报道，有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。跟上这个技术浪潮，不是收藏更多入口，而是让新工具碰一件旧工作。碰过一次，你才知道它替你省下的是时间，还是你自己的思考。
+EN: BBC Chinese reported that some experts warned that the current wave of data leaks is only the first wave of cyber attacks, and there may be a second wave of attacks targeting financial institutions in the future. Keeping up with this wave of technology means letting a new tool touch one old task, not collecting more entry points. Only after you try it once do you know whether it saved you time or took the place of your own thinking.
+
+材料来自公开报道。想法是据此整理的，不是新闻原文，也不是投资或医疗建议。
+每天 08:00 和 17:00（上海时间）更新到页面。

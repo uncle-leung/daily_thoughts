@@ -1,22 +1,31 @@
 {
   "day": "2026-12-31",
-  "collectedAt": "2026-12-31T08:00:00+08:00",
+  "collectedAt": "2026-12-31T17:00:00+08:00",
   "items": [
     {
-      "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
-      "summary": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上， 开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。IT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的…",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/175.htm",
-      "published": "Thu, 31 Dec 2026 03:13:18 GMT",
+      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+      "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86303",
+      "published": "Thu, 31 Dec 2026 15:14:19 +0800",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
-      "summary": "IT之家 12 月 31 日消息，散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作， 为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板 。博通与 Frore 合作设计了一款面向 3000W 超…",
+      "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+      "summary": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都， 一批配送机器人开始接手社区配送的“最后一百米” ，让末端配送更高效。",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/094.htm",
-      "published": "Thu, 31 Dec 2026 01:19:33 GMT",
+      "link": "https://www.ithome.com/1/050/465.htm",
+      "published": "Thu, 31 Dec 2026 09:05:04 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。在四川，AI 算力核心零部件企业聚焦集成电路研发与制造；在广东，用于算力服务器散热的液…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/652.htm",
+      "published": "Thu, 31 Dec 2026 13:07:19 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
@@ -30,65 +39,56 @@
       "angleLabel": "产业变化"
     },
     {
-      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
-      "summary": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并 ，统一推进下一代预训练基座与多平台交付演进。",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/217.htm",
-      "published": "Thu, 31 Dec 2026 03:57:32 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
-      "summary": "IT之家 12 月 31 日消息，当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 Anthropic 的 Claude Opus 等工具代写代码，做什么软件都不过是一句提示词的事。",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/078.htm",
-      "published": "Wed, 30 Dec 2026 23:54:19 GMT",
+      "title": "Claude Code 之父再发一手教程：12 条最新进阶实践",
+      "summary": "来源报道：Claude Code 之父再发一手教程：12 条最新进阶实践",
+      "source": "搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3Z5X3R6V1ZKRW5RajNldzhvWHF2QXphak5wSjV3WVMzN1VqWHp5WGZfODM5ZVY4RFhwemlfYmMyNlZqZ1RkN3M2ZWx3d3gwWGNxeDFvQkpCQjZvOEJEZGV0UlloYXFjamZHZlBDTlJ4Y2VINWRrc3BGbVNjVHJpdS1qbm5Ucmt4WFI0Qw?oc=5",
+      "published": "Wed, 30 Dec 2026 16:25:09 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
     },
     {
-      "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
-      "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。",
+      "title": "Codex 插件化落地：与 Claude Code 协同的完整实操指南",
+      "summary": "来源报道：Codex 插件化落地：与 Claude Code 协同的完整实操指南",
+      "source": "CSDN",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTWdxYTd0YUFJNUhnODR1b0s5OHN1TTYzc1d3czFybzVGU2Y3OVZCWHRIZzBqVWRrS2hfZ3liYVFCMmJIRWRfdUdRbkVTX1VwUjhZRURmZldic1hDZUpj?oc=5",
+      "published": "Thu, 31 Dec 2026 11:28:52 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
+      "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加…",
       "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86297",
-      "published": "Wed, 30 Dec 2026 18:01:12 +0800",
+      "link": "https://www.solidot.org/story?sid=86304",
+      "published": "Thu, 31 Dec 2026 16:18:49 +0800",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "AI用4分钟破解马航MH370之谜？；Grok“蒸馏”Claude 引争议，马斯克炮轰《纽约时报》；Anthropic数据收集门引发信任危机｜AI早班车",
-      "summary": "来源报道：AI用4分钟破解马航MH370之谜？；Grok“蒸馏”Claude 引争议，马斯克炮轰《纽约时报》；Anthropic数据收集门引发信任危机｜AI早班车",
-      "source": "东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOYTJPVy1zXzBDemo2dzBqSHNybzZ3UU0yQ1Eyb241OW9nZ2g1aDBOTEh5dHF6QVlMdWdwanVBcEt0OGI2X1FvUUFNR3otbmdwUExFT09KRnJ3aG9LRU5hTENUV1Bwdw?oc=5",
-      "published": "Thu, 31 Dec 2026 00:55:30 GMT",
+      "title": "Meta 的人工智能负责人称人类“愚蠢”，并预测后人工智能社会将出现人类无法工作的情况",
+      "summary": "Meta 29 岁的人工智能主管 Alexandr Wang 在今年的一次私人活动中对一屋子初创公司创始人表示，他的公司和其他公司正在开发的人工智能......",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T18:02:50-05:00",
       "angle": "ideas",
       "angleLabel": "思想判断"
     },
     {
-      "title": "AI 音乐人在 Spotify 上大量流失听众",
-      "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86295",
-      "published": "Wed, 30 Dec 2026 15:43:47 +0800",
+      "title": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步",
+      "summary": "克劳德版本的 Google 文档非常有意义。如果您在工作中与克劳德一起度过了很多时间，并且我认识这样做的人，那么为什么不拥有一个方便的地方......",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-30T11:07:27-05:00",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "published": "Wed, 30 Dec 2026 06:13:28 +0000",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "published": "Wed, 30 Dec 2026 10:13:28 +0000",
+      "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+      "summary": "IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在炫耀。他表示，OpenAI 本月产品发布节奏过密，以及缺乏透明度。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/524.htm",
+      "published": "Thu, 31 Dec 2026 09:41:30 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     }
