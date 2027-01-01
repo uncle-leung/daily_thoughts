@@ -1,0 +1,96 @@
+{
+  "day": "2027-01-01",
+  "collectedAt": "2027-01-01T08:00:00+08:00",
+  "items": [
+    {
+      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+      "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86303",
+      "published": "Thu, 31 Dec 2026 15:14:19 +0800",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去 2.52 万亿美元近半个自己",
+      "summary": "IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/686.htm",
+      "published": "Fri, 01 Jan 2027 00:42:48 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+      "summary": "IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星。IT之家查询公开资料，Starcloud 是 FCC 批准的第二个太空数据中心网络，首个获批企业为 SpaceX…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/721.htm",
+      "published": "Fri, 01 Jan 2027 03:28:06 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+      "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。IT之家今天报道， SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/731.htm",
+      "published": "Fri, 01 Jan 2027 04:02:43 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+      "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。IT之家查询公开资料，《神鬼寓言》（Fable）…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/675.htm",
+      "published": "Thu, 31 Dec 2026 23:20:45 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense.If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place…",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-30T11:07:27-05:00",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "DefiLlama上线ChatGPT插件，支持对话调用DeFi数据",
+      "summary": "来源报道：DefiLlama上线ChatGPT插件，支持对话调用DeFi数据",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85RGZ1VzNDeG9wQ3l1TThwQzJDN09Uc2tJV19wM0pXTHNPOFdqMGRVVkJsWlR5a1ZfaUJxRy03anRCR1RiRHgtT3FtQno3d3NLQkZNT05GTm5tUFRuYVZhMzBRVHVKZw?oc=5",
+      "published": "Thu, 31 Dec 2026 15:54:23 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
+    },
+    {
+      "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
+      "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加…",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86304",
+      "published": "Thu, 31 Dec 2026 16:18:49 +0800",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+      "summary": "IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。北京时间今天（1 日）上午，Anthropic 通过官方 X 账号发布了这份道歉声明。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/716.htm",
+      "published": "Fri, 01 Jan 2027 03:03:57 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    },
+    {
+      "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+      "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频， 其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械手”。在 2 月 39 秒的视频中…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/738.htm",
+      "published": "Fri, 01 Jan 2027 04:57:46 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
+    }
+  ]
+}
