@@ -1,0 +1,310 @@
+GitHub 热门项目 · 2027-01-01 17:00（上海）
+
+排名来自 GitHub Trending 官方榜，按该时段新增 Star 排序。每条用两三句话说明这个项目是做什么的。
+整理时间：2027-01-01 17:00 上海时间
+
+## 今日热门
+
+1. physicsdolphin/nv-uefi-unlocker
+   适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 通用任意 PLM 攻击 falcgen 有效负载。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。以下 硬件型号 / 形态分组 用于大家直观查找自己的卡名字有没有成功先例（因为你第一时间可能不知道里面的pci id或者芯片代号!!!） 来源自视频评论区，部分选自社区验证汇总；评论区部分是观众报告，因为他们可能受相关限制无法访问github，我们帮助收集了他们的结果分享。
+   Rust · 8,826 Star · 607 Fork · 今日 +1,568 Star
+   https://github.com/physicsdolphin/nv-uefi-unlocker
+
+2. mattpocock/skills
+   真正工程师的技能，直接来自我的 .agents 目录。您和代理之间存在沟通障碍。
+   Shell · 364,283 Star · 30,814 Fork · 今日 +1,052 Star
+   https://github.com/mattpocock/skills
+
+3. firecrawl/firecrawl
+   Firecrawl 是让您的座席变得更聪明的知识基础设施。它将你的智能体连接到网络以及我们的图书馆 Alexandria。
+   TypeScript · 227,933 Star · 11,897 Fork · 今日 +912 Star
+   https://github.com/firecrawl/firecrawl
+
+4. t8y2/motty
+   SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 — Viva 上的桌面应用程序，无 Web 视图。还通过 Docker 在浏览器中运行。Motty 是一个桌面 SSH 客户端。
+   Go · 6,685 Star · 610 Fork · 今日 +160 Star
+   https://github.com/t8y2/motty
+
+5. AlexsJones/llmfit
+   数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。
+   Rust · 42,317 Star · 2,805 Fork · 今日 +37 Star
+   https://github.com/AlexsJones/llmfit
+
+6. OpenBMB/MiniCPM-o
+   在思考和行动时看、听、说。MiniCPM-o 5.5是世界上第一个原生全双工全模态代理模型。
+   Python · 28,244 Star · 2,223 Fork · 今日 +365 Star
+   https://github.com/OpenBMB/MiniCPM-o
+
+7. KeygraphHQ/shannon
+   Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。Shannon 是一个用于 Web 应用程序和 API 的自主 AI 渗透测试人员。
+   TypeScript · 56,258 Star · 6,636 Fork · 今日 +450 Star
+   https://github.com/KeygraphHQ/shannon
+
+8. soxoj/maigret
+   ️‍ ️ 通过用户名从 30K 网站收集某人的档案。Maigret 是一个可以手动运行的命令行工具，也是许多其他开源和商业 OSINT 工具的构建块：。
+   Python · 43,428 Star · 3,610 Fork · 今日 +683 Star
+   https://github.com/soxoj/maigret
+
+9. google/osv-scanner
+   用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。
+   Go · 12,444 Star · 970 Fork · 今日 +160 Star
+   https://github.com/google/osv-scanner
+
+10. LadybirdBrowser/ladybird
+   真正独立的网络浏览器。
+   Rust · 73,455 Star · 3,554 Fork · 今日 +168 Star
+   https://github.com/LadybirdBrowser/ladybird
+
+11. unslothai/unsloth
+   在本地运行和训练大型语言模型和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。Unsloth 是第一个运行和训练模型的桌面应用程序。
+   Python · 86,420 Star · 8,116 Fork · 今日 +244 Star
+   https://github.com/unslothai/unsloth
+
+12. huggingface/speech-to-speech
+   使用开源模型构建语音代理。管道是四个组件的级联，每个组件都在自己的线程中运行并通过队列连接：。
+   Python · 14,526 Star · 1,798 Fork · 今日 +225 Star
+   https://github.com/huggingface/speech-to-speech
+
+13. hatchet-dev/hatchet
+   用于后台任务、AI 代理和持久工作流程的编排引擎。Hatchet 是一个用于大规模编排后台任务、AI 代理和持久工作流程的平台。
+   Go · 8,973 Star · 613 Fork · 今日 +313 Star
+   https://github.com/hatchet-dev/hatchet
+
+14. NVIDIA/SkillEvaluator
+   用于评估 AI 代理技能和插件的多层框架，包括质量门、安全扫描、框架兼容性检查、语义重叠检测、综合评估数据集生成以及衡量技能如何影响代理行为的实时代理评估。提供可重用的 CI 模板，将每次检查带到任何存储库。
+   Python · 5,530 Star · 494 Fork · 今日 +153 Star
+   https://github.com/NVIDIA/SkillEvaluator
+
+15. DavidHDev/react-bits
+   最大的动画、交互式和可定制 React & Next.js 组件开源库，用于构建出色的 Web 产品和体验。专为人类和智能体而构建。其 MCP 服务器可让您的编程智能体查找、预览和安装组件。
+   JavaScript · 56,286 Star · 2,937 Fork · 今日 +374 Star
+   https://github.com/DavidHDev/react-bits
+
+## 本周热门
+
+1. 0x0funky/agent-sprite-forge
+   代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。
+   Python · 16,489 Star · 1,340 Fork · 本周 +8,531 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+2. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 25,174 Star · 3,229 Fork · 本周 +8,402 Star
+   https://github.com/Thysrael/Horizon
+
+3. opendatalab/MinerU
+   将 PDF 和 Office 文档等复杂文档转换为适用于 Agentic 工作流程的大型语言模型就绪的 Markdown/JSON。
+   Python · 90,920 Star · 7,301 Fork · 本周 +4,706 Star
+   https://github.com/opendatalab/MinerU
+
+4. kalil0321/reverse-api-engineer
+   将任何网站逆向工程转换为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。
+   Python · 17,932 Star · 1,650 Fork · 本周 +7,424 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+5. BitterSecurity/Decepticon
+   红队自主黑客代理。霸天虎是一名专业的自主红队智能体。
+   Python · 33,708 Star · 5,971 Fork · 本周 +9,499 Star
+   https://github.com/BitterSecurity/Decepticon
+
+6. Panniantong/Agent-Reach
+   让您的智能体有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。
+   Python · 132,044 Star · 11,858 Fork · 本周 +8,475 Star
+   https://github.com/Panniantong/Agent-Reach
+
+7. anhao/ai-pose-gallery-zh
+   开源 AI 角色参考工作台和 ComfyUI 插件 — 4 合 1 画廊，包含 1,000 个原始角色表（3 视图 + 服装分解）、姿势（深度）、服装和肖像 + GPT 图像、Gemini、Qwen、豆宝、PixAI 和 ComfyUI Studio（中文 / EN / ไทย）。原生 ComfyUI 自定义节点插件（custom_nodes） —— 本仓库同时是一个即插即用的 ComfyUI 插件。
+   TypeScript · 13,932 Star · 3,488 Fork · 本周 +2,643 Star
+   https://github.com/anhao/ai-pose-gallery-zh
+
+8. nextlevelbuilder/ui-ux-pro-max-skill
+   一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。v2.0 的旗舰功能是设计系统生成器 - 一种人工智能驱动的推理引擎，可以分析您的项目需求并在几秒钟内生成完整的定制设计系统。
+   Python · 177,749 Star · 18,347 Fork · 本周 +8,164 Star
+   https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+9. shinyobjectz/raea
+   渲染任何引擎：告诉你的人工智能要做什么。TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。macOS、Linux 和 Windows。
+   TypeScript · 10,132 Star · 718 Fork · 本周 +2,488 Star
+   https://github.com/shinyobjectz/raea
+
+10. sergebulaev/linkedin-skills
+   克劳德的 LinkedIn 技能。12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。Creative Content Crafts 的内容工程。
+   Python · 9,884 Star · 1,243 Fork · 本周 +2,947 Star
+   https://github.com/sergebulaev/linkedin-skills
+
+11. OpenBMB/VoxCPM
+   VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS。VoxCPM 是一种无分词器的文本转语音系统，通过端到端扩散自回归架构直接生成连续语音表示，绕过离散分词器来实现高度连续语音表示。
+   Python · 47,200 Star · 5,331 Fork · 本周 +2,554 Star
+   https://github.com/OpenBMB/VoxCPM
+
+12. bytedance/deer-flow
+   一个开源的长期 SuperAgent 框架，用于研究、编码和创建。借助沙箱、内存、工具、技能、子代理和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。DeerFlow（深度探索和高效研究流程）是一个开源超级智能体框架，它编排子代理、内存和沙箱来完成几乎任何事情 - 由可扩展技能提供支持。
+   Python · 88,529 Star · 12,686 Fork · 本周 +1,368 Star
+   https://github.com/bytedance/deer-flow
+
+13. Gamer92000/echo-dot-assist
+   将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个讲 ESPHome 或怀俄明州的小型 C 守护进程取代 Alexa。通过音乐助手、蓝牙扬声器和代理进行多房间音乐，无需云。
+   C · 4,882 Star · 434 Fork · 本周 +1,532 Star
+   https://github.com/Gamer92000/echo-dot-assist
+
+14. NVIDIA/warp
+   用于 GPU 加速模拟、机器人和机器学习的 Python 框架。
+   Python · 9,043 Star · 893 Fork · 本周 +1,529 Star
+   https://github.com/NVIDIA/warp
+
+## 本月热门
+
+1. BitterSecurity/Decepticon
+   红队自主黑客代理。霸天虎是一名专业的自主红队智能体。
+   Python · 33,708 Star · 5,971 Fork · 本月 +26,025 Star
+   https://github.com/BitterSecurity/Decepticon
+
+2. Leonxlnx/cinetic
+   在您的编程智能体的指导下，通过代码进行电影放映和动作设计。Cinematic Studio 是一种针对编程智能体的动作设计技能。
+   TypeScript · 17,214 Star · 1,115 Fork · 本月 +15,206 Star
+   https://github.com/Leonxlnx/cinetic
+
+3. jesdga95/basalt
+   针对 NVIDIA Blackwell 优化的本地推理引擎。Basalt 是适用于大型语言模型的本地推理引擎：Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27B、Qwen4-35B-A3B、Qwen3.6-35B-A3B（选择加入）、Hy4.1-flash、Hy4-flash、Inkling 2 Mini、ERNIE-5.5-Flash、Gemma。
+   C++ · 11,577 Star · 2,048 Fork · 本月 +8,937 Star
+   https://github.com/jesdga95/basalt
+
+4. 0x0funky/agent-sprite-forge
+   代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。
+   Python · 16,489 Star · 1,340 Fork · 本月 +9,413 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+5. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 28,395 Star · 2,658 Fork · 本月 +9,119 Star
+   https://github.com/langbot-app/LangBot
+
+6. stablyai/orca
+   Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+   TypeScript · 229,370 Star · 15,023 Fork · 本月 +82,420 Star
+   https://github.com/stablyai/orca
+
+7. BaaRai/ARTEX
+   自托管自主渗透测试平台，具有可重放的证明包、确定性 Go 验证器和隔离沙箱。
+   Go · 61,508 Star · 22,220 Fork · 本月 +34,539 Star
+   https://github.com/BaaRai/ARTEX
+
+8. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。配置文件是一组可重复使用的编辑规则：什么属于、什么值得保留以及要写什么。
+   Python · 25,174 Star · 3,229 Fork · 本月 +9,553 Star
+   https://github.com/Thysrael/Horizon
+
+9. google-gemini/demolab
+   用于构建和重现 Gemini 模型演示的技能、提示和脚本。
+   JavaScript · 12,392 Star · 762 Fork · 本月 +8,854 Star
+   https://github.com/google-gemini/demolab
+
+10. openai/plugins
+   OpenAI 插件。
+   JavaScript · 13,795 Star · 1,592 Fork · 本月 +5,392 Star
+   https://github.com/openai/plugins
+
+11. artemnovitckii/claude-animation-skills
+   十六种克劳德代码技能可以为卷轴制作动画，无需素材：PS2、Sims、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等。输入技能名称和您的想法。上面的git克隆是端到端测试的路线。
+   HTML · 4,917 Star · 767 Fork · 本月 +3,224 Star
+   https://github.com/artemnovitckii/claude-animation-skills
+
+12. kalil0321/reverse-api-engineer
+   将任何网站逆向工程转换为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。
+   Python · 17,932 Star · 1,650 Fork · 本月 +12,054 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+13. google-gemini/gemini-skills
+   Gemini API、SDK 和模型/代理交互的技能。
+   Python · 8,943 Star · 863 Fork · 本月 +3,932 Star
+   https://github.com/google-gemini/gemini-skills
+
+14. fastrepl/anarlog
+   用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。anarlog 是 Granola 的开源替代品。
+   Rust · 15,532 Star · 1,129 Fork · 本月 +5,549 Star
+   https://github.com/fastrepl/anarlog
+
+15. ccch1mneyyy/dsh-Go
+   dsh-go — DeepSeek framework Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。DSH Go 是一个基于 DeepSeek 框架构建的免费开源社区客户端。
+   Dart · 88,384 Star · 3,626 Fork · 本月 +54,433 Star
+   https://github.com/ccch1mneyyy/dsh-Go
+
+## 中文社区今日热门
+
+1. zhayujie/CowAgent
+   开源个人人工智能助手和智能体框架。计划任务，运行工具和技能，利用记忆和知识进行自我进化。多智能体、多模式、多渠道。
+   Python · 48,666 Star · 10,555 Fork · 今日 +27 Star
+   https://github.com/zhayujie/CowAgent
+
+2. shadow1ng/fscan
+   一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。SDK嵌入 - pkg/fscan提供Go SDK，可嵌入Agent或安全平台，支持任务控制(Pause/Resume)、实时进度回调、TaskID追溯 Web管理界面 - 可视化扫描任务管理(条件编译 -tags web) Lab靶场环境 - 内置Docker靶场用于测试学习 插件化架构 - 服务插件/Web插件/本地插件分离，易于扩展 多语言支持 - 中英文界面切换(-lang zh/en) 性能统计 -。
+   Go · 14,995 Star · 1,990 Fork · 今日 +21 Star
+   https://github.com/shadow1ng/fscan
+
+3. ScottSloan/Bili23-Downloader
+   开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。下载管理 | 下载列表显示进度百分比与预计剩余时间，以标签展示画质、编码、音质、格式与附加内容；支持按标题、文件名、UP 主、合集名、BV 号搜索，并可按状态与媒体类型筛选，批量操作只作用于当前显示的任务。
+   Python · 10,603 Star · 749 Fork · 今日 +57 Star
+   https://github.com/ScottSloan/Bili23-Downloader
+
+4. hiroi-sora/Umi-OCR
+   开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。单栏-保留缩进：适用于解析代码截图，保留行首缩进和行中空格。
+   Python · 49,813 Star · 4,862 Fork · 今日 +25 Star
+   https://github.com/hiroi-sora/Umi-OCR
+
+5. lss233/kirara-ai
+   可 DIY 的 多模态 AI 聊天机器人 | 快速接入 微信、 QQ、Telegram、等聊天平台 | 支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话。
+   Python · 19,914 Star · 1,878 Fork · 今日 +37 Star
+   https://github.com/lss233/kirara-ai
+
+6. krahets/hello-algo
+   《Hello 算法》：动画图解、一键运行的数据结构与算法教程。本项目旨在打造一本开源免费、新手友好的数据结构与算法入门教程。
+   Python · 133,805 Star · 15,593 Fork · 今日 +61 Star
+   https://github.com/krahets/hello-algo
+
+7. xiaojieonly/Ehviewer_CN_SXJ
+   ehviewer，用爱发电，快乐前行。这是一个 E-Hentai Android 平台的浏览器。
+   C · 31,225 Star · 834 Fork · 今日 +36 Star
+   https://github.com/xiaojieonly/Ehviewer_CN_SXJ
+
+8. YunaiV/ruoyi-vue-pro
+   官方推荐 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。
+   Java · 41,263 Star · 8,800 Fork · 今日 +21 Star
+   https://github.com/YunaiV/ruoyi-vue-pro
+
+9. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 28,395 Star · 2,658 Fork · 今日 +206 Star
+   https://github.com/langbot-app/LangBot
+
+10. wanglin2/mind-map
+   SimpleMindMap（思绪思维导图）：一个强大的思维导图。
+   JavaScript · 13,366 Star · 1,720 Fork · 今日 +3 Star
+   https://github.com/wanglin2/mind-map
+
+11. fanmingming/live
+   可直连访问的电视/广播图标库与相关工具项目 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问。
+   JavaScript · 29,278 Star · 4,236 Fork · 今日 +6 Star
+   https://github.com/fanmingming/live
+
+12. ryanhanwu/How-To-Ask-Questions-The-Smart-Way
+   本文原文由知名 Hacker Eric S。Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。當你提出問題的時候，請先表明你已經做了上述的努力；這將有助於樹立你並不是一個不勞而獲且浪費別人的時間的提問者。
+   JavaScript · 36,236 Star · 5,804 Fork · 今日 +13 Star
+   https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way
+
+13. XayahSuSuSu/Android-DataBackup
+   适用于 Android 7.0+ 的 DataBackup。
+   Kotlin · 7,758 Star · 371 Fork · 今日 +5 Star
+   https://github.com/XayahSuSuSu/Android-DataBackup
+
+14. LorisYounger/VPet
+   虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序。虚拟桌宠模拟器是一款桌宠软件,支持各种互动投喂等。
+   C# · 7,451 Star · 721 Fork · 今日 +9 Star
+   https://github.com/LorisYounger/VPet
+
+15. MaaAssistantArknights/MaaAssistantArknights
+   《明日方舟》小助手，全日常一键长草。MAA 支持命令行界面（CLI）操作，支持 Linux，macOS 和 Windows，可用于自动化脚本或在无图形界面的服务器上使用。
+   C++ · 25,372 Star · 3,057 Fork · 今日 +13 Star
+   https://github.com/MaaAssistantArknights/MaaAssistantArknights
+
+每天 08:00 和 17:00（上海时间）更新到页面。
+来源：https://github.com/trending
