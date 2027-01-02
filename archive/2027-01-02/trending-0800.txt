@@ -1,0 +1,310 @@
+GitHub 热门项目 · 2027-01-02 08:00（上海）
+
+排名来自 GitHub Trending 官方榜，按该时段新增 Star 排序。每条用两三句话说明这个项目是做什么的。
+整理时间：2027-01-02 08:00 上海时间
+
+## 今日热门
+
+1. physicsdolphin/nv-uefi-unlocker
+   UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload.Verified on most RTX 20 30 40 & GTX 16 Series。以下 硬件型号 / 形态分组 用于大家直观查找自己的卡名字有没有成功先例（因为你第一时间可能不知道里面的pci id或者芯片代号!!!） 来源自视频评论区，部分选自社区验证汇总；评论区部分是观众报告，因为他们可能受相关限制无法访问github，我们帮助收集了他们的结果分享。
+   Rust · 9,905 Star · 658 Fork · 今日 +1,564 Star
+   https://github.com/physicsdolphin/nv-uefi-unlocker
+
+2. mattpocock/skills
+   Skills for Real Engineers.Straight from my .agents directory。There is a communication gap between you and the agent。
+   Shell · 365,097 Star · 30,862 Fork · 今日 +1,051 Star
+   https://github.com/mattpocock/skills
+
+3. firecrawl/firecrawl
+   Firecrawl is the knowledge infrastructure to make your agents smarter.It connects your agents to the web, and to Alexandria, our library of everything else。
+   TypeScript · 228,527 Star · 11,928 Fork · 今日 +909 Star
+   https://github.com/firecrawl/firecrawl
+
+4. t8y2/motty
+   SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.Also runs in a browser via Docker。Motty is a desktop SSH client。
+   Go · 7,038 Star · 637 Fork · 今日 +124 Star
+   https://github.com/t8y2/motty
+
+5. AlexsJones/llmfit
+   Hundreds of models & providers.One command to find what runs on your hardware。
+   Rust · 42,546 Star · 2,816 Fork · 今日 +45 Star
+   https://github.com/AlexsJones/llmfit
+
+6. OpenBMB/MiniCPM-o
+   See, listen, and speak while thinking and acting。MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model。
+   Python · 28,424 Star · 2,234 Fork · 今日 +362 Star
+   https://github.com/OpenBMB/MiniCPM-o
+
+7. KeygraphHQ/shannon
+   Shannon is an AI pentester for web applications and APIs.It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production。Shannon is an autonomous, AI pentester for web applications and APIs。
+   TypeScript · 56,539 Star · 6,659 Fork · 今日 +444 Star
+   https://github.com/KeygraphHQ/shannon
+
+8. soxoj/maigret
+   ️‍ ️ Collect a dossier on a person by username from 30K websites。Maigret is a command-line tool you can run by hand, and also a building block inside many other open-source and commercial OSINT tools:。
+   Python · 43,896 Star · 3,637 Fork · 今日 +684 Star
+   https://github.com/soxoj/maigret
+
+9. google/osv-scanner
+   Vulnerability scanner written in Go which uses the data provided by https://osv.dev。
+   Go · 12,713 Star · 983 Fork · 今日 +144 Star
+   https://github.com/google/osv-scanner
+
+10. LadybirdBrowser/ladybird
+   Truly independent web browser。
+   Rust · 73,685 Star · 3,564 Fork · 今日 +161 Star
+   https://github.com/LadybirdBrowser/ladybird
+
+11. unslothai/unsloth
+   Run and train LLMs and diffusion models locally.Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more。Unsloth is the first desktop app to run and train models。
+   Python · 86,663 Star · 8,137 Fork · 今日 +200 Star
+   https://github.com/unslothai/unsloth
+
+12. huggingface/speech-to-speech
+   Build voice agents with open-source models。The pipeline is a cascade of four components, each running in its own thread and connected by queues:。
+   Python · 14,842 Star · 1,819 Fork · 今日 +195 Star
+   https://github.com/huggingface/speech-to-speech
+
+13. hatchet-dev/hatchet
+   An orchestration engine for background tasks, AI agents, and durable workflows。Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale。
+   Go · 9,203 Star · 624 Fork · 今日 +309 Star
+   https://github.com/hatchet-dev/hatchet
+
+14. NVIDIA/SkillEvaluator
+   Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.Ships reusable CI templates that bring every check to any repository。
+   Python · 6,002 Star · 528 Fork · 今日 +177 Star
+   https://github.com/NVIDIA/SkillEvaluator
+
+15. DavidHDev/react-bits
+   The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.Built for humans and AI agents。Its MCP server lets your coding agent find, preview and install components。
+   JavaScript · 56,856 Star · 2,968 Fork · 今日 +397 Star
+   https://github.com/DavidHDev/react-bits
+
+## 本周热门
+
+1. 0x0funky/agent-sprite-forge
+   Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser.An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled。
+   Python · 16,805 Star · 1,357 Fork · 本周 +9,273 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+2. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write。
+   Python · 25,329 Star · 3,243 Fork · 本周 +7,767 Star
+   https://github.com/Thysrael/Horizon
+
+3. opendatalab/MinerU
+   Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows。
+   Python · 91,061 Star · 7,313 Fork · 本周 +5,320 Star
+   https://github.com/opendatalab/MinerU
+
+4. kalil0321/reverse-api-engineer
+   Reverse engineer any website into a typed API client.Works with Claude Code, Codex, Cursor and OpenCode。
+   Python · 18,525 Star · 1,702 Fork · 本周 +7,012 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+5. BitterSecurity/Decepticon
+   Autonomous Hacking Agent for Red Team。Decepticon is a professional autonomous Red Team agent。
+   Python · 34,427 Star · 6,089 Fork · 本周 +9,949 Star
+   https://github.com/BitterSecurity/Decepticon
+
+6. Panniantong/Agent-Reach
+   Give your AI agent eyes to see the entire internet.Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees。
+   Python · 132,296 Star · 11,878 Fork · 本周 +8,655 Star
+   https://github.com/Panniantong/Agent-Reach
+
+7. anhao/ai-pose-gallery-zh
+   Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)。原生 ComfyUI 自定义节点插件（custom_nodes） —— 本仓库同时是一个即插即用的 ComfyUI 插件。
+   TypeScript · 14,049 Star · 3,505 Fork · 本周 +2,851 Star
+   https://github.com/anhao/ai-pose-gallery-zh
+
+8. nextlevelbuilder/ui-ux-pro-max-skill
+   An AI skill that provides design intelligence for building professional UI/UX across multiple platforms。The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds。
+   Python · 178,078 Star · 18,383 Fork · 本周 +6,816 Star
+   https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+9. shinyobjectz/raea
+   Render Anything Engine: tell your AI what to make.Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU.macOS, Linux and Windows。
+   TypeScript · 10,378 Star · 737 Fork · 本周 +3,557 Star
+   https://github.com/shinyobjectz/raea
+
+10. sergebulaev/linkedin-skills
+   Claude skills for LinkedIn.12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal.Content engineering by Creative Content Crafts.
+   Python · 9,988 Star · 1,247 Fork · 本周 +3,072 Star
+   https://github.com/sergebulaev/linkedin-skills
+
+11. OpenBMB/VoxCPM
+   VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning。VoxCPM is a tokenizer-free Text-to-Speech system that directly generates continuous speech representations via an end-to-end diffusion autoregressive architecture, bypassing discrete tokenization to achieve highly。
+   Python · 47,308 Star · 5,337 Fork · 本周 +2,621 Star
+   https://github.com/OpenBMB/VoxCPM
+
+12. bytedance/deer-flow
+   An open-source long-horizon SuperAgent harness that researches, codes, and creates.With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours。DeerFlow (Deep Exploration and Efficient Research Flow) is an open-source super agent harness that orchestrates sub-agents, memory, and sandboxes to do almost anything — powered by extensible skills。
+   Python · 88,656 Star · 12,706 Fork · 本周 +1,784 Star
+   https://github.com/bytedance/deer-flow
+
+13. Gamer92000/echo-dot-assist
+   Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming.Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud。
+   C · 4,966 Star · 441 Fork · 本周 +1,356 Star
+   https://github.com/Gamer92000/echo-dot-assist
+
+14. NVIDIA/warp
+   A Python framework for GPU-accelerated simulation, robotics, and machine learning。
+   Python · 9,104 Star · 903 Fork · 本周 +1,550 Star
+   https://github.com/NVIDIA/warp
+
+## 本月热门
+
+1. BitterSecurity/Decepticon
+   Autonomous Hacking Agent for Red Team。Decepticon is a professional autonomous Red Team agent。
+   Python · 34,427 Star · 6,089 Fork · 本月 +26,819 Star
+   https://github.com/BitterSecurity/Decepticon
+
+2. Leonxlnx/cinetic
+   Cinematic launch films and motion design from code, directed by your coding agent。Cinetic Studio is a motion design skill for coding agents。
+   TypeScript · 17,410 Star · 1,128 Fork · 本月 +15,627 Star
+   https://github.com/Leonxlnx/cinetic
+
+3. jesdga95/basalt
+   Local inference engine optimized for NVIDIA Blackwell。Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4.1-flash, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma。
+   C++ · 11,692 Star · 2,080 Fork · 本月 +9,088 Star
+   https://github.com/jesdga95/basalt
+
+4. 0x0funky/agent-sprite-forge
+   Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser.An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled。
+   Python · 16,805 Star · 1,357 Fork · 本月 +10,223 Star
+   https://github.com/0x0funky/agent-sprite-forge
+
+5. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 28,473 Star · 2,666 Fork · 本月 +9,245 Star
+   https://github.com/langbot-app/LangBot
+
+6. stablyai/orca
+   Orca lets you run a fleet of bots with your own subscription (e.g.Claude Code, Grok, Agy, Codex).Available on desktop, mobile and remote runtime。
+   TypeScript · 230,209 Star · 15,083 Fork · 本月 +81,861 Star
+   https://github.com/stablyai/orca
+
+7. BaaRai/ARTEX
+   Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes。
+   Go · 62,006 Star · 22,402 Fork · 本月 +34,058 Star
+   https://github.com/BaaRai/ARTEX
+
+8. Thysrael/Horizon
+   用 AI 构建你专属的新闻雷达。A profile is a reusable set of editorial rules: what belongs, what's worth keeping, and what to write。
+   Python · 25,329 Star · 3,243 Fork · 本月 +9,857 Star
+   https://github.com/Thysrael/Horizon
+
+9. google-gemini/demolab
+   Skills, prompts, and scripts used to build and reproduce Gemini model demos。
+   JavaScript · 12,509 Star · 766 Fork · 本月 +8,586 Star
+   https://github.com/google-gemini/demolab
+
+10. openai/plugins
+   OpenAI Plugins。
+   JavaScript · 13,840 Star · 1,598 Fork · 本月 +5,453 Star
+   https://github.com/openai/plugins
+
+11. artemnovitckii/claude-animation-skills
+   Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more.Type a skill name and your idea。The git clone above is the route tested end to end。
+   HTML · 5,077 Star · 782 Fork · 本月 +3,323 Star
+   https://github.com/artemnovitckii/claude-animation-skills
+
+12. kalil0321/reverse-api-engineer
+   Reverse engineer any website into a typed API client.Works with Claude Code, Codex, Cursor and OpenCode。
+   Python · 18,525 Star · 1,702 Fork · 本月 +13,093 Star
+   https://github.com/kalil0321/reverse-api-engineer
+
+13. google-gemini/gemini-skills
+   Skills for the Gemini API, SDK and model/agent interactions。
+   Python · 8,995 Star · 867 Fork · 本月 +3,993 Star
+   https://github.com/google-gemini/gemini-skills
+
+14. fastrepl/anarlog
+   Open-source, local-first AI notepad for private meetings.Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola。anarlog is an open-source alternative to Granola。
+   Rust · 15,589 Star · 1,135 Fork · 本月 +5,578 Star
+   https://github.com/fastrepl/anarlog
+
+15. ccch1mneyyy/dsh-Go
+   dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。DSH Go is a free, open-source community client built on DeepSeek Harness。
+   Dart · 89,012 Star · 3,641 Fork · 本月 +54,919 Star
+   https://github.com/ccch1mneyyy/dsh-Go
+
+## 中文社区今日热门
+
+1. zhayujie/CowAgent
+   Open-source personal AI assistant & Agent Harness.Plans tasks, runs tools and skills, self-evolves with memory and knowledge.Multi-agent, multi-model, multi-channel.
+   Python · 48,681 Star · 10,562 Fork · 今日 +33 Star
+   https://github.com/zhayujie/CowAgent
+
+2. shadow1ng/fscan
+   一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。SDK嵌入 - pkg/fscan提供Go SDK，可嵌入Agent或安全平台，支持任务控制(Pause/Resume)、实时进度回调、TaskID追溯 Web管理界面 - 可视化扫描任务管理(条件编译 -tags web) Lab靶场环境 - 内置Docker靶场用于测试学习 插件化架构 - 服务插件/Web插件/本地插件分离，易于扩展 多语言支持 - 中英文界面切换(-lang zh/en) 性能统计 -。
+   Go · 14,997 Star · 1,990 Fork · 今日 +21 Star
+   https://github.com/shadow1ng/fscan
+
+3. ScottSloan/Bili23-Downloader
+   开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。下载管理 | 下载列表显示进度百分比与预计剩余时间，以标签展示画质、编码、音质、格式与附加内容；支持按标题、文件名、UP 主、合集名、BV 号搜索，并可按状态与媒体类型筛选，批量操作只作用于当前显示的任务。
+   Python · 10,634 Star · 750 Fork · 今日 +47 Star
+   https://github.com/ScottSloan/Bili23-Downloader
+
+4. hiroi-sora/Umi-OCR
+   开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。单栏-保留缩进：适用于解析代码截图，保留行首缩进和行中空格。
+   Python · 49,826 Star · 4,863 Fork · 今日 +21 Star
+   https://github.com/hiroi-sora/Umi-OCR
+
+5. 1c7/chinese-independent-developer
+   ‍ ‍ ‍ ‍ ‍ 中国独立开发者项目列表 -- 分享大家都在做什么。poopsterbate（杭州） - GitHub * :white_check_mark: Rustype：开源离线拼音输入法，支持简繁切换、中英混输和拼写纠错，打字时能直接查看声调和词义，适用于 Windows、macOS 和 Linux - 使用示例和源码。
+   未标注语言 · 63,072 Star · 5,828 Fork · 今日 +12 Star
+   https://github.com/1c7/chinese-independent-developer
+
+6. lss233/kirara-ai
+   可 DIY 的 多模态 AI 聊天机器人 | 快速接入 微信、 QQ、Telegram、等聊天平台 | 支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话。
+   Python · 19,933 Star · 1,879 Fork · 今日 +33 Star
+   https://github.com/lss233/kirara-ai
+
+7. krahets/hello-algo
+   《Hello 算法》：动画图解、一键运行的数据结构与算法教程。本项目旨在打造一本开源免费、新手友好的数据结构与算法入门教程。
+   Python · 133,822 Star · 15,597 Fork · 今日 +33 Star
+   https://github.com/krahets/hello-algo
+
+8. xiaojieonly/Ehviewer_CN_SXJ
+   ehviewer，用爱发电，快乐前行。这是一个 E-Hentai Android 平台的浏览器。
+   C · 31,269 Star · 835 Fork · 今日 +66 Star
+   https://github.com/xiaojieonly/Ehviewer_CN_SXJ
+
+9. YunaiV/ruoyi-vue-pro
+   官方推荐 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。
+   Java · 41,270 Star · 8,802 Fork · 今日 +16 Star
+   https://github.com/YunaiV/ruoyi-vue-pro
+
+10. langbot-app/LangBot
+   AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica。
+   Python · 28,473 Star · 2,666 Fork · 今日 +146 Star
+   https://github.com/langbot-app/LangBot
+
+11. wanglin2/mind-map
+   SimpleMindMap（思绪思维导图）：一个强大的思维导图。
+   JavaScript · 13,368 Star · 1,720 Fork · 今日 +3 Star
+   https://github.com/wanglin2/mind-map
+
+12. fanmingming/live
+   可直连访问的电视/广播图标库与相关工具项目 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问。
+   JavaScript · 29,283 Star · 4,235 Fork · 今日 +5 Star
+   https://github.com/fanmingming/live
+
+13. ryanhanwu/How-To-Ask-Questions-The-Smart-Way
+   本文原文由知名 Hacker Eric S。Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。當你提出問題的時候，請先表明你已經做了上述的努力；這將有助於樹立你並不是一個不勞而獲且浪費別人的時間的提問者。
+   JavaScript · 36,237 Star · 5,804 Fork · 今日 +6 Star
+   https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way
+
+14. XayahSuSuSu/Android-DataBackup
+   DataBackup for Android 7.0+。
+   Kotlin · 7,759 Star · 371 Fork · 今日 +3 Star
+   https://github.com/XayahSuSuSu/Android-DataBackup
+
+15. LorisYounger/VPet
+   虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序。虚拟桌宠模拟器是一款桌宠软件,支持各种互动投喂等。
+   C# · 7,454 Star · 721 Fork · 今日 +8 Star
+   https://github.com/LorisYounger/VPet
+
+每天 08:00 和 17:00（上海时间）更新到页面。
+来源：https://github.com/trending
