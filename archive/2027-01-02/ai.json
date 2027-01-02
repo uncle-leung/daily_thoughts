@@ -1,42 +1,51 @@
 {
   "day": "2027-01-02",
-  "collectedAt": "2027-01-02T08:00:00+08:00",
+  "collectedAt": "2027-01-02T17:00:00+08:00",
   "items": [
     {
-      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
-      "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86315",
-      "published": "Fri, 01 Jan 2027 22:27:20 +0800",
-      "angle": "industry",
-      "angleLabel": "产业变化"
-    },
-    {
-      "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
-      "summary": "IT之家 1 月 2 日消息，制造商 Relay 宣布推出一款名为 Relay Q 的 AI 智能体遥控器，其主打按键式语音交互，能够将用户的口述内容转换为经过整理、润色的文字，还可以通过语音操作电脑应用，早期支持者套装售价为 150 美元 （IT之家注：现汇率约合 1,002 元人民币） 。Relay 将 Re…",
+      "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+      "summary": "IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认， 部分用户的录音、转写文字和 AI 摘要被未授权方访问 ，受影响人数尚未公布。据官方公告，Plaud 于 2026 年 12 月 15 日发现其 AWS 云存储的“有限部分”存在疑似未授权…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/864.htm",
-      "published": "Sat, 02 Jan 2027 01:08:13 GMT",
+      "link": "https://www.ithome.com/1/050/952.htm",
+      "published": "Sat, 02 Jan 2027 06:50:03 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
-      "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。",
+      "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+      "summary": "IT之家 1 月 2 日消息，据 OPPO 官方客服文档，截至 1 月 2 日，相机“灵感构图”功能的适配名单有 3 款机型在列： OPPO Find X10 、 OPPO Find X10 Pro Max 与 一加 16 。适配计划方面，官方列出的后续机型为 OPPO Find X9、Find X9 Pro、F…",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/877.htm",
-      "published": "Sat, 02 Jan 2027 02:13:38 GMT",
+      "link": "https://www.ithome.com/1/050/990.htm",
+      "published": "Sat, 02 Jan 2027 11:51:51 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
     },
     {
-      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
-      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型。",
-      "source": "量子位",
-      "link": "https://www.qbitai.com/2027/01/520632.html",
-      "published": "Fri, 01 Jan 2027 14:33:22 +0000",
+      "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
+      "summary": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/943.htm",
+      "published": "Sat, 02 Jan 2027 05:23:02 GMT",
       "angle": "industry",
       "angleLabel": "产业变化"
+    },
+    {
+      "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+      "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 1 月 2 日报道，欧盟委员会执行副主席、科技事务负责人亨娜 · 维尔库宁（Henna Virkkunen）表示，欧盟计划修订版权法，以增强出版商、音乐人及其他权利人 在作品被用于 AI 模型训练时的议价能力 ，从而确保相关权利人及创作者获得公平报酬。维尔库宁…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/976.htm",
+      "published": "Sat, 02 Jan 2027 09:38:37 GMT",
+      "angle": "industry",
+      "angleLabel": "产业变化"
+    },
+    {
+      "title": "Claude上线年龄核验，适用于美国三个州的新账户",
+      "summary": "Pasquale Pillitteri。",
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWlMUTVES09rVHVsdWZLMW1pWThHNHRMS1BQSEh2R3ZTckxIRGZnZjRCcXBrSW1FVmxWMkRmZUpGVVRZdEhaOHRLZDFlS2ktRVJpY2xiTFVIWl9HS1I1S3c1NVgyQ2dEZE93aTF4UDZ1Q0JDVVRPLU1ja0drOWF6c0N2YTNTNFU3cmF5YmJ4Q2NDUmdmVHdVTWE1WQ?oc=5",
+      "published": "Sat, 02 Jan 2027 09:44:30 GMT",
+      "angle": "tools",
+      "angleLabel": "工具用法"
     },
     {
       "title": "Codex 插件化落地：与 Claude Code 协同的完整实操指南",
@@ -52,9 +61,18 @@
       "summary": "来源报道：DeepSeek、Claude、GPT怎么选？场景化实测选型指南",
       "source": "CSDN",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Gb1NIS1VrTV83LUhhbEtIdW0wdEM3M1ViS3FRb2cwVWlTM2lEdC1DVjZRS2p0UXJBd2wtbWFIUzhsZVZodTFvNmotSlpDZElIMk9uUnBaWGZ5bG5BcDNJ?oc=5",
-      "published": "Fri, 01 Jan 2027 19:04:47 GMT",
+      "published": "Sat, 02 Jan 2027 09:33:47 GMT",
       "angle": "tools",
       "angleLabel": "工具用法"
+    },
+    {
+      "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+      "summary": "IT之家 1 月 2 日消息，Anthropic 今日更新了 Claude 帮助中心的《Age assurance on Claude》文档：为应对美国加利福尼亚州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三个州的部分用户在注册新账号后、发出第一条消息前， 可能需要先通过年龄核验 。…",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/973.htm",
+      "published": "Sat, 02 Jan 2027 09:06:44 GMT",
+      "angle": "ideas",
+      "angleLabel": "思想判断"
     },
     {
       "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
@@ -66,31 +84,13 @@
       "angleLabel": "思想判断"
     },
     {
-      "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
-      "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加…",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86304",
-      "published": "Thu, 31 Dec 2026 16:18:49 +0800",
+      "title": "两大AI桌面客户端被曝隐私问题：ChatGPT/Codex桌面版被指关闭训练与数据分析后仍上传本地代码改动，未脱敏的.env.local密钥也在其中，OpenAI工程师确认Codex 6月存在该缺陷；Claude桌面版被指经s-cdn.anthropic.com向第三方风控商Sift上报明文聊天标题与",
+      "summary": "来源报道：两大AI桌面客户端被曝隐私问题：ChatGPT/Codex桌面版被指关闭训练与数据分析后仍上传本地代码改动，未脱敏的.env.local密钥也在其中，OpenAI工程师确认Codex 6月存在该缺陷；Claude桌面版被指经s-cdn.anthropic.com向第三方风控商Sift上报明文聊天标题与",
+      "source": "新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaN3prejdIamVwbldwWW5Bc2RVUEY0VlBFVDlqM2REbDY2TXhDY1ZxdlRmbTI5V2FISFRPYTcwcXhpZGQ0OHRzYWlDMEdIZm5qbTlIQUdEMGZuckdBMlpBSDZ2SQ?oc=5",
+      "published": "Sat, 02 Jan 2027 02:14:00 GMT",
       "angle": "ideas",
       "angleLabel": "思想判断"
-    },
-    {
-      "title": "以为关了隐私开关就安全？本地代码正被悄悄上传|ChatGPT Desktop|Claude Desktop|OpenAI",
-      "summary": "Mooth|隐私控制_新浪新闻 新浪网。",
-      "source": "Google 新闻",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiVW9JckU1TTFyWVJubm5FUk9NbWJpUDh6OFJnYjI5MVBRLVBkWU9INURqeGh6SnlxY1VJTHp5OWVvVmJFS09UOFdmdVlGUk1FaHRaY1BuVDJyMGVRVHN5T2xWOA?oc=5",
-      "published": "Fri, 01 Jan 2027 15:37:00 GMT",
-      "angle": "ideas",
-      "angleLabel": "思想判断"
-    },
-    {
-      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
-      "summary": "IT之家 1 月 2 日消息，能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/050/862.htm",
-      "published": "Sat, 02 Jan 2027 00:45:32 GMT",
-      "angle": "industry",
-      "angleLabel": "产业变化"
     }
   ]
 }
